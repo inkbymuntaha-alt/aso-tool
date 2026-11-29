@@ -1,0 +1,15 @@
+Astral Lines is a spatial logic puzzle game where your goal is to clear the board in as few moves as possible. Tap constellations to launch them across the screen and clear the sky. If a launching constellation hits another in its path, it triggers a chain reaction, sending the hit star pattern flying off the board first. Strategic planning is key to solving each board efficiently and earning up to three stars.
+
+Whether you want a quick brain teaser offline or a deep spatial challenge, Astral Lines offers engaging mechanics for all skill levels.
+
+Features:
+- Chain Reaction Gameplay: Launch constellations off the board. Striking another line triggers a chain reaction that clears the way.
+- Varied Difficulty: Solve levels across Easy, Medium, and Hard difficulty settings.
+- Daily Board: Access a unique daily board puzzle every single day.
+- Helpful Tools: Utilize hints when stuck, undo previous moves, or use long-press chain previews to visualize your path before tapping.
+- Real Constellations: Unlock and view a collection of constellations named after real night-sky formations as you progress.
+- Play Anywhere: Solve every constellation puzzle offline without needing an active internet connection.
+
+If you enjoy a rewarding star puzzle or galaxy puzzle, test your spatial thinking with this tactile tap puzzle experience.
+
+Note: Astral Lines contains ads and optional in-app purchases.
