@@ -1,13 +1,14 @@
 {
   "myPackageId": "com.mushagames.astrallines",
   "autoPublish": false,
-  "gameConcept": "EDIT THIS: 2-4 accurate sentences on how Astral Lines plays (what the player does, the theme, offline or not, any special features). The AI will only claim what you write here.",
+  "gameConcept": "Astral Lines is a puzzle game where you tap constellations to launch them off the board; any constellation in the way flies off first, creating chain reactions. The goal is to clear each board in as few taps as possible and earn up to three stars. It includes levels with Easy, Medium and Hard difficulty, a daily board, hints, undo, long-press chain previews and a collection of constellations named after real ones. Puzzles work offline, and the game contains ads and optional in-app purchases.",
   "seedKeywords": [
     "logic puzzle",
     "star puzzle",
     "galaxy puzzle",
     "relaxing puzzle",
-    "connect lines puzzle",
+    "tap puzzle",
+    "constellation puzzle",
     "brain teaser offline"
   ],
   "competitorIds": [
