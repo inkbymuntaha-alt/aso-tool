@@ -1,7 +1,7 @@
 {
   "myPackageId": "com.mushagames.astrallines",
   "autoPublish": false,
-  "gameConcept": "EDIT THIS: 2-4 accurate sentences on how Astral Lines plays (what the player does, the theme, offline or not, any special features). Claude will only claim what you write here.",
+  "gameConcept": "EDIT THIS: 2-4 accurate sentences on how Astral Lines plays (what the player does, the theme, offline or not, any special features). The AI will only claim what you write here.",
   "seedKeywords": [
     "logic puzzle",
     "star puzzle",
@@ -18,7 +18,7 @@
     { "country": "us", "lang": "en", "playLocale": "en-US", "language": "English (US)" },
     { "country": "in", "lang": "en", "playLocale": "en-IN", "language": "English (India)" },
     { "country": "gb", "lang": "en", "playLocale": "en-GB", "language": "English (UK)" },
-    { "country": "br", "lang": "pt", "playLocale": "pt-BR", "language": "Portuguese (Brazil)" },
-    { "country": "de", "lang": "de", "playLocale": "de-DE", "language": "German" }
+    { "country": "au", "lang": "en", "playLocale": "en-AU", "language": "English (Australia)" },
+    { "country": "ca", "lang": "en", "playLocale": "en-CA", "language": "English (Canada)" }
   ]
 }
