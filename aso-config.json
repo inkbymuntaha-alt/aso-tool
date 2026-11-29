@@ -1,0 +1,20 @@
+{
+  "myPackageId": "com.yourstudio.yourgame",
+  "autoPublish": true,
+  "gameConcept": "Fast-paced offline roguelike deckbuilder with pixel art and boss battles",
+  "seedKeywords": [
+    "roguelike deckbuilder",
+    "offline card game",
+    "pixel rpg"
+  ],
+  "competitorIds": [
+    "com.humble.SlayTheSpire",
+    "com.shinyshoe.MonsterTrain"
+  ],
+  "locales": [
+    { "country": "us", "lang": "en", "playLocale": "en-US" },
+    { "country": "in", "lang": "en", "playLocale": "en-IN" },
+    { "country": "br", "lang": "pt", "playLocale": "pt-BR" },
+    { "country": "de", "lang": "de", "playLocale": "de-DE" }
+  ]
+}
