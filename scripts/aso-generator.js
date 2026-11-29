@@ -1,13 +1,11 @@
-// Free ASO pipeline: google-play-scraper -> Claude -> policy validator -> files (+ optional Play publish).
+// Free ASO pipeline: google-play-scraper -> Gemini -> policy validator -> files (+ optional Play publish).
 import fs from 'fs';
 import path from 'path';
 import gplay from 'google-play-scraper';
-import Anthropic from '@anthropic-ai/sdk';
 import { google } from 'googleapis';
 
 const config = JSON.parse(fs.readFileSync('./aso-config.json', 'utf8'));
-const MODEL = process.env.CLAUDE_MODEL || 'claude-sonnet-5-5';
-const anthropic = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
+const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const LIMITS = { title: 30, shortDescription: 80, fullDescription: 4000 };
@@ -83,10 +81,29 @@ async function analyzeLocale(loc) {
   };
 }
 
-async function askClaude(prompt) {
-  const res = await anthropic.messages.create({ model: MODEL, max_tokens: 4000, messages: [{ role: 'user', content: prompt }] });
-  const text = res.content.filter((b) => b.type === 'text').map((b) => b.text).join('');
-  return JSON.parse(text.replace(/```json|```/g, '').trim());
+async function askGemini(prompt) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
+  for (let attempt = 1; ; attempt++) {
+    const res = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'x-goog-api-key': process.env.GEMINI_API_KEY },
+      body: JSON.stringify({
+        contents: [{ role: 'user', parts: [{ text: prompt }] }],
+        generationConfig: { responseMimeType: 'application/json' },
+      }),
+    });
+    if ((res.status === 429 || res.status >= 500) && attempt < 4) {
+      console.warn(`  Gemini busy (${res.status}), retrying in ${attempt * 30}s`);
+      await sleep(attempt * 30000);
+      continue;
+    }
+    if (!res.ok) throw new Error(`Gemini ${res.status}: ${await res.text()}`);
+    const body = await res.json();
+    const parts = body.candidates?.[0]?.content?.parts || [];
+    const text = parts.filter((p) => !p.thought).map((p) => p.text || '').join('');
+    if (!text) throw new Error(`Gemini returned no text: ${JSON.stringify(body).slice(0, 500)}`);
+    return JSON.parse(text.replace(/```json|```/g, '').trim());
+  }
 }
 
 async function writeListing(data) {
@@ -108,10 +125,10 @@ POLICY (violations get the listing rejected):
 - Full description: natural prose, each target keyword at most 3 times, no keyword lists, no reviews/testimonials, no unverifiable claims.
 
 Return ONLY JSON: {"targetKeywords":["..."],"title":"...","shortDescription":"...","fullDescription":"...","strategy":"2 sentences in English on the gap this exploits"}`;
-  let listing = await askClaude(prompt);
+  let listing = await askGemini(prompt);
   let errors = validate(listing, competitorNames);
   if (errors.length) {
-    listing = await askClaude(`${prompt}\n\nYour previous draft was rejected for: ${errors.join('; ')}.\nPrevious draft: ${JSON.stringify(listing)}\nFix every issue and return the full JSON again.`);
+    listing = await askGemini(`${prompt}\n\nYour previous draft was rejected for: ${errors.join('; ')}.\nPrevious draft: ${JSON.stringify(listing)}\nFix every issue and return the full JSON again.`);
     errors = validate(listing, competitorNames);
   }
   return { listing: { ...listing, playLocale: data.playLocale }, errors };
@@ -137,6 +154,10 @@ async function publish(listings) {
 }
 
 async function run() {
+  if (!process.env.GEMINI_API_KEY) throw new Error('Missing GEMINI_API_KEY secret');
+  if (!config.gameConcept || config.gameConcept.startsWith('EDIT THIS')) {
+    throw new Error('Edit "gameConcept" in aso-config.json before running');
+  }
   const approved = [];
   const report = [`# ASO report (${new Date().toUTCString()})`, `Mode: ${config.autoPublish ? 'AUTO-PUBLISH' : 'review only (not published)'}\n`];
   for (const loc of config.locales) {
@@ -173,6 +194,7 @@ async function run() {
   } else {
     console.log(`Review mode: ${approved.length} listing(s) saved in metadata/, nothing published.`);
   }
+  if (!approved.length) throw new Error('No listings were created. See the errors above.');
 }
 
 run().catch((e) => { console.error(e); process.exit(1); });
