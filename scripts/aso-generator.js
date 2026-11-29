@@ -1,3 +1,4 @@
+// Free ASO pipeline: google-play-scraper -> Claude -> policy validator -> files (+ optional Play publish).
 import fs from 'fs';
 import path from 'path';
 import gplay from 'google-play-scraper';
@@ -5,185 +6,173 @@ import Anthropic from '@anthropic-ai/sdk';
 import { google } from 'googleapis';
 
 const config = JSON.parse(fs.readFileSync('./aso-config.json', 'utf8'));
+const MODEL = process.env.CLAUDE_MODEL || 'claude-sonnet-5-5';
 const anthropic = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-// Google Play Policy Validator: blocks violations before publishing
-const BANNED_POLICY_PATTERNS = [
-  /\b(best|top|#1|number one|greatest|free|discount|sale|100%)\b/i,
-  /\b(download now|install now|play now|try now|click here)\b/i
-];
-const EMOJI_REGEX = /[\p{Emoji_Presentation}\p{Extended_Pictographic}]/gu;
+const LIMITS = { title: 30, shortDescription: 80, fullDescription: 4000 };
+const EMOJI = /\p{Extended_Pictographic}/u;
+// Promo / ranking claims Google Play rejects in title + short description (EN, PT, DE).
+const CLAIMS = /\b(best|top|#\s?1|no\.?\s?1|number one|free|sale|discount|100%|new|melhor|gr[aá]tis|gratuito|beste[rn]?|kostenlos|gratis)\b/i;
+const CTA = /\b(download|install|play now|try now|click here|baixe|jogue agora|jetzt spielen|herunterladen)\b/i;
 
-function validateGooglePlayPolicy(localeData, targetKeywords) {
-  const errors = [];
-  const { title, shortDescription, fullDescription } = localeData;
+const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const count = (text, phrase) => (text.toLowerCase().match(new RegExp(esc(phrase.toLowerCase()), 'g')) || []).length;
 
-  if (!title || title.length > 30) errors.push(`Title exceeds 30 chars (${title?.length})`);
-  if (EMOJI_REGEX.test(title)) errors.push('Title contains emojis (violates Google Play policy)');
-  if (!shortDescription || shortDescription.length > 80) errors.push(`Short desc exceeds 80 chars (${shortDescription?.length})`);
-  if (!fullDescription || fullDescription.length > 4000) errors.push(`Full desc exceeds 4000 chars (${fullDescription?.length})`);
-
-  for (const pattern of BANNED_POLICY_PATTERNS) {
-    if (pattern.test(title)) errors.push(`Title contains restricted promotional/rank word: ${pattern}`);
-    if (pattern.test(shortDescription)) errors.push(`Short desc contains restricted word/CTA: ${pattern}`);
+function validate(l, competitorNames) {
+  const e = [];
+  for (const k of Object.keys(LIMITS)) {
+    if (typeof l[k] !== 'string' || !l[k].trim()) e.push(`${k} missing`);
+    else if (l[k].length > LIMITS[k]) e.push(`${k} is ${l[k].length} chars (max ${LIMITS[k]})`);
   }
-
-  // Enforce safe keyword density (< 3.5%) to avoid keyword-stuffing rejection
-  const words = fullDescription.toLowerCase().split(/\W+/).filter(Boolean);
-  for (const kw of targetKeywords) {
-    const escaped = kw.toLowerCase().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-    const matches = (fullDescription.toLowerCase().match(new RegExp(escaped, 'g')) || []).length;
-    const density = ((matches * kw.split(/\s+/).length) / Math.max(1, words.length)) * 100;
-    if (density > 3.5) {
-      errors.push(`Keyword "${kw}" density too high (${density.toFixed(2)}% > 3.5% limit)`);
-    }
+  if (e.length) return e;
+  if (EMOJI.test(l.title) || EMOJI.test(l.shortDescription)) e.push('emoji in title/short description');
+  if (CLAIMS.test(l.title)) e.push('promo/ranking word in title');
+  if (CLAIMS.test(l.shortDescription)) e.push('promo/ranking word in short description');
+  if (CTA.test(l.title) || CTA.test(l.shortDescription)) e.push('call-to-action in title/short description');
+  if (l.title === l.title.toUpperCase() && /[A-Za-z]{3,}/.test(l.title)) e.push('title is ALL CAPS');
+  if (/([!?.$])\1/.test(l.title + l.shortDescription)) e.push('repeated punctuation');
+  const all = `${l.title} ${l.shortDescription} ${l.fullDescription}`.toLowerCase();
+  for (const n of competitorNames) if (all.includes(n.toLowerCase())) e.push(`mentions competitor "${n}"`);
+  const words = l.fullDescription.split(/\W+/).filter(Boolean).length || 1;
+  for (const kw of l.targetKeywords || []) {
+    const c = count(l.fullDescription, kw);
+    const density = ((c * kw.split(/\s+/).length) / words) * 100;
+    if (c > 4 || density > 3) e.push(`"${kw}" repeated ${c}x (${density.toFixed(1)}%): too much, keep it natural (max 4x)`);
   }
-
-  return errors;
+  return e;
 }
 
-async function analyzeLocale(locale) {
-  const { country, lang, playLocale } = locale;
-  const competitors = await Promise.all(
-    config.competitorIds.map((id) => gplay.app({ appId: id, lang, country }).catch(() => null))
-  );
-
-  const suggestionSets = await Promise.all(
-    config.seedKeywords.map((term) => gplay.suggest({ term, lang, country }).catch(() => []))
-  );
-  const candidates = [...new Set([...config.seedKeywords, ...suggestionSets.flat()])].slice(0, 10);
-
-  const keywordMatrix = [];
+async function analyzeLocale(loc) {
+  const { country, lang } = loc;
+  const comps = [];
+  for (const id of config.competitorIds) {
+    comps.push(await gplay.app({ appId: id, lang, country }).catch(() => null));
+    await sleep(500);
+  }
+  const sugg = [];
+  for (const term of config.seedKeywords) {
+    sugg.push(await gplay.suggest({ term, lang, country }).catch(() => []));
+    await sleep(500);
+  }
+  const candidates = [...new Set([...config.seedKeywords, ...sugg.flat()])].slice(0, 12);
+  const matrix = [];
   for (let i = 0; i < candidates.length; i++) {
     const kw = candidates[i];
-    await sleep(600);
-    const results = await gplay.search({ term: kw, num: 20, lang, country }).catch(() => []);
-    const top5 = results.slice(0, 5);
-    const titleSaturation = top5.filter((r) => r.title.toLowerCase().includes(kw.toLowerCase())).length;
-
-    keywordMatrix.push({
+    await sleep(700);
+    const res = await gplay.search({ term: kw, num: 30, lang, country }).catch(() => []);
+    const top5 = res.slice(0, 5);
+    const titleHits = top5.filter((r) => r.title.toLowerCase().includes(kw.toLowerCase())).length;
+    const idx = (id) => { const x = res.findIndex((r) => r.appId === id); return x === -1 ? '>30' : x + 1; };
+    matrix.push({
       keyword: kw,
-      demandRank: i + 1,
-      top5TitleMatches: `${titleSaturation}/5`,
-      myRank: results.findIndex((r) => r.appId === config.myPackageId) + 1 || '>20'
+      opportunity: Math.max(1, 12 - i) + (5 - titleHits) * 3, // autocomplete order + weak title competition
+      top5TitleMatches: `${titleHits}/5`,
+      myRank: idx(config.myPackageId),
+      competitorRanks: config.competitorIds.map((id) => ({ id, rank: idx(id) })),
+      top3: top5.slice(0, 3).map((r) => `${r.title} (${r.installs || '?'})`),
     });
   }
-
+  matrix.sort((a, b) => b.opportunity - a.opportunity);
   return {
-    playLocale,
-    country,
-    lang,
-    keywordMatrix,
-    competitors: competitors.filter(Boolean).map((c) => ({
-      title: c.title,
-      summary: c.summary,
-      descriptionSnippet: c.description.slice(0, 600)
-    }))
+    ...loc,
+    matrix,
+    competitors: comps.filter(Boolean).map((c) => ({
+      title: c.title, summary: c.summary, installs: c.installs, descriptionStart: (c.description || '').slice(0, 500),
+    })),
   };
 }
 
-async function publishToGooglePlay(verifiedListings) {
-  if (!process.env.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON) {
-    throw new Error('Missing GOOGLE_PLAY_SERVICE_ACCOUNT_JSON secret');
-  }
+async function askClaude(prompt) {
+  const res = await anthropic.messages.create({ model: MODEL, max_tokens: 4000, messages: [{ role: 'user', content: prompt }] });
+  const text = res.content.filter((b) => b.type === 'text').map((b) => b.text).join('');
+  return JSON.parse(text.replace(/```json|```/g, '').trim());
+}
 
+async function writeListing(data) {
+  const competitorNames = data.competitors.map((c) => c.title.split(/[:\-–|]/)[0].trim()).filter((n) => n.length >= 4);
+  const prompt = `You are a Google Play ASO specialist writing store metadata in ${data.language} for the ${data.country.toUpperCase()} market.
+
+GAME CONCEPT (only claim what is written here): ${config.gameConcept}
+
+LIVE DATA (scraped from Google Play for this country). opportunity is higher where top results do not have the exact phrase in their title:
+${JSON.stringify({ keywords: data.matrix.slice(0, 10), competitors: data.competitors }, null, 1)}
+
+Write natively in ${data.language} (not a literal translation) using phrases players there actually search.
+Put the best honest keywords in the title and short description; use others naturally in the full description.
+Differentiate from competitors; never copy their wording or mention their names.
+
+POLICY (violations get the listing rejected):
+- title <= ${LIMITS.title} chars; shortDescription <= ${LIMITS.shortDescription}; fullDescription <= 3500 (hard max ${LIMITS.fullDescription}).
+- Title and short description: no emojis, no "free/best/top/#1/new/sale", no calls to action, no ALL CAPS, no repeated punctuation.
+- Full description: natural prose, each target keyword at most 3 times, no keyword lists, no reviews/testimonials, no unverifiable claims.
+
+Return ONLY JSON: {"targetKeywords":["..."],"title":"...","shortDescription":"...","fullDescription":"...","strategy":"2 sentences in English on the gap this exploits"}`;
+  let listing = await askClaude(prompt);
+  let errors = validate(listing, competitorNames);
+  if (errors.length) {
+    listing = await askClaude(`${prompt}\n\nYour previous draft was rejected for: ${errors.join('; ')}.\nPrevious draft: ${JSON.stringify(listing)}\nFix every issue and return the full JSON again.`);
+    errors = validate(listing, competitorNames);
+  }
+  return { listing: { ...listing, playLocale: data.playLocale }, errors };
+}
+
+async function publish(listings) {
   const credentials = JSON.parse(process.env.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON);
-  const auth = new google.auth.GoogleAuth({
-    credentials,
-    scopes: ['https://googleapis.com']
-  });
-
-  const androidpublisher = google.androidpublisher({ version: 'v3', auth });
+  const auth = new google.auth.GoogleAuth({ credentials, scopes: ['https://www.googleapis.com/auth/androidpublisher'] });
+  const api = google.androidpublisher({ version: 'v3', auth });
   const packageName = config.myPackageId;
-
-  // 1. Open a new Play Console Edit
-  const edit = await androidpublisher.edits.insert({ packageName });
+  const edit = await api.edits.insert({ packageName });
   const editId = edit.data.id;
-
-  // 2. Update every locale's listing
-  for (const item of verifiedListings) {
-    await androidpublisher.edits.listings.update({
-      packageName,
-      editId,
-      language: item.playLocale,
-      requestBody: {
-        title: item.title,
-        shortDescription: item.shortDescription,
-        fullDescription: item.fullDescription
-      }
+  for (const l of listings) {
+    await api.edits.listings.update({
+      packageName, editId, language: l.playLocale,
+      requestBody: { title: l.title, shortDescription: l.shortDescription, fullDescription: l.fullDescription },
     });
-    console.log(`Staged Google Play listing update for ${item.playLocale}`);
+    console.log(`staged ${l.playLocale}`);
   }
-
-  // 3. Validate & Commit the Edit to go live (or send to Managed Publishing)
-  await androidpublisher.edits.validate({ packageName, editId });
-  await androidpublisher.edits.commit({ packageName, editId });
-  console.log('Successfully committed ASO updates to Google Play Console!');
+  await api.edits.validate({ packageName, editId });
+  await api.edits.commit({ packageName, editId });
+  console.log('Committed to Google Play (listing changes still go through Google review).');
 }
 
 async function run() {
-  const marketData = [];
-  for (const locale of config.locales) {
-    marketData.push(await analyzeLocale(locale));
-  }
-
-  const prompt = `
-You are a Google Play Policy-Compliant ASO Expert. Generate localized Android game metadata designed to outrank competitors on high-opportunity keywords while strictly obeying Google Play Store Metadata Policies.
-
-GAME CONCEPT: ${config.gameConcept}
-LIVE MARKET DATA: ${JSON.stringify(marketData, null, 2)}
-
-STRICT GOOGLE PLAY POLICY RULES (VIOLATIONS WILL BE REJECTED):
-- Title: MAX 30 characters. NO emojis, NO "Free", NO "Best", NO "#1", NO "Top", NO ALL-CAPS spam.
-- Short Description: MAX 80 characters. NO calls-to-action ("Download now", "Play now"), NO superlatives ("Best game"), NO emojis.
-- Full Description: 2,800–3,600 characters. Repeat top keywords naturally 4–6 times (strictly 2.0%–3.1% density). NEVER include keyword tag lists, competitor names, or user reviews.
-
-Return ONLY valid JSON matching this exact schema (no markdown fences):
-{
-  "listings": [
-    {
-      "playLocale": "en-US",
-      "targetKeywords": ["kw1", "kw2", "kw3"],
-      "title": "...",
-      "shortDescription": "...",
-      "fullDescription": "...",
-      "outrankStrategy": "..."
+  const approved = [];
+  const report = [`# ASO report (${new Date().toUTCString()})`, `Mode: ${config.autoPublish ? 'AUTO-PUBLISH' : 'review only (not published)'}\n`];
+  for (const loc of config.locales) {
+    console.log(`== ${loc.playLocale}`);
+    try {
+      const data = await analyzeLocale(loc);
+      if (!data.matrix.length) console.warn('  no keyword data (scraper may be blocked); generating from competitors only');
+      const { listing, errors } = await writeListing(data);
+      report.push(`\n## ${loc.playLocale} (${loc.language})`);
+      if (errors.length) {
+        console.error('  REJECTED:', errors);
+        report.push(`REJECTED by policy check: ${errors.join('; ')}`);
+        continue;
+      }
+      const dir = path.join('metadata', 'android', loc.playLocale);
+      fs.mkdirSync(dir, { recursive: true });
+      fs.writeFileSync(path.join(dir, 'title.txt'), listing.title);
+      fs.writeFileSync(path.join(dir, 'short_description.txt'), listing.shortDescription);
+      fs.writeFileSync(path.join(dir, 'full_description.txt'), listing.fullDescription);
+      approved.push(listing);
+      report.push(`**Title (${listing.title.length}/30):** ${listing.title}`,
+        `**Short (${listing.shortDescription.length}/80):** ${listing.shortDescription}`,
+        `**Keywords:** ${listing.targetKeywords.join(', ')}`, `**Strategy:** ${listing.strategy}`,
+        `\nTop opportunities: ${data.matrix.slice(0, 6).map((m) => `${m.keyword} (my rank ${m.myRank}, top-5 title matches ${m.top5TitleMatches})`).join('; ')}`);
+    } catch (err) {
+      console.error(`  ${loc.playLocale} failed:`, err.message);
+      report.push(`\n## ${loc.playLocale}: FAILED (${err.message})`);
     }
-  ]
-}
-`;
-
-  const response = await anthropic.messages.create({
-    model: 'claude-sonnet-4-6',
-    max_tokens: 8000,
-    messages: [{ role: 'user', content: prompt }]
-  });
-
-  const cleanJson = response.content.text.replace(/```json|```/g, '').trim();
-  const parsed = JSON.parse(cleanJson);
-  const verifiedListings = [];
-
-  for (const listing of parsed.listings) {
-    const policyErrors = validateGooglePlayPolicy(listing, listing.targetKeywords || []);
-    if (policyErrors.length > 0) {
-      console.error(`Policy check failed for ${listing.playLocale}:`, policyErrors);
-      continue; // Skip any locale that fails policy checks rather than risking a Play Console strike
-    }
-
-    // Save Fastlane-compatible files in repo for version history
-    const dir = path.join('metadata', 'android', listing.playLocale);
-    fs.mkdirSync(dir, { recursive: true });
-    fs.writeFileSync(path.join(dir, 'title.txt'), listing.title);
-    fs.writeFileSync(path.join(dir, 'short_description.txt'), listing.shortDescription);
-    fs.writeFileSync(path.join(dir, 'full_description.txt'), listing.fullDescription);
-
-    verifiedListings.push(listing);
   }
-
-  if (config.autoPublish && verifiedListings.length > 0) {
-    await publishToGooglePlay(verifiedListings);
+  fs.writeFileSync('ASO_REPORT.md', report.join('\n'));
+  if (config.autoPublish && approved.length) {
+    if (!process.env.GOOGLE_PLAY_SERVICE_ACCOUNT_JSON) throw new Error('Missing GOOGLE_PLAY_SERVICE_ACCOUNT_JSON secret');
+    await publish(approved);
+  } else {
+    console.log(`Review mode: ${approved.length} listing(s) saved in metadata/, nothing published.`);
   }
 }
 
-run();
+run().catch((e) => { console.error(e); process.exit(1); });
