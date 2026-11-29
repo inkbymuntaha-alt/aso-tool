@@ -1,20 +1,24 @@
 {
-  "myPackageId": "com.yourstudio.yourgame",
-  "autoPublish": true,
-  "gameConcept": "Fast-paced offline roguelike deckbuilder with pixel art and boss battles",
+  "myPackageId": "com.mushagames.astrallines",
+  "autoPublish": false,
+  "gameConcept": "EDIT THIS: 2-4 accurate sentences on how Astral Lines plays (what the player does, the theme, offline or not, any special features). Claude will only claim what you write here.",
   "seedKeywords": [
-    "roguelike deckbuilder",
-    "offline card game",
-    "pixel rpg"
+    "logic puzzle",
+    "star puzzle",
+    "galaxy puzzle",
+    "relaxing puzzle",
+    "connect lines puzzle",
+    "brain teaser offline"
   ],
   "competitorIds": [
-    "com.humble.SlayTheSpire",
-    "com.shinyshoe.MonsterTrain"
+    "com.bigduckgames.flow",
+    "com.weplaydots.twodotsandroid"
   ],
   "locales": [
-    { "country": "us", "lang": "en", "playLocale": "en-US" },
-    { "country": "in", "lang": "en", "playLocale": "en-IN" },
-    { "country": "br", "lang": "pt", "playLocale": "pt-BR" },
-    { "country": "de", "lang": "de", "playLocale": "de-DE" }
+    { "country": "us", "lang": "en", "playLocale": "en-US", "language": "English (US)" },
+    { "country": "in", "lang": "en", "playLocale": "en-IN", "language": "English (India)" },
+    { "country": "gb", "lang": "en", "playLocale": "en-GB", "language": "English (UK)" },
+    { "country": "br", "lang": "pt", "playLocale": "pt-BR", "language": "Portuguese (Brazil)" },
+    { "country": "de", "lang": "de", "playLocale": "de-DE", "language": "German" }
   ]
 }
