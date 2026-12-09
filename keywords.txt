@@ -1,4 +1,4 @@
-# One keyword per line. Lines starting with # are ignored.
+# Keywords you always want checked and rank-tracked (the tool also finds its own).
 maze games horror
 maze escape
 racing 2d
@@ -6,6 +6,3 @@ horror 2d game
 survival horror games
 word horror game
 word survivors
-word roguelike
-word racing game
-word maze
