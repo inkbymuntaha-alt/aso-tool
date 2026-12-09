@@ -10,10 +10,14 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:16px;max-width:720px;margin-inline:auto}
 h1{font-size:20px;margin:0 0 4px}
-.sub{color:var(--mute);font-size:13px;margin:0 0 16px}
+.sub{color:var(--mute);font-size:13px;margin:0 0 12px}
+.tabs{display:flex;gap:8px;margin-bottom:12px;align-items:center;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:none;color:var(--ink);border-radius:8px;padding:6px 12px;font:inherit;cursor:pointer}
+.tab.on{border-color:var(--good);color:var(--good);font-weight:600}
+label{font-size:13px;color:var(--mute);margin-left:auto}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:10px}
 .head{display:flex;align-items:center;gap:12px;padding:12px;cursor:pointer;width:100%;background:none;border:0;color:inherit;font:inherit;text-align:left}
-.head:focus-visible{outline:2px solid var(--good);outline-offset:2px;border-radius:10px}
+.head:focus-visible,.tab:focus-visible{outline:2px solid var(--good);outline-offset:2px}
 .score{min-width:52px;text-align:center;font-size:20px;font-weight:600}
 .score small{display:block;font-size:11px;font-weight:400;color:var(--mute)}
 .main{flex:1;min-width:0}
@@ -26,41 +30,67 @@ h1{font-size:20px;margin:0 0 4px}
 .chip.on{color:var(--good);border-color:var(--good)}
 .detail{display:none;padding:0 12px 12px;font-size:13px}
 .card.open .detail{display:block}
-.app{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-top:1px solid var(--line)}
-.app span:first-child{overflow-wrap:anywhere}
-.app span:last-child{color:var(--mute);white-space:nowrap}
+.app,.rk{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-top:1px solid var(--line)}
+.rk{padding:10px 12px;border:0}
+.app span:last-child,.rk span:last-child{color:var(--mute);white-space:nowrap}
 .note{color:var(--mute);font-size:12px;margin-top:16px}
+.empty{color:var(--mute);padding:12px 0}
 </style>
 </head>
 <body>
 <h1>Play keyword opportunities</h1>
 <p class="sub" id="meta">Loading…</p>
+<div class="tabs">
+ <button class="tab on" id="t1">Best keywords</button>
+ <button class="tab" id="t2">My rank</button>
+ <label id="lab"><input type="checkbox" id="all"> Show all keywords</label>
+</div>
 <div id="list"></div>
-<p class="note">Scores are estimates. Google does not publish Play search volume. Opportunity is high when demand signals are strong and the top 10 apps are weak, stale or off-topic. Check your top picks by hand on Play.</p>
+<p class="note">Scores are estimates. Google does not publish Play search volume. Best keywords have strong demand signals and weak top 10 apps. Check your top picks by hand on Play.</p>
 <script>
 const $=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
 const fmt=n=>n>=1e6?(n/1e6).toFixed(n>=1e7?0:1)+"M":n>=1e3?Math.round(n/1e3)+"K":String(n);
 const tone=s=>s>=60?"var(--good)":s>=35?"var(--mid)":"var(--low)";
-function bar(label,val,color){const l=$("span",null,label),t=$("div","track"),f=$("div","fill");f.style.width=val+"%";f.style.background=color;t.append(f);return[l,t]}
+const el=id=>document.getElementById(id);
+function bar(label,val,color){const t=$("div","track"),f=$("div","fill");f.style.width=val+"%";f.style.background=color;t.append(f);return[$("span",null,label),t]}
+let D,tab=1;
+function kwCard(r){
+ const card=$("div","card"),head=$("button","head");head.setAttribute("aria-expanded","false");
+ const sc=$("div","score",r.opportunity);sc.style.color=tone(r.opportunity);sc.append($("small",null,"opportunity"));
+ const main=$("div","main");main.append($("div","kw",r.keyword));
+ const bars=$("div","bars");[...bar("Demand",r.demand,"var(--bar)"),...bar("Competition",r.competition,"var(--bar2)")].forEach(x=>bars.append(x));
+ main.append(bars);
+ const f=r.flags,chips=$("div","chips");
+ [["Stale leaders",f.stale],["Low ratings",f.low_rated],["Weak match",f.off_intent],[f.newcomers+" new hits",f.newcomers>0],[r.hard_rivals+" strong rivals",r.hard_rivals<=2]].forEach(([t,on])=>chips.append($("span","chip"+(on?" on":""),t)));
+ main.append(chips);head.append(sc,main);
+ const det=$("div","detail");
+ r.top.forEach(a=>{const row=$("div","app");row.append($("span",null,a.title),$("span",null,fmt(a.installs)+" · "+a.score+"★"+(a.days_since_update!=null?" · upd "+a.days_since_update+"d":"")));det.append(row)});
+ head.onclick=()=>{const o=card.classList.toggle("open");head.setAttribute("aria-expanded",o)};
+ card.append(head,det);return card;
+}
+function render(){
+ const list=el("list");list.textContent="";
+ el("t1").classList.toggle("on",tab==1);el("t2").classList.toggle("on",tab==2);el("lab").style.display=tab==1?"":"none";
+ if(tab==1){
+  const rows=D.rows.filter(r=>el("all").checked||r.qualified);
+  if(!rows.length){list.append($("p","empty","No keyword passed the filter (demand "+D.thresholds.demand_min+"+, competition "+D.thresholds.comp_max+" or less). Tick Show all keywords, or add more seeds."));return}
+  rows.forEach(r=>list.append(kwCard(r)));
+ }else{
+  if(!D.my_ranks.length){list.append($("p","empty","No rank data yet. Add your package IDs to my_apps.txt and run the workflow."));return}
+  D.my_ranks.forEach(m=>{
+   const c=$("div","card"),row=$("div","rk");
+   const left=$("span",null,m.keyword+" · "+m.app);
+   const now=m.rank?"#"+m.rank:"not in top 30";
+   const chg=m.prev&&m.rank?(m.prev>m.rank?" ▲"+(m.prev-m.rank):m.prev<m.rank?" ▼"+(m.rank-m.prev):" –"):"";
+   row.append(left,$("span",null,now+chg));c.append(row);list.append(c);
+  });
+ }
+}
+el("t1").onclick=()=>{tab=1;render()};el("t2").onclick=()=>{tab=2;render()};el("all").onchange=render;
 fetch("docs/results.json?"+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
- document.getElementById("meta").textContent="Updated "+new Date(d.updated).toLocaleDateString()+" · country "+d.country.toUpperCase();
- const list=document.getElementById("list");
- d.rows.forEach(r=>{
-  const card=$("div","card"),head=$("button","head");head.setAttribute("aria-expanded","false");
-  const sc=$("div","score",r.opportunity);sc.style.color=tone(r.opportunity);sc.append($("small",null,"opportunity"));
-  const main=$("div","main");main.append($("div","kw",r.keyword));
-  const bars=$("div","bars");
-  [...bar("Demand",r.demand,"var(--bar)"),...bar("Competition",r.competition,"var(--bar2)")].forEach(x=>bars.append(x));
-  main.append(bars);
-  const chips=$("div","chips"),f=r.flags;
-  [["Stale leaders",f.stale],["Low ratings",f.low_rated],["Off-topic results",f.off_intent],[f.newcomers+" new hits",f.newcomers>0]].forEach(([t,on])=>chips.append($("span","chip"+(on?" on":""),t)));
-  main.append(chips);head.append(sc,main);
-  const det=$("div","detail");
-  r.top.forEach(a=>det.append((()=>{const row=$("div","app");row.append($("span",null,a.title),$("span",null,fmt(a.installs)+" · "+a.score+"★"+(a.days_since_update!=null?" · upd "+a.days_since_update+"d":"")));return row})()));
-  head.onclick=()=>{const o=card.classList.toggle("open");head.setAttribute("aria-expanded",o)};
-  card.append(head,det);list.append(card);
- });
-}).catch(()=>{document.getElementById("meta").textContent="No results yet. In your repo open Actions, choose ASO run, then Run workflow."});
+ D=d;el("meta").textContent="Updated "+new Date(d.updated).toLocaleDateString()+" · country "+d.country.toUpperCase()+" · "+d.rows.filter(r=>r.qualified).length+" of "+d.rows.length+" keywords qualify";
+ render();
+}).catch(()=>{el("meta").textContent="No results yet. In your repo open Actions, choose ASO run, then Run workflow."});
 </script>
 </body>
 </html>
