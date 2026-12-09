@@ -1,0 +1,30 @@
+name: ASO run
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 3 * * 1"
+  push:
+    paths:
+      - keywords.txt
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-play-scraper requests
+      - run: python scraper.py
+      - name: Commit results
+        run: |
+          git config user.name "aso-bot"
+          git config user.email "aso-bot@users.noreply.github.com"
+          git add docs/results.json
+          git diff --staged --quiet || git commit -m "Update ASO results"
+          git push
