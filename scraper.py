@@ -43,15 +43,27 @@ def clamp(x, lo=0.0, hi=1.0):
 
 
 def suggestions(query):
-    try:
-        r = requests.get(
-            "https://market.android.com/suggest/SuggRequest",
-            params={"json": 1, "c": 3, "query": query, "hl": LANG, "gl": COUNTRY},
-            timeout=15,
-        )
-        return [d["s"].lower() for d in json.loads(r.text) if "s" in d]
-    except Exception:
-        return []
+    """Play autocomplete first; falls back to Google web autocomplete."""
+    sources = [
+        ("https://market.android.com/suggest/SuggRequest",
+         {"json": 1, "c": 3, "query": query, "hl": LANG, "gl": COUNTRY}),
+        ("https://suggestqueries.google.com/complete/search",
+         {"client": "firefox", "q": query, "hl": LANG, "gl": COUNTRY}),
+    ]
+    for url, params in sources:
+        try:
+            data = json.loads(requests.get(url, params=params, timeout=15).text)
+            if data and isinstance(data[0], dict):
+                out = [d["s"].lower() for d in data if "s" in d]
+            elif len(data) > 1 and isinstance(data[1], list):
+                out = [str(s).lower() for s in data[1]]
+            else:
+                out = []
+            if out:
+                return out
+        except Exception:
+            continue
+    return []
 
 
 def discover(seeds):
@@ -178,7 +190,8 @@ def main():
     seeds = read_list("seeds.txt")
     my_ids = read_list("my_apps.txt")
     candidates = manual + [c for c in discover(seeds) if c not in manual]
-    print("candidates:", len(candidates))
+    print("autocomplete sample for 'maze':", suggestions("maze")[:5])
+    print("manual keywords:", len(manual), "| seeds:", len(seeds), "| candidates:", len(candidates))
 
     rows = []
     for kw in candidates:
