@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:36:09.799664+00:00",
+ "updated": "2026-12-09T05:51:27.321897+00:00",
  "country": "us",
  "thresholds": {
   "demand_min": 40,
@@ -7,142 +7,23 @@
  },
  "rows": [
   {
-   "keyword": "concurrency:",
-   "opportunity": 46,
-   "demand": 34,
-   "competition": 41,
-   "qualified": false,
+   "keyword": "maze games horror",
+   "opportunity": 62,
+   "demand": 61,
+   "competition": 36,
+   "qualified": true,
    "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
+    "score": 66,
+    "typed_letters": 12,
+    "position": 0
    },
-   "market": 85,
-   "relevance": 20,
-   "hard_rivals": 2,
+   "market": 54,
+   "relevance": 65,
+   "hard_rivals": 1,
    "flags": {
     "stale": false,
     "low_rated": false,
-    "off_intent": true,
-    "newcomers": 1
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Concurrency Currency Converter",
-     "summary": "Convert 3+ currencies at once",
-     "appId": "design.blastoff.exchange",
-     "installs": 197,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 2819
-    },
-    {
-     "title": "Multi Counter - Count up/down",
-     "summary": "Powerful counter management app with unlimited tabs and offline support",
-     "appId": "app.web.thetabcounter",
-     "installs": 10993,
-     "score": 0,
-     "days_since_update": 0,
-     "days_since_release": 1140
-    },
-    {
-     "title": "Concurrency in C#",
-     "summary": "This application aims to be a basic and quick reference for Concurrency in C#",
-     "appId": "com.myapp.concurrencyincharp",
-     "installs": 539,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1863
-    },
-    {
-     "title": "Consistency - Habit Tracker",
-     "summary": "Build habits that stick. One tap, daily streaks, and full stats.",
-     "appId": "io.github.ictsolved.consistency",
-     "installs": 1479,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 255
-    },
-    {
-     "title": "Coin Master",
-     "summary": "Be the Coin Master: attack friends & collect coins in this fun adventure game!",
-     "appId": "com.moonactive.coinmaster",
-     "installs": 350906108,
-     "score": 4.7,
-     "days_since_update": 0,
-     "days_since_release": 3961
-    },
-    {
-     "title": "Concan",
-     "summary": "The classic card game, now on your phone.",
-     "appId": "com.concan.concan",
-     "installs": 1032,
-     "score": 0,
-     "days_since_update": 0,
-     "days_since_release": 168
-    },
-    {
-     "title": "Cony: Estude para CNH",
-     "summary": "Study for the driver's license theory test with questions, topics, and review.",
-     "appId": "com.cony.app",
-     "installs": 3256,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 165
-    },
-    {
-     "title": "Concord: Social & Community",
-     "summary": "Where creators earn and communities live. Discord, Patreon, Ko-fi replacement.",
-     "appId": "com.concord.app.concord",
-     "installs": 20957,
-     "score": 3.2,
-     "days_since_update": 244,
-     "days_since_release": 535
-    },
-    {
-     "title": "Coin Master - Board Adventure",
-     "summary": "ROLL the dice, BUILD your town, and CRUSH your friends' high scores!",
-     "appId": "com.moonactive.cmboard",
-     "installs": 8467117,
-     "score": 4.7,
-     "days_since_update": 2,
-     "days_since_release": 307
-    },
-    {
-     "title": "countdawns - Countdown Widget",
-     "summary": "Beautiful countdown tracker with custom emojis, images, colors & themes. No Ads!",
-     "appId": "com.kenive2634.countdawns",
-     "installs": 9204,
-     "score": 3.4,
-     "days_since_update": 120,
-     "days_since_release": 245
-    }
-   ]
-  },
-  {
-   "keyword": "runs-on: ubuntu-latest",
-   "opportunity": 33,
-   "demand": 40,
-   "competition": 58,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 100,
-   "relevance": 32,
-   "hard_rivals": 3,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": true,
+    "off_intent": false,
     "newcomers": 0
    },
    "my_ranks": {
@@ -153,586 +34,110 @@
    },
    "top": [
     {
-     "title": "Ubuntu Linux App Insights",
-     "summary": "Learn Ubuntu Linux step by step, from basics to server administration",
-     "appId": "com.guide.ubnt",
-     "installs": 768,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 120
+     "title": "Maze: Sinister Play (Mystery)",
+     "summary": "Find hidden objects & solve puzzles during your adventure in this mystery game!",
+     "appId": "com.ffsvideogames.mz5",
+     "installs": 44782,
+     "score": 4.5,
+     "days_since_update": 293,
+     "days_since_release": 538
     },
     {
-     "title": "Learn Ubuntu Linux",
-     "summary": "Your complete guide to Ubuntu Desktop & Server! Master commands & tutorials.",
-     "appId": "com.applixus.learn_ubuntu_linux_tutorial",
-     "installs": 19711,
+     "title": "Maze: Puzzle and Relaxing Game",
+     "summary": "Relax with endless journeys and challenges in a multi-labyrinth game.",
+     "appId": "com.rikudogames.maze",
+     "installs": 32559209,
+     "score": 4.4,
+     "days_since_update": 368,
+     "days_since_release": 2345
+    },
+    {
+     "title": "Horror Maze - Scary Games",
+     "summary": "Horror Game: solve puzzles and complete quests in horror games and scary games.",
+     "appId": "escapehorrorgames.scary.games.rpg.horror.escape.ghost.terror",
+     "installs": 611153,
+     "score": 3.5,
+     "days_since_update": 268,
+     "days_since_release": 1351
+    },
+    {
+     "title": "Super Maze World",
+     "summary": "Be a hero with perfect memory and escape from the maze full of obstacles.",
+     "appId": "sk.alligator.games.mazer",
+     "installs": 35548,
      "score": 4.7,
-     "days_since_update": 10,
-     "days_since_release": 357
+     "days_since_update": 414,
+     "days_since_release": 2716
     },
     {
-     "title": "Learn Ubuntu - Guide",
-     "summary": "Learn Ubuntu App is the pretty guide for Ubuntu Operating System",
-     "appId": "com.thiyagaraaj.learnubuntu",
-     "installs": 107065,
-     "score": 4.6,
-     "days_since_update": 1172,
-     "days_since_release": 5314
+     "title": "Silent Maze - SCP Horror Game",
+     "summary": "Catch me if you can",
+     "appId": "com.synthify.SilentMaze",
+     "installs": 4795699,
+     "score": 2.9,
+     "days_since_update": 346,
+     "days_since_release": 1119
     },
     {
-     "title": "UserLAnd - Linux on Android",
-     "summary": "Ubuntu, Debian, Kali & more on Android: desktop, terminal or VM. No root.",
-     "appId": "tech.ula",
-     "installs": 2175099,
-     "score": 4.5,
-     "days_since_update": 1,
-     "days_since_release": 2975
+     "title": "Scary Maze - Ghost Chase",
+     "summary": "Catch scary ghosts with traps and paint out the haunted maze.",
+     "appId": "hu.ifsoft.pacmazeghosthunt",
+     "installs": 12073,
+     "score": 3.8,
+     "days_since_update": 26,
+     "days_since_release": 1903
     },
     {
-     "title": "Ubuntu - Local Marketplace",
-     "summary": "Buy, sell, and give away items in your community. Trade with trust using Ubuntu.",
-     "appId": "com.africa.marketplace",
-     "installs": 2748,
+     "title": "Shadow Maze: Escape Game",
+     "summary": "Find hidden clues and solve tricky logic puzzles to escape the mystery rooms!",
+     "appId": "air.com.HFG.doorsmystery5",
+     "installs": 6933,
+     "score": 4.2,
+     "days_since_update": 195,
+     "days_since_release": 383
+    },
+    {
+     "title": "Horror Escape: Scary Sneak",
+     "summary": "Dive into a thrilling mystery adventure! Explore scary rooms and solve puzzles.",
+     "appId": "air.com.hfg.scarysneak",
+     "installs": 357428,
+     "score": 4.4,
+     "days_since_update": 21,
+     "days_since_release": 824
+    },
+    {
+     "title": "Horror Maze: Navigate",
+     "summary": "Navigate Horror Maze only with your mouse in this chilling horror game.",
+     "appId": "com.digitalng.limited.horror.maze",
+     "installs": 13447,
      "score": 0,
      "days_since_update": null,
-     "days_since_release": 210
+     "days_since_release": 231
     },
     {
-     "title": "U Linux Launcher\uff1aUbuntu Home",
-     "summary": "Ubuntu-inspired launcher with a desktop-style dock and app drawer.",
-     "appId": "com.aijoy.ubuntu.touch.home",
-     "installs": 6163,
-     "score": 3.7,
-     "days_since_update": 13,
-     "days_since_release": 183
-    },
-    {
-     "title": "Ubuntu EHR",
-     "summary": "Interaction et solidarit\u00e9 mutuelle entre les membres de l'ONG UBUNTU-EHR",
-     "appId": "org.ubuntu.ehr",
-     "installs": 34,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 38
-    },
-    {
-     "title": "Facebook Lite",
-     "summary": "Explore, connect and share your interests with real people",
-     "appId": "com.facebook.lite",
-     "installs": 4311081516,
-     "score": 4.5,
-     "days_since_update": 0,
-     "days_since_release": 3191
-    },
-    {
-     "title": "DistroHopper \u2022 Linux desktop",
-     "summary": "The Linux desktop on your Android device!",
-     "appId": "be.robinj.distrohopper",
-     "installs": 39886,
-     "score": 3.9,
-     "days_since_update": 55,
-     "days_since_release": 3541
-    },
-    {
-     "title": "Brave Private Web Browser, VPN",
-     "summary": "Fast internet with AI, Adblock & VPN. Browse on a safe, incognito web browser.",
-     "appId": "com.brave.browser",
-     "installs": 290454043,
-     "score": 4.8,
-     "days_since_update": 6,
-     "days_since_release": 3710
+     "title": "Scary Maze Game 2.0 (prank)",
+     "summary": "Scare your friends and record their reaction! Play the famous scary maze!",
+     "appId": "com.mobile.bizo.scarymaze2",
+     "installs": 2307134,
+     "score": 3.8,
+     "days_since_update": 23,
+     "days_since_release": 3502
     }
    ]
   },
   {
-   "keyword": "name: aso run",
-   "opportunity": 32,
-   "demand": 40,
+   "keyword": "word horror game",
+   "opportunity": 47,
+   "demand": 50,
    "competition": 59,
    "qualified": false,
    "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
+    "score": 54,
+    "typed_letters": 14,
+    "position": 0
    },
-   "market": 100,
-   "relevance": 33,
-   "hard_rivals": 3,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": true,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Om Nom: Run",
-     "summary": "Run for glory in this endless runner with Om Nom, Om Nelle, and their friends!",
-     "appId": "com.zeptolab.omnomrun.google",
-     "installs": 47645110,
-     "score": 3.8,
-     "days_since_update": 19,
-     "days_since_release": 2484
-    },
-    {
-     "title": "Orka Run: Adaptive Race Plans",
-     "summary": "Adaptive AI training system with elite marathon coaches at your tips",
-     "appId": "com.getfitainative.ORKARUNAPP",
-     "installs": 87,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 192
-    },
-    {
-     "title": "Pathbound: Running RPG",
-     "summary": "Turn real runs into an RPG adventure. First week free, then a subscription.",
-     "appId": "co.pyreal.pathbound",
-     "installs": 10447,
-     "score": 4.5,
-     "days_since_update": 51,
-     "days_since_release": 121
-    },
-    {
-     "title": "Shaman Run",
-     "summary": "Use the animal spirits to reach the end!",
-     "appId": "com.YsoCorp.ShamanRun",
-     "installs": 5284303,
-     "score": 4.0,
-     "days_since_update": 183,
-     "days_since_release": 1902
-    },
-    {
-     "title": "Runes Reading - Runic Cross",
-     "summary": "The Runic Cross is a divination app for you immerse into the runes readings",
-     "appId": "com.Vihart.RunesReadingRunicDivinationCross",
-     "installs": 3617,
-     "score": 4,
-     "days_since_update": 136,
-     "days_since_release": 2055
-    },
-    {
-     "title": "Fun Run 4: Multiplayer Racing",
-     "summary": "Race in a PvP multiplayer game with your friends. Team up & strategize to win!",
-     "appId": "com.dirtybit.fire",
-     "installs": 3299838,
-     "score": 4.8,
-     "days_since_update": 7,
-     "days_since_release": 1150
-    },
-    {
-     "title": "Run",
-     "summary": "Run. Do not slow down. Do not fall off. Do not give up.",
-     "appId": "com.kongregate.mobile.run.google",
-     "installs": 22468105,
-     "score": 4.7,
-     "days_since_update": 1203,
-     "days_since_release": 4746
-    },
-    {
-     "title": "Norse Runes: Oracle Numerology",
-     "summary": "Norse runes, oracle readings, meanings, daily horoscope and numerology profile.",
-     "appId": "com.hoa.runas.all",
-     "installs": 435,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 244
-    },
-    {
-     "title": "Pet Run - Puppy Dog Game",
-     "summary": "Cute Pet Care and Running! Play mini games and love your dog or cat!",
-     "appId": "com.aceviral.petrun",
-     "installs": 78149489,
-     "score": 4.5,
-     "days_since_update": 1,
-     "days_since_release": 4065
-    },
-    {
-     "title": "Temple Run",
-     "summary": "The original endless runner",
-     "appId": "com.imangi.templerun",
-     "installs": 971622684,
-     "score": 4.2,
-     "days_since_update": 0,
-     "days_since_release": 5371
-    }
-   ]
-  },
-  {
-   "keyword": "exit 0",
-   "opportunity": 30,
-   "demand": 23,
-   "competition": 34,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 57,
+   "market": 43,
    "relevance": 35,
-   "hard_rivals": 1,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": true,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "E.X.I.T \u2161 - Escape Game -",
-     "summary": "Short 3D escape game",
-     "appId": "net.kotorinosu.exit2",
-     "installs": 210374,
-     "score": 4.3,
-     "days_since_update": 431,
-     "days_since_release": 3221
-    },
-    {
-     "title": "EXIT Realty Connect",
-     "summary": "EXIT Realty Connect, home search and resource center.",
-     "appId": "com.exit.exitrealtyconnect",
-     "installs": 17399,
-     "score": 4.4,
-     "days_since_update": 81,
-     "days_since_release": 2743
-    },
-    {
-     "title": "Exit Games : The Escape Origin",
-     "summary": "This is a puzzle escape-room game where you solve clues, find hidden objects",
-     "appId": "com.exitgamestudio.theescapeorigin",
-     "installs": 562,
-     "score": 0,
-     "days_since_update": 207,
-     "days_since_release": 282
-    },
-    {
-     "title": "Exit Zero",
-     "summary": "High-speed street racing, powerful cars, and endless adrenaline!",
-     "appId": "com.aetheriongames.exitzero",
-     "installs": 28,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 186
-    },
-    {
-     "title": "E.X.I.T - Escape Game -",
-     "summary": "Short 3D escape game",
-     "appId": "net.kotorinosu.exit",
-     "installs": 165602,
-     "score": 4.3,
-     "days_since_update": 431,
-     "days_since_release": 3386
-    },
-    {
-     "title": "iExit Interstate Exit Guide",
-     "summary": "iExit tells you what's ahead when driving on the interstate.",
-     "appId": "com.metrocket.iexitapp",
-     "installs": 549307,
-     "score": 3.9,
-     "days_since_update": 169,
-     "days_since_release": 5006
-    },
-    {
-     "title": "EXIT: Side Income to FIRE",
-     "summary": "Plan your path to financial independence with side income projections.",
-     "appId": "com.argusdev.exit",
-     "installs": 62,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 153
-    },
-    {
-     "title": "GoPro Quik: Video Editor",
-     "summary": "Auto video maker with music & exclusive filters. Video editing made simple.",
-     "appId": "com.gopro.smarty",
-     "installs": 51908486,
-     "score": 4.5,
-     "days_since_update": 0,
-     "days_since_release": 5140
-    },
-    {
-     "title": "EXIT \u2013 The Curse of Ophir",
-     "summary": "Uncover the ancient secrets of the mysterious Hotel Ophir to escape.",
-     "appId": "com.usm.exitcurseofophir",
-     "installs": 14031,
-     "score": 4.2,
-     "days_since_update": 365,
-     "days_since_release": 1905
-    },
-    {
-     "title": "No Exit: Escape Rooms",
-     "summary": "Escape locked rooms. Crack codes. Explore ancient mysteries",
-     "appId": "com.noexit.mint",
-     "installs": 861,
-     "score": 2.6,
-     "days_since_update": 62,
-     "days_since_release": 205
-    }
-   ]
-  },
-  {
-   "keyword": "- run: pip install google-play-scraper requests",
-   "opportunity": 28,
-   "demand": 15,
-   "competition": 35,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 38,
-   "relevance": 4,
-   "hard_rivals": 1,
-   "flags": {
-    "stale": false,
-    "low_rated": true,
-    "off_intent": true,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "iScrap: National Scrap Prices",
-     "summary": "Yards, News, & Market Trends",
-     "appId": "com.iscrap.android2",
-     "installs": 552513,
-     "score": 3.5,
-     "days_since_update": 49,
-     "days_since_release": 4818
-    },
-    {
-     "title": "Scrap Gold Pro",
-     "summary": "Scrap gold calculator with live spot prices and one-tap customer quotes.",
-     "appId": "com.plusdt.scrapgoldpro",
-     "installs": 12750,
-     "score": 3.8,
-     "days_since_update": 72,
-     "days_since_release": 3082
-    },
-    {
-     "title": "Portal PIPQ",
-     "summary": "Portal PIPQ adalah aplikasi berisi informasi dan update kegiatan PIPQ",
-     "appId": "net.paramartha.pipq",
-     "installs": 876,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 721
-    },
-    {
-     "title": "PIP Camera, photo Editor & Col",
-     "summary": "Make your pictures more beautiful with pip editor and make awesome with filters",
-     "appId": "com.beetech.pip.camera.editor.collage",
-     "installs": 9920,
-     "score": 4,
-     "days_since_update": 53,
-     "days_since_release": 1841
-    },
-    {
-     "title": "Peggle Blast",
-     "summary": "Shoot and pop pegs with an exciting saga of magical levels in Peggle Blast! \ud83e\udd84\ud83e\udd84",
-     "appId": "com.ea.game.pegglex_row",
-     "installs": 11205114,
-     "score": 2.7,
-     "days_since_update": 4,
-     "days_since_release": 4391
-    },
-    {
-     "title": "Scrappage",
-     "summary": "In this rogue-lite twin stick shooter, death awaits you behind every corner.",
-     "appId": "com.Geekspree.Scrappage",
-     "installs": 70,
-     "score": 2.8,
-     "days_since_update": 59,
-     "days_since_release": 963
-    },
-    {
-     "title": "CrawlNScrape",
-     "summary": "CrawlNScrape: Ethical Android Internet Bot: Crawl Wherever! Scrape Whatever!",
-     "appId": "aaa.mickwebsite.CrawlNScrape",
-     "installs": 194,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1146
-    },
-    {
-     "title": "PyPack - PIP Package Builder",
-     "summary": "Publish Python packages to PyPI directly from your phone.",
-     "appId": "com.codeninja.pypack",
-     "installs": 18,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 198
-    },
-    {
-     "title": "ScrapAd",
-     "summary": "Your global platform for trading scrap and recyclable metals.",
-     "appId": "com.scrapad.mobile.scrapad_mobile",
-     "installs": 14538,
-     "score": 0,
-     "days_since_update": 384,
-     "days_since_release": 891
-    },
-    {
-     "title": "Scrap Clicker 2",
-     "summary": "A new incremental Clicker Game!",
-     "appId": "com.scrap.clicker.android",
-     "installs": 2285579,
-     "score": 4.6,
-     "days_since_update": 63,
-     "days_since_release": 3574
-    }
-   ]
-  },
-  {
-   "keyword": "git add docs/results.json docs/history.json",
-   "opportunity": 28,
-   "demand": 40,
-   "competition": 66,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 100,
-   "relevance": 15,
-   "hard_rivals": 3,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": true,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Google Docs",
-     "summary": "Create, edit, and collaborate online with Google Docs, part of Google Workspace.",
-     "appId": "com.google.android.apps.docs.editors.docs",
-     "installs": 1974832775,
-     "score": 4.7,
-     "days_since_update": 1,
-     "days_since_release": 4606
-    },
-    {
-     "title": "Json Genie: JSON Viewer/Editor",
-     "summary": "Simple, stable JSON viewer and editor. Open, fix and change any JSON file.",
-     "appId": "com.tuyware.jsongenie",
-     "installs": 7450456,
-     "score": 4.0,
-     "days_since_update": 5,
-     "days_since_release": 3950
-    },
-    {
-     "title": "JSON Toolkit: Editor & Creator",
-     "summary": "View, edit, format, validate, compare, and convert JSON files on Android.",
-     "appId": "com.stupendous.jsonviewer.rp",
-     "installs": 118484,
-     "score": 3.5,
-     "days_since_update": 90,
-     "days_since_release": 1663
-    },
-    {
-     "title": "JSONPad - JSON Viewer & Editor",
-     "summary": "A fast and private JSON viewer and editor with formatting and JSONPath search.",
-     "appId": "de.colinschmale.jsonpad",
-     "installs": 359,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 98
-    },
-    {
-     "title": "GitHub",
-     "summary": "Triage notifications, review, comment, and merge, right from your mobile device",
-     "appId": "com.github.android",
-     "installs": 19947033,
-     "score": 4.8,
-     "days_since_update": 5,
-     "days_since_release": 2489
-    },
-    {
-     "title": "JSON Viewer, Editor & Opener",
-     "summary": "JSON viewer, editor & formatter with tree view. Validate, beautify & share JSON",
-     "appId": "in.garoono.jsonviewer",
-     "installs": 4129,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 239
-    },
-    {
-     "title": "JSON Viewer & Editor - JSONLab",
-     "summary": "Professional JSON Editor. Visualize, Edit, Validate & Convert to Excel/PDF.",
-     "appId": "com.livinlabs.jsonforge",
-     "installs": 14606,
-     "score": 4.2,
-     "days_since_update": 8,
-     "days_since_release": 305
-    },
-    {
-     "title": "Google Drive",
-     "summary": "Store, access, and share securely with Google Drive, part of Google Workspace.",
-     "appId": "com.google.android.apps.docs",
-     "installs": 14790352917,
-     "score": 4.3,
-     "days_since_update": 0,
-     "days_since_release": 5705
-    },
-    {
-     "title": "OpenDocument Reader Pro",
-     "summary": "Document reader & file editor for Libreoffice & OpenOffice | ODF: ODT, ODS +more",
-     "appId": "at.tomtasche.reader.pro",
-     "installs": 9079,
-     "score": 4.5,
-     "days_since_update": 2,
-     "days_since_release": 2224
-    },
-    {
-     "title": "JSON & XML Tool - JSON Editor",
-     "summary": "JSON & XML Tool is the ultimate XML Creator, JSON Editor, JSON Creator & Viewer",
-     "appId": "com.vibo.jsontool",
-     "installs": 1577986,
-     "score": 4.0,
-     "days_since_update": 61,
-     "days_since_release": 3647
-    }
-   ]
-  },
-  {
-   "keyword": "if git diff --staged --quiet; then",
-   "opportunity": 25,
-   "demand": 29,
-   "competition": 77,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 73,
-   "relevance": 20,
    "hard_rivals": 6,
    "flags": {
     "stale": false,
@@ -748,1306 +153,116 @@
    },
    "top": [
     {
-     "title": "Goddess Diff",
-     "summary": "Find the differences!",
-     "appId": "com.gp.qsnmale.beauty.goddessdiff",
-     "installs": 334099,
+     "title": "Scary Teacher : Word Games",
+     "summary": "Are you brave enough to learn from the Scary Teacher Word Puzzle Game?",
+     "appId": "com.zatg.scaryteacher.wordgame",
+     "installs": 4435526,
+     "score": 4.1,
+     "days_since_update": 372,
+     "days_since_release": 2665
+    },
+    {
+     "title": "The Letter - Horror Novel Game",
+     "summary": "The Letter is the scariest horror visual novel game that is filled with mystery.",
+     "appId": "com.yym.theletter",
+     "installs": 1979598,
      "score": 4.5,
-     "days_since_update": 123,
-     "days_since_release": 124
+     "days_since_update": 157,
+     "days_since_release": 3327
     },
     {
-     "title": "The Stage -  No Way Out",
-     "summary": "Interactive Horror Game",
-     "appId": "eu.spielwerk.thestage",
-     "installs": 83375,
-     "score": 4.5,
-     "days_since_update": 106,
-     "days_since_release": 547
-    },
-    {
-     "title": "The Office Quest",
-     "summary": "A comical escape adventure!",
-     "appId": "com.sheep.theofficequest",
-     "installs": 1702554,
-     "score": 4.3,
-     "days_since_update": 128,
-     "days_since_release": 3519
-    },
-    {
-     "title": "Find Differences: Brain Test",
-     "summary": "Spot the hidden differences and have fun in logic and relaxing puzzle game",
-     "appId": "com.finddifferences.braintest",
-     "installs": 133793,
-     "score": 4.8,
-     "days_since_update": 92,
-     "days_since_release": 740
-    },
-    {
-     "title": "No Humanity - The Hardest Game",
-     "summary": "We hate our players and we love to see you struggle and suffer...",
-     "appId": "com.sweatychair.lastofhumanity",
-     "installs": 11480745,
+     "title": "WonderEnd 0",
+     "summary": "Immerse yourself in this psychological survival game known as WonderEnd 0.",
+     "appId": "air.com.lunime.wonderend0",
+     "installs": 1988385,
      "score": 4.6,
-     "days_since_update": 127,
-     "days_since_release": 4332
-    },
-    {
-     "title": "Find Differences Search & Spot",
-     "summary": "Can you find all the differences? Relax, enjoy, and test your attention skills!",
-     "appId": "com.DifLabs.Differences",
-     "installs": 39588925,
-     "score": 4.9,
-     "days_since_update": 13,
-     "days_since_release": 1853
-    },
-    {
-     "title": "Differences - Find & Spot It",
-     "summary": "Can you spot all differences in 10k+ pics? Relax with Find the Difference games!",
-     "appId": "find.difference.spot.differences.hidden.puzzle.games.free",
-     "installs": 31184779,
-     "score": 4.9,
-     "days_since_update": 0,
-     "days_since_release": 835
-    },
-    {
-     "title": "Differences - Find Differences",
-     "summary": "Can you find the differences? Relax and enjoy with spot the difference games!",
-     "appId": "cos.mos.finddiff",
-     "installs": 818257,
-     "score": 4.9,
-     "days_since_update": 7,
-     "days_since_release": 664
-    },
-    {
-     "title": "Differences - find & spot them",
-     "summary": "Spot all differences! Test your attention with find the difference games!",
-     "appId": "com.easybrain.find.the.difference",
-     "installs": 61444310,
-     "score": 4.6,
-     "days_since_update": 4,
-     "days_since_release": 2182
-    },
-    {
-     "title": "The Girl in the Window",
-     "summary": "You have been trapped in a scary house. Solve the puzzles to escape.",
-     "appId": "air.com.darkdome.girlinthewindow",
-     "installs": 10918746,
-     "score": 4.7,
-     "days_since_update": 28,
-     "days_since_release": 2566
-    }
-   ]
-  },
-  {
-   "keyword": "exit 1",
-   "opportunity": 25,
-   "demand": 40,
-   "competition": 71,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 100,
-   "relevance": 15,
-   "hard_rivals": 4,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": true,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "iExit Interstate Exit Guide",
-     "summary": "iExit tells you what's ahead when driving on the interstate.",
-     "appId": "com.metrocket.iexitapp",
-     "installs": 549307,
-     "score": 3.9,
-     "days_since_update": 169,
-     "days_since_release": 5006
-    },
-    {
-     "title": "Exit Games : The Escape Origin",
-     "summary": "This is a puzzle escape-room game where you solve clues, find hidden objects",
-     "appId": "com.exitgamestudio.theescapeorigin",
-     "installs": 562,
-     "score": 0,
-     "days_since_update": 207,
-     "days_since_release": 282
-    },
-    {
-     "title": "EXIT \u2013 Trial of the Griffin",
-     "summary": "Can you uncover the secrets of Greifenstein Castle and escape?",
-     "appId": "com.usm.exitgriffin",
-     "installs": 5499,
-     "score": 4.2,
-     "days_since_update": 365,
-     "days_since_release": 1358
-    },
-    {
-     "title": "E.X.I.T - Escape Game -",
-     "summary": "Short 3D escape game",
-     "appId": "net.kotorinosu.exit",
-     "installs": 165602,
-     "score": 4.3,
-     "days_since_update": 431,
-     "days_since_release": 3386
-    },
-    {
-     "title": "Disney+",
-     "summary": "Stream and download your favorite movies, TV shows & Originals on Disney+",
-     "appId": "com.disney.disneyplus",
-     "installs": 616295168,
-     "score": 4.4,
-     "days_since_update": 6,
-     "days_since_release": 2588
-    },
-    {
-     "title": "Waze Navigation & Live Traffic",
-     "summary": "Avoid delays. Get real-time GPS navigation, safety alerts and live traffic.",
-     "appId": "com.waze",
-     "installs": 692385824,
-     "score": 4.4,
-     "days_since_update": 7,
-     "days_since_release": null
-    },
-    {
-     "title": "WhatsApp",
-     "summary": "Simple. Reliable. Private.",
-     "appId": "com.whatsapp",
-     "installs": 12591578920,
-     "score": 4.6,
-     "days_since_update": 0,
-     "days_since_release": 5896
-    },
-    {
-     "title": "Instagram",
-     "summary": "Create & share photos, stories, & reels with friends you love",
-     "appId": "com.instagram.android",
-     "installs": 7925654817,
-     "score": 4.0,
-     "days_since_update": 0,
-     "days_since_release": 5363
-    },
-    {
-     "title": "Microsoft Teams",
-     "summary": "Chat, meet, and collaborate to achieve more together, all in one place on Teams",
-     "appId": "com.microsoft.teams",
-     "installs": 663088261,
-     "score": 4.7,
-     "days_since_update": 1,
-     "days_since_release": 3689
-    },
-    {
-     "title": "TikTok - Videos, Shop & LIVE",
-     "summary": "Join your friends and discover videos you love, only on TikTok",
-     "appId": "com.zhiliaoapp.musically",
-     "installs": 4817194302,
-     "score": 3.9,
-     "days_since_update": 0,
-     "days_since_release": 4171
-    }
-   ]
-  },
-  {
-   "keyword": "cancel-in-progress: false",
-   "opportunity": 22,
-   "demand": 24,
-   "competition": 58,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 61,
-   "relevance": 15,
-   "hard_rivals": 1,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": true,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Progress \u2013 Project Tracker",
-     "summary": "Track tasks & goals, and watch your progress bar fill as you get things done.",
-     "appId": "jp.moo.myworks.progressofproject",
-     "installs": 417820,
-     "score": 4.1,
-     "days_since_update": 57,
-     "days_since_release": 4311
-    },
-    {
-     "title": "Simple Progress Tracker",
-     "summary": "Easily add tasks and track/manage your progress with a push of a button",
-     "appId": "com.Qookie.SimpleProgressTracker",
-     "installs": 45115,
-     "score": 3.7,
-     "days_since_update": 41,
-     "days_since_release": 2355
-    },
-    {
-     "title": "Pros & Cons \u2013 Choice Helper",
-     "summary": "Weigh pros and cons with AI. Make smart choices, compare options & decide!",
-     "appId": "com.mattcianna.pros_cons",
-     "installs": 39338,
-     "score": 4.2,
-     "days_since_update": 4,
-     "days_since_release": 2439
-    },
-    {
-     "title": "Content - Workspace ONE",
-     "summary": "Omnissa Workspace ONE",
-     "appId": "com.airwatch.contentlocker",
-     "installs": 1822731,
-     "score": 4.0,
-     "days_since_update": 2,
-     "days_since_release": 5217
-    },
-    {
-     "title": "QuickBooks Workforce",
-     "summary": "QuickBooks Workforce lets teams view pay info and track time in one place.",
-     "appId": "com.tsheets.android.hammerhead",
-     "installs": 5747297,
-     "score": 4.6,
-     "days_since_update": 4,
-     "days_since_release": 4817
-    },
-    {
-     "title": "ContentStudio: Social Manager",
-     "summary": "AI content, schedule, automate",
-     "appId": "com.muneeb.contentstudio",
-     "installs": 22992,
-     "score": 3.9,
-     "days_since_update": 6,
-     "days_since_release": 2920
-    },
-    {
-     "title": "Google Analytics",
-     "summary": "The official Google Analytics mobile app: check key metrics & real-time data.",
-     "appId": "com.google.android.apps.giant",
-     "installs": 11038811,
-     "score": 4.0,
-     "days_since_update": 35,
-     "days_since_release": 5276
-    },
-    {
-     "title": "AgendaPro Business",
-     "summary": "App to schedule appointments at beauty salons, spas, barbershops, clinics and more",
-     "appId": "com.ionicframework.agendaproappiframe903400",
-     "installs": 218149,
-     "score": 3.8,
-     "days_since_update": 3,
-     "days_since_release": 2942
-    },
-    {
-     "title": "Countdown - Pretty Progress",
-     "summary": "Day tracker & count down widget. Count how many days until events and time left",
-     "appId": "com.keinois.prettyprogress",
-     "installs": 233284,
-     "score": 4.3,
-     "days_since_update": 7,
-     "days_since_release": 771
-    },
-    {
-     "title": "Google Ads",
-     "summary": "Stay connected to your Google Ads campaigns on the go.",
-     "appId": "com.google.android.apps.adwords",
-     "installs": 47596583,
-     "score": 4.0,
-     "days_since_update": 26,
-     "days_since_release": 4298
-    }
-   ]
-  },
-  {
-   "keyword": "done",
-   "opportunity": 22,
-   "demand": 40,
-   "competition": 78,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 100,
-   "relevance": 40,
-   "hard_rivals": 6,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 1
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Done \u2014  Todo lists & Widget",
-     "summary": "Simple & minimal checklists",
-     "appId": "co.craafted.done",
-     "installs": 74689,
-     "score": 4.2,
-     "days_since_update": 59,
-     "days_since_release": 2133
-    },
-    {
-     "title": "Google Assistant",
-     "summary": "Get things done faster and easier",
-     "appId": "com.google.android.apps.googleassistant",
-     "installs": 6317564353,
-     "score": 3.7,
-     "days_since_update": 260,
-     "days_since_release": 3353
-    },
-    {
-     "title": "DONE \u2013 Food Delivery App",
-     "summary": "Food, grocery, flowers, gifts\u2014DONE delivers it all. Anytime. Anywhere..",
-     "appId": "done.ma",
-     "installs": 324823,
-     "score": 3.8,
-     "days_since_update": 294,
-     "days_since_release": 604
-    },
-    {
-     "title": "Microsoft Copilot",
-     "summary": "Work smarter with intelligence for writing, planning, organizing & productivity.",
-     "appId": "com.microsoft.office.officehubrow",
-     "installs": 1666172429,
-     "score": 4.4,
-     "days_since_update": 5,
-     "days_since_release": 2488
-    },
-    {
-     "title": "Zoom Workplace",
-     "summary": "AI-native meetings, chat, phone, docs \u2014 all in one app",
-     "appId": "us.zoom.videomeetings",
-     "installs": 1497902345,
-     "score": 4.1,
-     "days_since_update": 22,
-     "days_since_release": 5067
-    },
-    {
-     "title": "Microsoft Teams",
-     "summary": "Chat, meet, and collaborate to achieve more together, all in one place on Teams",
-     "appId": "com.microsoft.teams",
-     "installs": 663088261,
-     "score": 4.7,
-     "days_since_update": 1,
-     "days_since_release": 3689
-    },
-    {
-     "title": "Microsoft Edge",
-     "summary": "What starts here, gets done here.",
-     "appId": "com.microsoft.emmx",
-     "installs": 190172541,
-     "score": 4.7,
-     "days_since_update": 2,
-     "days_since_release": 3297
-    },
-    {
-     "title": "Google Tasks",
-     "summary": "Stay on top of your to-dos with Google Tasks, part of Google Workspace.",
-     "appId": "com.google.android.apps.tasks",
-     "installs": 41655998,
-     "score": 4.6,
-     "days_since_update": 5,
-     "days_since_release": 3151
-    },
-    {
-     "title": "Google Lens",
-     "summary": "Translate words, identify plants, find products, & more\u2014using just your camera",
-     "appId": "com.google.ar.lens",
-     "installs": 4051956145,
-     "score": 4.7,
-     "days_since_update": 490,
-     "days_since_release": 3110
-    },
-    {
-     "title": "Muse from Meta",
-     "summary": "Your personal AI agent",
-     "appId": "com.facebook.aura",
-     "installs": 22696060,
-     "score": 4.8,
-     "days_since_update": 3,
-     "days_since_release": 100
-    }
-   ]
-  },
-  {
-   "keyword": "on:",
-   "opportunity": 19,
-   "demand": 32,
-   "competition": 74,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 79,
-   "relevance": 30,
-   "hard_rivals": 5,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": true,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "On: Shop Shoes & Apparel",
-     "summary": "Fast Shopping & Fresh Drops",
-     "appId": "com.on_running.on_app",
-     "installs": 971637,
-     "score": 4.8,
-     "days_since_update": 11,
-     "days_since_release": 967
-    },
-    {
-     "title": "Nike: Engineered for Athletes",
-     "summary": "Shop the latest gifts from Nike & Jordan: shoes, apparel & sport innovations",
-     "appId": "com.nike.omega",
-     "installs": 111469722,
-     "score": 4.7,
-     "days_since_update": 26,
-     "days_since_release": 3781
-    },
-    {
-     "title": "adidas: Shop Shoes & Clothing",
-     "summary": "Shop shoes, sneakers, activewear, and clothes from the adidas shopping app",
-     "appId": "com.adidas.app",
-     "installs": 95666309,
-     "score": 4.7,
-     "days_since_update": 4,
-     "days_since_release": 3321
-    },
-    {
-     "title": "Nike SNKRS: Shoes & Streetwear",
-     "summary": "Shop and reserve men's & women's footwear, apparel, & style from Nike and Jordan",
-     "appId": "com.nike.snkrs",
-     "installs": 13282397,
-     "score": 4.2,
-     "days_since_update": 19,
-     "days_since_release": 3957
-    },
-    {
-     "title": "Champs Sports: Shoes & Apparel",
-     "summary": "The Champs Sports app has the tools you need to keep your shoe game fresh",
-     "appId": "com.champssports.champssports",
-     "installs": 2055531,
-     "score": 4.8,
-     "days_since_update": 25,
-     "days_since_release": 4124
-    },
-    {
-     "title": "Hibbett - Sneakers & Clothing",
-     "summary": "Sneakers, Sports Shoes, Athletic Apparel, Gear & Equipment for Men, Women & Kids",
-     "appId": "com.hibbett.android",
-     "installs": 2009215,
-     "score": 4.8,
-     "days_since_update": 32,
-     "days_since_release": 3187
-    },
-    {
-     "title": "Shiekh Shoes: Shop Releases",
-     "summary": "Discover sneaker drops, fresh shoes & fashion. Shop the latest releases now.",
-     "appId": "com.shiekh.android",
-     "installs": 231463,
-     "score": 4.8,
-     "days_since_update": 61,
-     "days_since_release": 3472
-    },
-    {
-     "title": "Academy Sports + Outdoors",
-     "summary": "Shop, find savings offers and locate nearby stores for sports and outdoor gear.",
-     "appId": "com.academy.android",
-     "installs": 1851499,
-     "score": 4.8,
-     "days_since_update": 34,
-     "days_since_release": 1892
-    },
-    {
-     "title": "GOAT \u2013 Sneakers & Apparel",
-     "summary": "Shop authentic sneakers and designer brands from the past, present and future.",
-     "appId": "com.airgoat.goat",
-     "installs": 12463850,
-     "score": 3.7,
-     "days_since_update": 4,
-     "days_since_release": 4139
-    },
-    {
-     "title": "Stadium Goods - Buy Sneakers",
-     "summary": "Sneakers Apparel Collectibles",
-     "appId": "com.gpshopper.stadiumgoods",
-     "installs": 838646,
-     "score": 4.6,
-     "days_since_update": 21,
-     "days_since_release": 3338
-    }
-   ]
-  },
-  {
-   "keyword": "- uses: actions/checkout@v4",
-   "opportunity": 18,
-   "demand": 40,
-   "competition": 82,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 100,
-   "relevance": 8,
-   "hard_rivals": 6,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": true,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Google Maps",
-     "summary": "Real-time GPS navigation & local suggestions for food, events, & activities",
-     "appId": "com.google.android.apps.maps",
-     "installs": 22937249032,
-     "score": 3.5,
-     "days_since_update": 0,
-     "days_since_release": null
-    },
-    {
-     "title": "Messenger",
-     "summary": "Useful. Social. Expressive.",
-     "appId": "com.facebook.orca",
-     "installs": 8006324295,
-     "score": 4.7,
-     "days_since_update": 0,
-     "days_since_release": 4696
-    },
-    {
-     "title": "YouTube Music",
-     "summary": "The world of music dedicated to you",
-     "appId": "com.google.android.apps.youtube.music",
-     "installs": 8347528455,
-     "score": 4.4,
-     "days_since_update": 5,
-     "days_since_release": 4045
-    },
-    {
-     "title": "Gmail",
-     "summary": "Connect, create, and collaborate with Gmail, part of Google Workspace.",
-     "appId": "com.google.android.gm",
-     "installs": 22598764270,
-     "score": 4.1,
-     "days_since_update": 5,
-     "days_since_release": 5923
-    },
-    {
-     "title": "PUBG MOBILE",
-     "summary": "Choice of Over 1 Billion Players! Ultimate Battle Royale On Mobile\uff01",
-     "appId": "com.tencent.ig",
-     "installs": 1130013022,
-     "score": 4.3,
-     "days_since_update": 36,
-     "days_since_release": 3187
-    },
-    {
-     "title": "PayPal - Pay, Send, Save",
-     "summary": "The PayPal app is the secure way to send and receive money, shop and pay in 4.",
-     "appId": "com.paypal.android.p2pmobile",
-     "installs": 508227594,
-     "score": 4.2,
-     "days_since_update": 4,
-     "days_since_release": null
-    },
-    {
-     "title": "Microsoft Edge",
-     "summary": "What starts here, gets done here.",
-     "appId": "com.microsoft.emmx",
-     "installs": 190172541,
-     "score": 4.7,
-     "days_since_update": 2,
-     "days_since_release": 3297
-    },
-    {
-     "title": "Brawl Stars",
-     "summary": "Bring the action! Brawl for the glory in multiplayer battle royale games.",
-     "appId": "com.supercell.brawlstars",
-     "installs": 560536324,
-     "score": 4.2,
-     "days_since_update": 18,
-     "days_since_release": 2919
-    },
-    {
-     "title": "Call of Duty\u00ae: Mobile",
-     "summary": "Online multiplayer PvP FPS shooter with Battle Royale and Ranked Action!",
-     "appId": "com.activision.callofduty.shooter",
-     "installs": 435208866,
-     "score": 4.3,
-     "days_since_update": 29,
-     "days_since_release": 2627
-    },
-    {
-     "title": "Fetch: Earn Rewards Every Day",
-     "summary": "The easiest way to earn on your daily shopping. Scan receipts and get rewarded.",
-     "appId": "com.fetchrewards.fetchrewards.hop",
-     "installs": 31372314,
-     "score": 4.8,
-     "days_since_update": 0,
-     "days_since_release": 3654
-    }
-   ]
-  },
-  {
-   "keyword": "for i in 1 2 3; do",
-   "opportunity": 17,
-   "demand": 40,
-   "competition": 74,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 100,
-   "relevance": 58,
-   "hard_rivals": 5,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "1 2 3 4 Player Games - Offline",
-     "summary": "Play fun multiplayer games with friends on one device! Two, Three, Four players!",
-     "appId": "com.JindoBlu.FourPlayers",
-     "installs": 140551995,
-     "score": 4.5,
-     "days_since_update": 12,
-     "days_since_release": 1456
-    },
-    {
-     "title": "2Do: To Do List & Planner",
-     "summary": "Organize tasks, plan your agenda and set reminders for work and everyday life.",
-     "appId": "com.guidedways.android2do",
-     "installs": 194562,
-     "score": 4.0,
-     "days_since_update": 2,
-     "days_since_release": 5397
-    },
-    {
-     "title": "1 2 3 4 Players Fun Mini Games",
-     "summary": "Compete with your friends and challenge in minigames, 1 2 3 4 players games.",
-     "appId": "com.party.mini.offline.duel.games.challenge",
-     "installs": 736550,
-     "score": 3.9,
-     "days_since_update": 424,
-     "days_since_release": 1625
-    },
-    {
-     "title": "123 Numbers: Counting for kids",
-     "summary": "Preschool math: Learn to count and basic numbers for toddlers aged 2-6",
-     "appId": "com.didactoons.games.learning.dots_123",
-     "installs": 303123,
-     "score": 4.2,
-     "days_since_update": 132,
-     "days_since_release": 2561
-    },
-    {
-     "title": "2 3 4 Player Mini Games",
-     "summary": "Play with your friends in 30 different mini games! for 2 3 and 4 players!",
-     "appId": "com.ction.playergames",
-     "installs": 478308665,
-     "score": 4.3,
-     "days_since_update": 4,
-     "days_since_release": 3226
-    },
-    {
-     "title": "Block Blast!",
-     "summary": "Enjoy relaxing puzzle games and offline games anytime, no WiFi needed!",
-     "appId": "com.block.juggle",
-     "installs": 1151729253,
-     "score": 4.8,
-     "days_since_update": 0,
-     "days_since_release": 1538
-    },
-    {
-     "title": "Stumble Guys",
-     "summary": "Fun knockout battle royale, play with your friends!",
-     "appId": "com.kitkagames.fallbuddies",
-     "installs": 492201013,
-     "score": 4.7,
-     "days_since_update": 13,
-     "days_since_release": 2267
-    },
-    {
-     "title": "PlayBox: 1 2 3 4 Mini Games",
-     "summary": "Play fun offline 1, 2, 3 & 4 player mini games with friends on a single device!",
-     "appId": "com.RC70.playbox.mini.games",
-     "installs": 57723,
-     "score": 0,
-     "days_since_update": 1,
-     "days_since_release": 71
-    },
-    {
-     "title": "Royal Match",
-     "summary": "Decorate King Robert's Castle by solving puzzles along the way!",
-     "appId": "com.dreamgames.royalmatch",
-     "installs": 388678560,
-     "score": 4.6,
-     "days_since_update": 1,
-     "days_since_release": 2113
-    },
-    {
-     "title": "Google TV",
-     "summary": "Easily discover, watch, and stream your favorite movies and shows in one place",
-     "appId": "com.google.android.videos",
-     "installs": 12327355989,
-     "score": 3.9,
-     "days_since_update": 22,
-     "days_since_release": 5668
-    }
-   ]
-  },
-  {
-   "keyword": "permissions:",
-   "opportunity": 16,
-   "demand": 13,
-   "competition": 23,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 32,
-   "relevance": 100,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "App Permission Manager",
-     "summary": "Review app permissions, manage access and check permission activity.",
-     "appId": "com.shexa.permissionmanager",
-     "installs": 8723313,
-     "score": 4.1,
-     "days_since_update": 39,
-     "days_since_release": 3270
-    },
-    {
-     "title": "Permission Manager X",
-     "summary": "eXtended Permission Manager - a small app to manage permissions and AppOps",
-     "appId": "com.mirfatif.permissionmanagerx",
-     "installs": 6068,
-     "score": 4.6,
-     "days_since_update": 1,
-     "days_since_release": 2230
-    },
-    {
-     "title": "Apps Permission Manager Pro",
-     "summary": "Secure your phone with App Permission Manager - Pro. Control your app privacy.",
-     "appId": "com.mobile.permissionauditor",
-     "installs": 10051,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 288
-    },
-    {
-     "title": "Permissionality: Permissions",
-     "summary": "Inspect permissions, track changes with Radar & export PDFs. 100% local, no ads.",
-     "appId": "com.threelees.permissionality",
-     "installs": 129,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 122
-    },
-    {
-     "title": "Permission Pilot",
-     "summary": "Android app permission overview",
-     "appId": "eu.darken.myperm",
-     "installs": 184316,
-     "score": 4.1,
-     "days_since_update": 72,
-     "days_since_release": 1569
-    },
-    {
-     "title": "Permission Manager: Privacy",
-     "summary": "Permission manager to check app permissions and find risky access offline.",
-     "appId": "com.ayzalsoft.permission_manager",
-     "installs": 491,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 342
-    },
-    {
-     "title": "Permission: Family Friendly AI",
-     "summary": "Understand your kids online, get parenting advice, and reward good habits.",
-     "appId": "ai.permission.parent",
-     "installs": 2524,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 85
-    },
-    {
-     "title": "App Permission Manager",
-     "summary": "Take control of app permissions and protect your privacy effortlessly.",
-     "appId": "com.polarisvortex.apppermissionmanager",
-     "installs": 270,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 405
-    },
-    {
-     "title": "Check Permission",
-     "summary": "Full protection from malicious apps",
-     "appId": "com.check.permissions",
-     "installs": 18781,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 559
-    },
-    {
-     "title": "App Updates & Permission Check",
-     "summary": "See which apps updated and which permissions they gained. Private and offline.",
-     "appId": "app.updatemonitor.mobile",
-     "installs": 143,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 47
-    }
-   ]
-  },
-  {
-   "keyword": "- uses: actions/setup-python@v5",
-   "opportunity": 16,
-   "demand": 9,
-   "competition": 34,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 22,
-   "relevance": 20,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": true,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Python",
-     "summary": "Create files and run Python scripts on Android.",
-     "appId": "com.py.file.runner",
-     "installs": 72696,
-     "score": 3.9,
-     "days_since_update": null,
-     "days_since_release": 191
-    },
-    {
-     "title": "Python Editor: Code & Run",
-     "summary": "Write and run Python online, explore examples, and save your scripts.",
-     "appId": "python.editor",
-     "installs": 26048,
-     "score": 0,
-     "days_since_update": 21,
-     "days_since_release": 1798
-    },
-    {
-     "title": "Python Coding App",
-     "summary": "Python IDE with AI, coding challenges & interactive learning",
-     "appId": "com.locsquare.python3app",
-     "installs": 44403,
-     "score": 4,
-     "days_since_update": 316,
-     "days_since_release": 334
-    },
-    {
-     "title": "Python Programming Tutorial",
-     "summary": "Learn Python step by step with examples and quizzes.",
-     "appId": "com.algsoftlab.learnpython",
-     "installs": 15309,
-     "score": 0,
-     "days_since_update": null,
+     "days_since_update": 393,
      "days_since_release": 844
     },
     {
-     "title": "PyCode - IDE for Python",
-     "summary": "A Python IDE for developing Python programs on your phone or tablet.",
-     "appId": "com.alif.ide.python",
-     "installs": 396373,
+     "title": "Maze: Sinister Play (Mystery)",
+     "summary": "Find hidden objects & solve puzzles during your adventure in this mystery game!",
+     "appId": "com.ffsvideogames.mz5",
+     "installs": 44782,
      "score": 4.5,
-     "days_since_update": 365,
-     "days_since_release": 1370
+     "days_since_update": 293,
+     "days_since_release": 538
     },
     {
-     "title": "Python Coding",
-     "summary": "Code Python offline with tutorials, data science tools, and smart IDE features.",
-     "appId": "com.septudio.pythoncoding",
-     "installs": 838371,
+     "title": "The Sign - Interactive Horror",
+     "summary": "Creepy Ghost Thriller - Interactive Game in a Realistic Messenger",
+     "appId": "air.de.sponsorads.thesign",
+     "installs": 1695064,
+     "score": 4.4,
+     "days_since_update": 100,
+     "days_since_release": 2031
+    },
+    {
+     "title": "Haunted Story: Horror Puzzle",
+     "summary": "Step into Haunted Story: Horror Puzzle, a creepy horror puzzle game",
+     "appId": "com.MegaJoy.HorrorPuzzle68",
+     "installs": 1384206,
      "score": 4.8,
-     "days_since_update": 12,
-     "days_since_release": 462
+     "days_since_update": 11,
+     "days_since_release": 287
     },
     {
-     "title": "Python Compiler IDE & Editor",
-     "summary": "Run Python 3 offline. numpy & pandas free. One-time Pro, no subscription.",
-     "appId": "com.cosmovex.pyvedit",
-     "installs": 15650,
-     "score": 3.9,
-     "days_since_update": 2,
-     "days_since_release": 246
+     "title": "The Healing - Horror Story",
+     "summary": "Murder Mystery Story",
+     "appId": "air.de.sponsorads.thehealing",
+     "installs": 447652,
+     "score": 4.4,
+     "days_since_update": 100,
+     "days_since_release": 1762
     },
     {
-     "title": "Python Compiler - Run .py Code",
-     "summary": "Interactive Python Programming IDE with Code Editing and Syntax Highlighting",
-     "appId": "club.onepercent.python_compiler",
-     "installs": 143257,
-     "score": 3.6,
-     "days_since_update": null,
-     "days_since_release": 2176
+     "title": "Haunted Merge: Horror Story",
+     "summary": "Watch your step... this place is haunted.",
+     "appId": "com.whalejoy.horrorstory.gp",
+     "installs": 3586368,
+     "score": 4.7,
+     "days_since_update": 1,
+     "days_since_release": 395
     },
     {
-     "title": "Coding Python",
-     "summary": "Learn, write, and run Python code anytime, anywhere on your device!",
-     "appId": "m.kreatif.pythoneditor",
-     "installs": 5661,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 394
+     "title": "Five Nights at Freddy's",
+     "summary": "Keep an eye on the animatronics and you'll make it thru the night... probably.",
+     "appId": "com.scottgames.fivenightsatfreddys",
+     "installs": 3858342,
+     "score": 4.7,
+     "days_since_update": 456,
+     "days_since_release": 4490
     },
     {
-     "title": "Coding Python",
-     "summary": "A powerful Python compiler for beginner",
-     "appId": "com.kvassyu.coding.py",
-     "installs": 2988674,
-     "score": 4.2,
-     "days_since_update": 82,
-     "days_since_release": 1797
-    }
-   ]
-  },
-  {
-   "keyword": "- run: python scraper.py",
-   "opportunity": 16,
-   "demand": 17,
-   "competition": 40,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 43,
-   "relevance": 68,
-   "hard_rivals": 1,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Python Compiler - Run .py Code",
-     "summary": "Interactive Python Programming IDE with Code Editing and Syntax Highlighting",
-     "appId": "club.onepercent.python_compiler",
-     "installs": 143257,
-     "score": 3.6,
-     "days_since_update": null,
-     "days_since_release": 2176
-    },
-    {
-     "title": "Python Programming: Code & Run",
-     "summary": "A single app that allows you to learn coding in python programming on your phone",
-     "appId": "com.allbachelor.pythonapp",
-     "installs": 6381,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1706
-    },
-    {
-     "title": "Python Editor: Code & Run",
-     "summary": "Write and run Python online, explore examples, and save your scripts.",
-     "appId": "python.editor",
-     "installs": 26048,
-     "score": 0,
+     "title": "Horror Escape: Scary Sneak",
+     "summary": "Dive into a thrilling mystery adventure! Explore scary rooms and solve puzzles.",
+     "appId": "air.com.hfg.scarysneak",
+     "installs": 357428,
+     "score": 4.4,
      "days_since_update": 21,
-     "days_since_release": 1798
-    },
-    {
-     "title": "PyramIDE: Python 3 IDE",
-     "summary": "Next Generation Mobile Python IDE. Learn and Code with AI and Graphics Support",
-     "appId": "iiec.pyramide.python",
-     "installs": 126630,
-     "score": 4.2,
-     "days_since_update": 99,
-     "days_since_release": 432
-    },
-    {
-     "title": "Python Coding",
-     "summary": "Code Python offline with tutorials, data science tools, and smart IDE features.",
-     "appId": "com.septudio.pythoncoding",
-     "installs": 838371,
-     "score": 4.8,
-     "days_since_update": 12,
-     "days_since_release": 462
-    },
-    {
-     "title": "Py Editor: Python IDE",
-     "summary": "Write and run Python on your device, with NumPy, pandas and Matplotlib included.",
-     "appId": "io.pythoneditor.app",
-     "installs": 40,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 22
-    },
-    {
-     "title": "PyCoder - Python3 IDE&AI Agent",
-     "summary": "AI-powered mobile Python coding agent to generate, run, and debug code.",
-     "appId": "com.ikou.pycoding",
-     "installs": 25434,
-     "score": 4.2,
-     "days_since_update": 171,
-     "days_since_release": 1386
-    },
-    {
-     "title": "Pytonic: Python Compiler & IDE",
-     "summary": "Run Python 3 offline. Learn with lessons, notebooks and 114 DSA problems.",
-     "appId": "in.anreddy.pytonic",
-     "installs": 15357,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1772
-    },
-    {
-     "title": "Pydroid 3 - IDE for Python 3",
-     "summary": "Learn Python 3 with the most powerful Python 3 interpreter & IDE on Google Play",
-     "appId": "ru.iiec.pydroid3",
-     "installs": 18336335,
-     "score": 4.4,
-     "days_since_update": 12,
-     "days_since_release": 3320
-    },
-    {
-     "title": "Micro - run python on web",
-     "summary": "Micro lets you run your python scripts on the web.",
-     "appId": "com.princeappstudio.micro_app",
-     "installs": 218,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 991
+     "days_since_release": 824
     }
    ]
   },
   {
-   "keyword": "- keywords.txt",
-   "opportunity": 15,
-   "demand": 7,
-   "competition": 17,
+   "keyword": "survival horror games",
+   "opportunity": 44,
+   "demand": 76,
+   "competition": 75,
    "qualified": false,
    "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
+    "score": 72,
+    "typed_letters": 10,
+    "position": 2
    },
-   "market": 17,
-   "relevance": 40,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": true,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "TXT Tab Editor: Large TXT File",
-     "summary": "Multi-tab text editor for large TXT files. Line numbers, search & replace, notes",
-     "appId": "com.manyulab.txttabeditor",
-     "installs": 27669,
-     "score": 3.4,
-     "days_since_update": 16,
-     "days_since_release": 564
-    },
-    {
-     "title": "txtpad+ \u2014 Notepad & TXT Editor",
-     "summary": "Fast, premium notepad & text editor to seamlessly view, create & edit .txt files",
-     "appId": "vladyslavpohrebniakov.txtpadplus",
-     "installs": 9394,
-     "score": 4.1,
-     "days_since_update": 52,
-     "days_since_release": 3073
-    },
-    {
-     "title": "TxT Editor: Create & Edit Text",
-     "summary": "Create and edit text files on your mobile device - no permissions required!",
-     "appId": "com.kappdev.txteditor",
-     "installs": 4454,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1147
-    },
-    {
-     "title": "txtpad \u2014 Notepad & TXT Editor",
-     "summary": "Minimalist plain text notepad & reader to create, read, and edit .txt files",
-     "appId": "vladyslavpohrebniakov.txtpad",
-     "installs": 1703039,
-     "score": 3.2,
-     "days_since_update": 52,
-     "days_since_release": 3466
-    },
-    {
-     "title": "TextExhibit: Text Message PDFs",
-     "summary": "Convert your text messages into court-ready PDFs in seconds.",
-     "appId": "com.castellnuovo.textexhibit",
-     "installs": 9425,
-     "score": 4.2,
-     "days_since_update": 9,
-     "days_since_release": 261
-    },
-    {
-     "title": "txt-maker: Create .txt files",
-     "summary": "Lightweight notepad to create, edit, copy & email multiple .txt files at once.",
-     "appId": "com.sakai.txtmaker",
-     "installs": 12492,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 247
-    },
-    {
-     "title": "Text Expander - Texpand",
-     "summary": "Expand text swiftly with Texpand; create shortcuts for phrases, images & actions",
-     "appId": "com.isaiasmatewos.texpand",
-     "installs": 1386578,
-     "score": 3.8,
-     "days_since_update": 272,
-     "days_since_release": 4255
-    },
-    {
-     "title": "TXT Editor",
-     "summary": "A minimalistic .txt file Editor",
-     "appId": "info.camposha.txteditor",
-     "installs": 67613,
-     "score": 0,
-     "days_since_update": 416,
-     "days_since_release": 682
-    },
-    {
-     "title": "Txtfy: Text Manipulation Tools",
-     "summary": "Txtfy app is all in one text manipulation tools, with 76+ useful tool.",
-     "appId": "com.yasri.mytexttoolsapp",
-     "installs": 18775,
-     "score": 4.7,
-     "days_since_update": 38,
-     "days_since_release": 723
-    },
-    {
-     "title": "Text Editor: Create & Edit TXT",
-     "summary": "Text Editor & TXT File Creator for writing, editing & saving text into PDF",
-     "appId": "text.editor.create.edit.text.file",
-     "installs": 3324,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1322
-    }
-   ]
-  },
-  {
-   "keyword": "run:",
-   "opportunity": 15,
-   "demand": 40,
-   "competition": 76,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 100,
-   "relevance": 100,
-   "hard_rivals": 5,
+   "market": 82,
+   "relevance": 25,
+   "hard_rivals": 8,
    "flags": {
     "stale": false,
     "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
+    "off_intent": true,
+    "newcomers": 1
    },
    "my_ranks": {
     "com.mushagames.astrallines": null,
@@ -2057,235 +272,116 @@
    },
    "top": [
     {
-     "title": "Temple Run 2",
-     "summary": "Run, jump, and escape in the ultimate endless jungle adventure game!",
-     "appId": "com.imangi.templerun2",
-     "installs": 1249903001,
-     "score": 4.1,
-     "days_since_update": 29,
-     "days_since_release": 5068
+     "title": "Carrion",
+     "summary": "HUNT. CONSUME. GROW. EVOLVE.",
+     "appId": "com.devolverdigital.carrion",
+     "installs": 4735339,
+     "score": 4.3,
+     "days_since_update": 120,
+     "days_since_release": 770
     },
     {
-     "title": "Run",
-     "summary": "Run. Do not slow down. Do not fall off. Do not give up.",
-     "appId": "com.kongregate.mobile.run.google",
-     "installs": 22468105,
-     "score": 4.7,
-     "days_since_update": 1203,
-     "days_since_release": 4746
-    },
-    {
-     "title": "Nike Run Club - Running Coach",
-     "summary": "Running for Beginners to Regulars: Guided Runs for 5k, 10k, Half Marathon & More",
-     "appId": "com.nike.plusgps",
-     "installs": 58107891,
-     "score": 4.2,
-     "days_since_update": 32,
-     "days_since_release": 5284
-    },
-    {
-     "title": "ASICS Runkeeper: Run Tracker",
-     "summary": "A running app to track, measure, and improve your fitness.",
-     "appId": "com.fitnesskeeper.runkeeper.pro",
-     "installs": 36082244,
-     "score": 4.7,
-     "days_since_update": 7,
-     "days_since_release": 5943
-    },
-    {
-     "title": "Temple Run",
-     "summary": "The original endless runner",
-     "appId": "com.imangi.templerun",
-     "installs": 971622684,
-     "score": 4.2,
-     "days_since_update": 0,
-     "days_since_release": 5371
-    },
-    {
-     "title": "Fun Run 4: Multiplayer Racing",
-     "summary": "Race in a PvP multiplayer game with your friends. Team up & strategize to win!",
-     "appId": "com.dirtybit.fire",
-     "installs": 3299838,
-     "score": 4.8,
-     "days_since_update": 7,
-     "days_since_release": 1150
-    },
-    {
-     "title": "Talking Tom Gold Run",
-     "summary": "Join Talking Tom in the ultimate gold-collecting endless running adventure!",
-     "appId": "com.outfit7.talkingtomgoldrun",
-     "installs": 779869586,
+     "title": "LIMBO",
+     "summary": "Uncertain of his sister's fate, a boy enters LIMBO.",
+     "appId": "com.playdead.limbo.full",
+     "installs": 3920121,
      "score": 4.4,
+     "days_since_update": 19,
+     "days_since_release": 4319
+    },
+    {
+     "title": "True Fear: Forsaken Souls 1",
+     "summary": "One of the most captivating horror escape games.",
+     "appId": "com.Goblinz.TrueFear",
+     "installs": 9776705,
+     "score": 4.6,
+     "days_since_update": 7,
+     "days_since_release": 3641
+    },
+    {
+     "title": "Doomsday: LS x Dune: Part 3",
+     "summary": "DOOMSDAY IS COMING",
+     "appId": "com.igg.android.doomsdaylastsurvivors",
+     "installs": 106782932,
+     "score": 4.5,
+     "days_since_update": 25,
+     "days_since_release": 1911
+    },
+    {
+     "title": "Little Nightmares",
+     "summary": "Escape your childhood fears.",
+     "appId": "com.playdigious.littlenightmare",
+     "installs": 1243461,
+     "score": 4.4,
+     "days_since_update": 286,
+     "days_since_release": 1093
+    },
+    {
+     "title": "Endless Nightmare 2: Hospital",
+     "summary": "Epic horror game! Survive in the hospital, beware of the dangers in the dark.",
+     "appId": "endless.nightmare.weird.hospital.horror.scary.free.android",
+     "installs": 19606238,
+     "score": 4.5,
+     "days_since_update": 197,
+     "days_since_release": 1822
+    },
+    {
+     "title": "True Fear: Forsaken Souls 3",
+     "summary": "The finale of the trilogy of one of the most captivating horror escape games.",
+     "appId": "com.Goblinz.TrueFear3",
+     "installs": 251662,
+     "score": 4.7,
+     "days_since_update": 1,
+     "days_since_release": 524
+    },
+    {
+     "title": "Five Nights at Freddy's",
+     "summary": "Keep an eye on the animatronics and you'll make it thru the night... probably.",
+     "appId": "com.scottgames.fivenightsatfreddys",
+     "installs": 3858342,
+     "score": 4.7,
+     "days_since_update": 456,
+     "days_since_release": 4490
+    },
+    {
+     "title": "Last Day on Earth: Survival",
+     "summary": "Apocalypse survival game: build your shelter, craft weapons, fight the undead",
+     "appId": "zombie.survival.craft.z",
+     "installs": 140915495,
+     "score": 4.4,
+     "days_since_update": 14,
+     "days_since_release": 3486
+    },
+    {
+     "title": "Tomb Busters",
+     "summary": "Hilarious Co-op Horror Extraction",
+     "appId": "com.game.tombbusters",
+     "installs": 477129,
+     "score": 4.2,
      "days_since_update": 13,
-     "days_since_release": 3801
-    },
-    {
-     "title": "Map My Run GPS Running Tracker",
-     "summary": "Map My Run: A running tracker app that uses GPS to track route, distance & pace.",
-     "appId": "com.mapmyrun.android2",
-     "installs": 17818077,
-     "score": 4.8,
-     "days_since_update": 6,
-     "days_since_release": 5935
-    },
-    {
-     "title": "Running Coach - ProRun",
-     "summary": "Personalized training plans and smart feedback for 10K to marathon runners",
-     "appId": "app.prorun.prorun",
-     "installs": 9832,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 391
-    },
-    {
-     "title": "Super Mario Run",
-     "summary": "Control Mario with just a tap!",
-     "appId": "com.nintendo.zara",
-     "installs": 280186704,
-     "score": 3.9,
-     "days_since_update": 85,
-     "days_since_release": 3549
+     "days_since_release": 198
     }
    ]
   },
   {
-   "keyword": "run: |",
-   "opportunity": 15,
-   "demand": 40,
-   "competition": 76,
+   "keyword": "maze escape",
+   "opportunity": 41,
+   "demand": 47,
+   "competition": 56,
    "qualified": false,
    "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
+    "score": 65,
+    "typed_letters": 6,
+    "position": 5
    },
-   "market": 100,
+   "market": 19,
    "relevance": 100,
-   "hard_rivals": 5,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Temple Run 2",
-     "summary": "Run, jump, and escape in the ultimate endless jungle adventure game!",
-     "appId": "com.imangi.templerun2",
-     "installs": 1249903001,
-     "score": 4.1,
-     "days_since_update": 29,
-     "days_since_release": 5068
-    },
-    {
-     "title": "Run",
-     "summary": "Run. Do not slow down. Do not fall off. Do not give up.",
-     "appId": "com.kongregate.mobile.run.google",
-     "installs": 22468105,
-     "score": 4.7,
-     "days_since_update": 1203,
-     "days_since_release": 4746
-    },
-    {
-     "title": "Nike Run Club - Running Coach",
-     "summary": "Running for Beginners to Regulars: Guided Runs for 5k, 10k, Half Marathon & More",
-     "appId": "com.nike.plusgps",
-     "installs": 58107891,
-     "score": 4.2,
-     "days_since_update": 32,
-     "days_since_release": 5284
-    },
-    {
-     "title": "ASICS Runkeeper: Run Tracker",
-     "summary": "A running app to track, measure, and improve your fitness.",
-     "appId": "com.fitnesskeeper.runkeeper.pro",
-     "installs": 36082244,
-     "score": 4.7,
-     "days_since_update": 7,
-     "days_since_release": 5943
-    },
-    {
-     "title": "Temple Run",
-     "summary": "The original endless runner",
-     "appId": "com.imangi.templerun",
-     "installs": 971622684,
-     "score": 4.2,
-     "days_since_update": 0,
-     "days_since_release": 5371
-    },
-    {
-     "title": "Fun Run 4: Multiplayer Racing",
-     "summary": "Race in a PvP multiplayer game with your friends. Team up & strategize to win!",
-     "appId": "com.dirtybit.fire",
-     "installs": 3299838,
-     "score": 4.8,
-     "days_since_update": 7,
-     "days_since_release": 1150
-    },
-    {
-     "title": "Talking Tom Gold Run",
-     "summary": "Join Talking Tom in the ultimate gold-collecting endless running adventure!",
-     "appId": "com.outfit7.talkingtomgoldrun",
-     "installs": 779869586,
-     "score": 4.4,
-     "days_since_update": 13,
-     "days_since_release": 3801
-    },
-    {
-     "title": "Map My Run GPS Running Tracker",
-     "summary": "Map My Run: A running tracker app that uses GPS to track route, distance & pace.",
-     "appId": "com.mapmyrun.android2",
-     "installs": 17818077,
-     "score": 4.8,
-     "days_since_update": 6,
-     "days_since_release": 5935
-    },
-    {
-     "title": "Running Coach - ProRun",
-     "summary": "Personalized training plans and smart feedback for 10K to marathon runners",
-     "appId": "app.prorun.prorun",
-     "installs": 9832,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 391
-    },
-    {
-     "title": "Super Mario Run",
-     "summary": "Control Mario with just a tap!",
-     "appId": "com.nintendo.zara",
-     "installs": 280186704,
-     "score": 3.9,
-     "days_since_update": 85,
-     "days_since_release": 3549
-    }
-   ]
-  },
-  {
-   "keyword": "contents: write",
-   "opportunity": 14,
-   "demand": 15,
-   "competition": 41,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 38,
-   "relevance": 70,
    "hard_rivals": 2,
    "flags": {
     "stale": false,
     "low_rated": false,
     "off_intent": false,
-    "newcomers": 0
+    "newcomers": 1
    },
    "my_ranks": {
     "com.mushagames.astrallines": null,
@@ -2295,710 +391,353 @@
    },
    "top": [
     {
-     "title": "Content AI: Writing Assistant",
-     "summary": "Write, rewrite, rephrase & summarize content with AI",
-     "appId": "com.gonext.aiessaywriter",
-     "installs": 2565,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 265
-    },
-    {
-     "title": "AI Content Writer -CoAuthor",
-     "summary": "Write authentic articles with a humanized AI assistant that bypasses detectors",
-     "appId": "bzn.article.writer.ai",
-     "installs": 1844,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 217
-    },
-    {
-     "title": "Content - Workspace ONE",
-     "summary": "Omnissa Workspace ONE",
-     "appId": "com.airwatch.contentlocker",
-     "installs": 1822731,
-     "score": 4.0,
-     "days_since_update": 2,
-     "days_since_release": 5217
-    },
-    {
-     "title": "Writecream - AI Content Writer",
-     "summary": "Use AI to write any form of written content. Write 1000-word blog in 10 minutes.",
-     "appId": "com.app.writecream",
-     "installs": 1128643,
-     "score": 4.5,
-     "days_since_update": 677,
-     "days_since_release": 1761
-    },
-    {
-     "title": "AI Writer: Any Content Writing",
-     "summary": "Write Reply Emails Text Generator Copy Rytr Jasper Rewrite Reply IA",
-     "appId": "com.ai.chat.writer",
-     "installs": 140155,
+     "title": "Maze Escape: Block Puzzle",
+     "summary": "No Timer block puzzle: slide blocks, match colors, clear the board & relax.",
+     "appId": "com.fiogonia.maze",
+     "installs": 1993637,
      "score": 4.4,
-     "days_since_update": 126,
-     "days_since_release": 1313
+     "days_since_update": 5,
+     "days_since_release": 460
     },
     {
-     "title": "ContentStudio: Social Manager",
-     "summary": "AI content, schedule, automate",
-     "appId": "com.muneeb.contentstudio",
-     "installs": 22992,
-     "score": 3.9,
-     "days_since_update": 6,
-     "days_since_release": 2920
+     "title": "Maze Escape",
+     "summary": "Guide your robot through 100 increasingly challenging sliding maze puzzles",
+     "appId": "com.guraydemirezen.mazeescape",
+     "installs": 4,
+     "score": 0,
+     "days_since_update": 4,
+     "days_since_release": 5
     },
     {
-     "title": "Writer Plus (Write On the Go)",
-     "summary": "Handy writing app allowing you to capture and write down quick ideas on the go.",
-     "appId": "co.easy4u.writer",
-     "installs": 3442207,
-     "score": 4.5,
-     "days_since_update": 1191,
-     "days_since_release": 4219
-    },
-    {
-     "title": "Pure Writer - Writing & Notes",
-     "summary": "A fast plain text editor for writing and notes, with History, backups & sync",
-     "appId": "com.drakeet.purewriter",
-     "installs": 2293593,
-     "score": 4.1,
-     "days_since_update": 8,
-     "days_since_release": 3445
-    },
-    {
-     "title": "LivingWriter: Write Anywhere",
-     "summary": "The #1 Writing App",
-     "appId": "com.livingwriter2.app",
-     "installs": 65909,
-     "score": 3.0,
-     "days_since_update": null,
-     "days_since_release": 1369
-    },
-    {
-     "title": "YourQuote \u2014 Write, Chat & Earn",
-     "summary": "Write quotes & poems on wallpapers. Get paid for writing! Chat and make friends.",
-     "appId": "in.yourquote.app",
-     "installs": 5355999,
-     "score": 3.5,
-     "days_since_update": 50,
-     "days_since_release": 3756
-    }
-   ]
-  },
-  {
-   "keyword": "jobs:",
-   "opportunity": 14,
-   "demand": 40,
-   "competition": 78,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 100,
-   "relevance": 90,
-   "hard_rivals": 6,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Glassdoor | Jobs & Careers",
-     "summary": "Get personalized job matches, explore open roles, and make smarter career moves.",
-     "appId": "com.glassdoor.app",
-     "installs": 30375533,
-     "score": 4.7,
-     "days_since_update": 8,
-     "days_since_release": 5019
-    },
-    {
-     "title": "JOB TODAY: Hire & Find Jobs",
-     "summary": "Connecting Candidates with Employers Hiring Immediately.",
-     "appId": "com.jobtoday.app",
-     "installs": 12560130,
-     "score": 4.5,
-     "days_since_update": 7,
-     "days_since_release": 3954
-    },
-    {
-     "title": "Indeed Job Search",
-     "summary": "We help people get jobs",
-     "appId": "com.indeed.android.jobsearch",
-     "installs": 280871730,
-     "score": 4.7,
-     "days_since_update": 0,
-     "days_since_release": null
-    },
-    {
-     "title": "Job Search by ZipRecruiter",
-     "summary": "Job search app that finds jobs for you! Takes the work out of looking for a job!",
-     "appId": "com.ziprecruiter.android.release",
-     "installs": 14986351,
-     "score": 4.9,
-     "days_since_update": 8,
-     "days_since_release": 4538
-    },
-    {
-     "title": "Instawork: Be your own boss",
-     "summary": "Find work, shifts and gigs near you. Jobs lasting a few hours to a few months.",
-     "appId": "com.instaworkmobile",
-     "installs": 3766785,
-     "score": 4.5,
-     "days_since_update": 11,
-     "days_since_release": 3809
-    },
-    {
-     "title": "Snagajob - Jobs Hiring Now",
-     "summary": "Find flexible, hourly jobs hiring near you in restaurant, retail & hospitality!",
-     "appId": "com.snagajob.jobseeker",
-     "installs": 7425281,
-     "score": 3.5,
-     "days_since_update": 112,
-     "days_since_release": 4961
-    },
-    {
-     "title": "LinkedIn: Community & Network",
-     "summary": "Find Jobs, Insights and News",
-     "appId": "com.linkedin.android",
-     "installs": 2496988949,
-     "score": 3.8,
-     "days_since_update": 0,
-     "days_since_release": 5725
-    },
-    {
-     "title": "Handshake: Jobs & AI work",
-     "summary": "Earn, learn, and get hired. Jobs, internships, and AI work for students.",
-     "appId": "com.joinhandshake.student",
-     "installs": 1977592,
-     "score": 4.5,
-     "days_since_update": 7,
-     "days_since_release": 3038
-    },
-    {
-     "title": "JobStack for Work | Daily Pay",
-     "summary": "Find gig & temp jobs hiring now with flexible shifts and daily pay near you.",
-     "appId": "org.peopleready.jobstack",
-     "installs": 949377,
-     "score": 4.7,
-     "days_since_update": 26,
-     "days_since_release": 1168
-    },
-    {
-     "title": "Shiftsmart - Find Work",
-     "summary": "Find part-time earning opportunities near you that pay within days.",
-     "appId": "com.shiftsmart.workerapp",
-     "installs": 3963268,
-     "score": 3.8,
-     "days_since_update": 8,
-     "days_since_release": 3471
-    }
-   ]
-  },
-  {
-   "keyword": "steps:",
-   "opportunity": 14,
-   "demand": 38,
-   "competition": 77,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 96,
-   "relevance": 90,
-   "hard_rivals": 7,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "StepsApp \u2013 Step Counter",
-     "summary": "Daily step tracker, pedometer app. Set goals, count steps & burn calories.",
-     "appId": "com.stepsappgmbh.stepsapp",
-     "installs": 17826839,
-     "score": 4.7,
-     "days_since_update": 7,
-     "days_since_release": 3390
-    },
-    {
-     "title": "Step Counter - Pedometer",
-     "summary": "Step counter & pedometer to track your daily steps, distance and calories burned",
-     "appId": "pedometer.steptracker.calorieburner.stepcounter",
-     "installs": 119901665,
-     "score": 4.8,
-     "days_since_update": 6,
-     "days_since_release": 3421
-    },
-    {
-     "title": "Step Tracker - Pedometer",
-     "summary": "Step tracker to help you achieve health goals, count steps and track calories.",
-     "appId": "steptracker.healthandfitness.walkingtracker.pedometer",
-     "installs": 58230973,
-     "score": 4.8,
-     "days_since_update": 22,
-     "days_since_release": 2673
-    },
-    {
-     "title": "Steps - Activity Tracker",
-     "summary": "Always-on pedometer: track steps, distance, goals and walking workouts",
-     "appId": "com.yoc.steps",
-     "installs": 252,
+     "title": "Maze Escape",
+     "summary": "Tap arrows to clear the board! A challenging and relaxing puzzle experience",
+     "appId": "com.arrow.escape.puzzle.casual.gp",
+     "installs": 1268,
      "score": 0,
      "days_since_update": null,
-     "days_since_release": null
+     "days_since_release": 152
     },
     {
-     "title": "StepUp Pedometer Step Counter",
-     "summary": "Track steps, hit goals, build streaks, challenge friends & walk more together!",
-     "appId": "com.thestepupapp.stepup",
-     "installs": 3513229,
-     "score": 4.7,
-     "days_since_update": 5,
-     "days_since_release": 4029
-    },
-    {
-     "title": "Google Fit: Activity Tracking",
-     "summary": "Want to take charge of your health? Let Google Fit help you reach your goals.",
-     "appId": "com.google.android.apps.fitness",
-     "installs": 376600862,
-     "score": 3.5,
-     "days_since_update": 25,
-     "days_since_release": 4425
-    },
-    {
-     "title": "Pacer Pedometer & Step Counter",
-     "summary": "Daily step counter & calorie tracker, walking & running pedometer app for health",
-     "appId": "cc.pacer.androidapp",
-     "installs": 39599336,
-     "score": 4.8,
-     "days_since_update": 9,
-     "days_since_release": 4820
-    },
-    {
-     "title": "Pedometer - Step Counter",
-     "summary": "100% Free Pedometer! Easy-to-use, Minimal Ads\u2014Enjoy Walking!",
-     "appId": "com.tayu.tau.pedometer",
-     "installs": 90479818,
-     "score": 4.7,
-     "days_since_update": 68,
-     "days_since_release": 4936
-    },
-    {
-     "title": "Simple Step Counter",
-     "summary": "Simple step counter and pedometer. Everything you need, nothing in the way.",
-     "appId": "com.kjm.stepcounter",
-     "installs": 39551,
-     "score": 4.9,
-     "days_since_update": 28,
-     "days_since_release": 1545
-    },
-    {
-     "title": "Step Counter - Pedometer",
-     "summary": "Easy to use step counter, calorie counter helps lose weight, count steps offline",
-     "appId": "stepcounter.pedometer.stepstracker",
-     "installs": 76688316,
-     "score": 4.8,
-     "days_since_update": 5,
-     "days_since_release": 1580
-    }
-   ]
-  },
-  {
-   "keyword": "with:",
-   "opportunity": 14,
-   "demand": 40,
-   "competition": 78,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 100,
-   "relevance": 40,
-   "hard_rivals": 3,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "TikTok Lite - Faster TikTok",
-     "summary": "TikTok Lite\u2014Your favorite TikToks, now faster and lighter than ever!",
-     "appId": "com.tiktok.lite.go",
-     "installs": 23671959,
-     "score": 4.2,
-     "days_since_update": 5,
-     "days_since_release": 733
-    },
-    {
-     "title": "TikTok - Videos, Shop & LIVE",
-     "summary": "Join your friends and discover videos you love, only on TikTok",
-     "appId": "com.zhiliaoapp.musically",
-     "installs": 4817194302,
-     "score": 3.9,
-     "days_since_update": 0,
-     "days_since_release": 4171
-    },
-    {
-     "title": "Tinder: Match & Meet Singles",
-     "summary": "Online dating app to swipe & chat your way from new friend to forever person.",
-     "appId": "com.tinder",
-     "installs": 532304228,
-     "score": 4.0,
-     "days_since_update": 1,
-     "days_since_release": 4895
-    },
-    {
-     "title": "T-Life",
-     "summary": "Your all-in-one T-Mobile app.",
-     "appId": "com.tmobile.tuesdays",
-     "installs": 38596451,
-     "score": 4.6,
-     "days_since_update": 4,
-     "days_since_release": 3838
-    },
-    {
-     "title": "Hinge Dating App: Date & Chat",
-     "summary": "The Dating App for Adults to Match, Flirt, Meet and Date New Singles in the USA.",
-     "appId": "co.hinge.app",
-     "installs": 42423071,
-     "score": 3.6,
-     "days_since_update": 4,
-     "days_since_release": 3439
-    },
-    {
-     "title": "Bumble Dating App: Meet & Date",
-     "summary": "Dating app to meet new people, chat and date with singles IRL or make friends.",
-     "appId": "com.bumble.app",
-     "installs": 128755764,
-     "score": 3.8,
-     "days_since_update": 4,
-     "days_since_release": 4027
-    },
-    {
-     "title": "Words With Friends Word Game",
-     "summary": "Play word games for adults - the multiplayer crossword & word puzzle game!",
-     "appId": "com.zynga.words3",
-     "installs": 41590661,
-     "score": 4.1,
-     "days_since_update": 14,
-     "days_since_release": 3319
-    },
-    {
-     "title": "Duolingo: Learn Languages",
-     "summary": "Learn Spanish, French, English & Korean with language learning games & lessons.",
-     "appId": "com.duolingo",
-     "installs": 1006521287,
-     "score": 4.8,
-     "days_since_update": 1,
-     "days_since_release": 4942
-    },
-    {
-     "title": "Snapchat",
-     "summary": "Share the moment!",
-     "appId": "com.snapchat.android",
-     "installs": 4383598711,
-     "score": 4.1,
-     "days_since_update": 0,
-     "days_since_release": 5154
-    },
-    {
-     "title": "Google Docs",
-     "summary": "Create, edit, and collaborate online with Google Docs, part of Google Workspace.",
-     "appId": "com.google.android.apps.docs.editors.docs",
-     "installs": 1974832775,
-     "score": 4.7,
-     "days_since_update": 1,
-     "days_since_release": 4606
-    }
-   ]
-  },
-  {
-   "keyword": "timeout-minutes: 60",
-   "opportunity": 13,
-   "demand": 1,
-   "competition": 18,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 2,
-   "relevance": 27,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": true,
-    "off_intent": true,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Timeout Ultimate",
-     "summary": "Learn the rules of Ultimate!",
-     "appId": "com.ultimate.timeout",
-     "installs": 2825,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1763
-    },
-    {
-     "title": "AppTimeOut: App Blocker",
-     "summary": "App blocker, focus timer & screen time lock. A friend holds the key to unlock.",
-     "appId": "com.hhdev.apptimeout",
-     "installs": 304,
+     "title": "Maze Escape",
+     "summary": "Conquer the exciting maze! Solve modern maze puzzles offline in Maze Escape.",
+     "appId": "com.projectx.mazeescape",
+     "installs": 106,
      "score": 0,
      "days_since_update": null,
      "days_since_release": 91
     },
     {
-     "title": "Any Screen Timeout Plus",
-     "summary": "Adjust any time for the screen timeout - Battery temperature - Level notifier",
-     "appId": "com.fruit4droid.anyscreentimeoutplus",
-     "installs": 1150,
-     "score": 3.9,
-     "days_since_update": 99,
-     "days_since_release": 5431
+     "title": "Maze Escape",
+     "summary": "Draw your path, beat the timer, avoid walls and reach the finish in Maze Escape!",
+     "appId": "com.mazeescape.app2",
+     "installs": 9,
+     "score": 0,
+     "days_since_update": 10,
+     "days_since_release": 11
     },
     {
-     "title": "Quiet Hours: Auto Silent Mode",
-     "summary": "Auto silent schedules, calendar meetings and a focus timer for quieter days.",
-     "appId": "com.sam.quiethours",
-     "installs": 2349,
-     "score": 3.2,
-     "days_since_update": 17,
-     "days_since_release": 779
+     "title": "Maze Escape: Tap Away Puzzle",
+     "summary": "Tap arrows to clear the maze. A calm, minimalist puzzle in glowing neon lines.",
+     "appId": "com.maze.escape.puzzle",
+     "installs": 383499,
+     "score": 5.0,
+     "days_since_update": 15,
+     "days_since_release": 159
     },
     {
-     "title": "TimeoutIQ\u00ae. Smart Education.",
-     "summary": "Manage your kids' recreational screen time. Challenge their minds.",
-     "appId": "com.timeoutiq",
-     "installs": 35673,
-     "score": 3.9,
-     "days_since_update": 483,
-     "days_since_release": 2395
+     "title": "Maze Escape",
+     "summary": "Escape the maze and save the princess!",
+     "appId": "com.maze.escape",
+     "installs": 91338,
+     "score": 3.3,
+     "days_since_update": 179,
+     "days_since_release": 2539
     },
     {
-     "title": "Keep Screen On Screen Timeout",
-     "summary": "Keep your screen on for as long as you want",
-     "appId": "keep.screen.on.awake.tadpole",
-     "installs": 336523,
-     "score": 3.6,
-     "days_since_update": 848,
-     "days_since_release": 2816
+     "title": "Maze Escape-Arrow Puzzle",
+     "summary": "Tap Arrows, Clear The Maze",
+     "appId": "com.neverold.arrowpuzzle",
+     "installs": 4351,
+     "score": 4.9,
+     "days_since_update": 1,
+     "days_since_release": 35
     },
     {
-     "title": "Screen Suite (Screen Timeout)",
-     "summary": "All-in-one smart solution for screen and battery protection.",
-     "appId": "com.cozyme.app.screenoff",
-     "installs": 782001,
+     "title": "Maze Escape",
+     "summary": "Get ready for an adventure to find your way out of the maze full of traps",
+     "appId": "in.vigogames.mazeescape",
+     "installs": 12082,
+     "score": 0,
+     "days_since_update": 119,
+     "days_since_release": 1117
+    },
+    {
+     "title": "Maze Escape Classic",
+     "summary": "Will you find your way out ?",
+     "appId": "com.rikudogames.mazeclassic",
+     "installs": 1187051,
      "score": 4.5,
-     "days_since_update": 9,
-     "days_since_release": 3428
-    },
-    {
-     "title": "Timeout - Minimalist Launcher",
-     "summary": "Reclaim your focus with Timeout, the minimal launcher that blocks distractions.",
-     "appId": "com.launcher.timeout",
-     "installs": 519,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 213
-    },
-    {
-     "title": "Screen Timeout Quick Settings",
-     "summary": "A quick setting tile to toggle the screen off timeout with a single tap.",
-     "appId": "jp.gr.java_conf.soboku.screentimeoutqstile",
-     "installs": 14573,
-     "score": 3.9,
-     "days_since_update": 57,
-     "days_since_release": 1395
-    },
-    {
-     "title": "ap.time",
-     "summary": "Registration of field assistance through a supervisor.",
-     "appId": "com.agroprime.bs.time",
-     "installs": 161,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 969
+     "days_since_update": 50,
+     "days_since_release": 1501
     }
    ]
   },
   {
-   "keyword": "sleep 5",
-   "opportunity": 13,
-   "demand": 29,
-   "competition": 72,
+   "keyword": "racing 2d",
+   "opportunity": 38,
+   "demand": 62,
+   "competition": 70,
    "qualified": false,
    "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
+    "score": 42,
+    "typed_letters": 9,
+    "position": 2
    },
-   "market": 72,
-   "relevance": 50,
-   "hard_rivals": 5,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Sleep Cycle: Sleep Tracker",
-     "summary": "Smart alarm clock & sleep recorder. Sleep sounds & white noise for better sleep",
-     "appId": "com.northcube.sleepcycle",
-     "installs": 19310149,
-     "score": 4.3,
-     "days_since_update": 4,
-     "days_since_release": 4559
-    },
-    {
-     "title": "Slumber\uff0dStories to Fall Asleep",
-     "summary": "Unwind to bedtime stories, sleep meditations, white noise & sleep sounds",
-     "appId": "fm.slumber.sleep.meditation.stories",
-     "installs": 440514,
-     "score": 4.7,
-     "days_since_update": 49,
-     "days_since_release": 2185
-    },
-    {
-     "title": "Sleep Reset: CBT for Insomnia",
-     "summary": "CBTI: Better Rest Naturally",
-     "appId": "com.simplehabit.nocturne",
-     "installs": 24794,
-     "score": 4.5,
-     "days_since_update": 41,
-     "days_since_release": 1679
-    },
-    {
-     "title": "FixSleep: Alarm & Sleep Cycle",
-     "summary": "Smart alarm clock with missions for heavy sleepers & a sleep cycle calculator",
-     "appId": "com.x227faddi.fixsleep",
-     "installs": 7829,
-     "score": 4.2,
-     "days_since_update": 9,
-     "days_since_release": 521
-    },
-    {
-     "title": "Sleep as Android: Smart alarm",
-     "summary": "Track your sleep cycle and wake up gently with nature sounds in optimal phase",
-     "appId": "com.urbandroid.sleep",
-     "installs": 24290269,
-     "score": 4.6,
-     "days_since_update": 1,
-     "days_since_release": 5890
-    },
-    {
-     "title": "Sleepiest: Bedtime Stories",
-     "summary": "Fall asleep faster with guided sleep meditations, hypnosis and sleep sounds",
-     "appId": "com.happiest.sleepiest",
-     "installs": 60882,
-     "score": 3.4,
-     "days_since_update": 1,
-     "days_since_release": 835
-    },
-    {
-     "title": "Pzizz - Sleep, Nap, Focus",
-     "summary": "Sleep at the push of a button! Fall asleep fast, stay asleep & wake up refreshed",
-     "appId": "com.pzizz.android",
-     "installs": 715721,
-     "score": 4.4,
-     "days_since_update": 40,
-     "days_since_release": 4418
-    },
-    {
-     "title": "Sleep Time - Alarm Calculator",
-     "summary": "Sleep Efficiently",
-     "appId": "ru.olegfilimonov.sleeptime",
-     "installs": 1514375,
-     "score": 4.6,
-     "days_since_update": 25,
-     "days_since_release": 3647
-    },
-    {
-     "title": "BetterSleep: Sleep Sounds",
-     "summary": "Sleep sounds, white noise, deep sleep music, meditation & bedtime stories.",
-     "appId": "ipnossoft.rma.free",
-     "installs": 25342744,
-     "score": 4.3,
-     "days_since_update": 1,
-     "days_since_release": 5467
-    },
-    {
-     "title": "Calm - Sleep, Meditate, Relax",
-     "summary": "Tackle everyday stress and anxiety. Self-care and sound sleep through meditation",
-     "appId": "com.calm.android",
-     "installs": 70795171,
-     "score": 4.5,
-     "days_since_update": 4,
-     "days_since_release": 4515
-    }
-   ]
-  },
-  {
-   "keyword": "schedule:",
-   "opportunity": 12,
-   "demand": 26,
-   "competition": 71,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 65,
-   "relevance": 80,
+   "market": 91,
+   "relevance": 60,
    "hard_rivals": 4,
    "flags": {
     "stale": false,
     "low_rated": false,
     "off_intent": false,
+    "newcomers": 1
+   },
+   "my_ranks": {
+    "com.mushagames.astrallines": null,
+    "com.hk.BallFallen": null,
+    "com.inkbymuntaha.roadsaw": null,
+    "com.mushagames.dimlighthalls": null
+   },
+   "top": [
+    {
+     "title": "Ultimate Racing 2D 2!",
+     "summary": "2D racing game which includes multiple racing classes and tracks",
+     "appId": "com.Applimazing.UltimateRacing2",
+     "installs": 289911,
+     "score": 4.4,
+     "days_since_update": 377,
+     "days_since_release": 966
+    },
+    {
+     "title": "Drag Rivals: 2D Drag Racing",
+     "summary": "Customise, tune and race powerful cars in fast, addictive drag battles",
+     "appId": "com.retrobot.dragrivals.drag.race.car.tuning.game",
+     "installs": 123922,
+     "score": 4.6,
+     "days_since_update": 19,
+     "days_since_release": 202
+    },
+    {
+     "title": "Ultimate Racing 2D",
+     "summary": "The ultimate top-down racing game, with 35 racing classes and over 45 tracks.",
+     "appId": "com.Applimazing.Ultimate_Racing_2D",
+     "installs": 315977,
+     "score": 4.0,
+     "days_since_update": 2391,
+     "days_since_release": 2460
+    },
+    {
+     "title": "Hill Climb Racing 2",
+     "summary": "The ultimate multiplayer car racing game! Drive, upgrade, and race cars online.",
+     "appId": "com.fingersoft.hcr2",
+     "installs": 450426950,
+     "score": 4.5,
+     "days_since_update": 1,
+     "days_since_release": 3664
+    },
+    {
+     "title": "APEX Racer - Pixel Cars",
+     "summary": "Build the ultimate pixel cars!",
+     "appId": "com.pixeldev.APEXRacers",
+     "installs": 3259697,
+     "score": 4.7,
+     "days_since_update": 11,
+     "days_since_release": 1344
+    },
+    {
+     "title": "Retro Racing 2 Pro",
+     "summary": "Classic Arcade 2D Formula Fun!",
+     "appId": "com.mrqwak.retroracing2.pro",
+     "installs": 358,
+     "score": 4.6,
+     "days_since_update": null,
+     "days_since_release": 624
+    },
+    {
+     "title": "MMX Hill Dash 2 \u2013 Race Offroad",
+     "summary": "Ignite your engine for off-road battles! Racing with upgradable fast vehicles",
+     "appId": "com.hutchgames.hilldash2",
+     "installs": 36103931,
+     "score": 4.2,
+     "days_since_update": 432,
+     "days_since_release": 3152
+    },
+    {
+     "title": "Pixel Car Racer",
+     "summary": "Ultimate retro arcade racer, featuring limitless car customization.",
+     "appId": "com.StudioFurukawa.PixelCarRacer",
+     "installs": 46888492,
+     "score": 4.4,
+     "days_since_update": 1033,
+     "days_since_release": 3792
+    },
+    {
+     "title": "Disney Speedstorm",
+     "summary": "Drift and drag in this Disney and Pixar arcade racing game",
+     "appId": "com.gameloft.anmp.disney.speedstorm",
+     "installs": 5649744,
+     "score": 4.4,
+     "days_since_update": 22,
+     "days_since_release": 881
+    },
+    {
+     "title": "Mini Legend - Mini 4WD Racing",
+     "summary": "Mini 4WD slot car racing",
+     "appId": "com.twitchyfinger.google.minilegend",
+     "installs": 7165792,
+     "score": 4.0,
+     "days_since_update": 21,
+     "days_since_release": 3961
+    }
+   ]
+  },
+  {
+   "keyword": "horror 2d game",
+   "opportunity": 20,
+   "demand": 21,
+   "competition": 63,
+   "qualified": false,
+   "suggest": {
+    "score": 0,
+    "typed_letters": null,
+    "position": null
+   },
+   "market": 52,
+   "relevance": 45,
+   "hard_rivals": 6,
+   "flags": {
+    "stale": false,
+    "low_rated": false,
+    "off_intent": false,
+    "newcomers": 1
+   },
+   "my_ranks": {
+    "com.mushagames.astrallines": null,
+    "com.hk.BallFallen": null,
+    "com.inkbymuntaha.roadsaw": null,
+    "com.mushagames.dimlighthalls": null
+   },
+   "top": [
+    {
+     "title": "Moth Lake: A Horror Story",
+     "summary": "An adventure full of puzzles, thrill and irony!",
+     "appId": "com.suiarts.MothLake",
+     "installs": 5006074,
+     "score": 4.5,
+     "days_since_update": 137,
+     "days_since_release": 1471
+    },
+    {
+     "title": "LIMBO",
+     "summary": "Uncertain of his sister's fate, a boy enters LIMBO.",
+     "appId": "com.playdead.limbo.full",
+     "installs": 3920121,
+     "score": 4.4,
+     "days_since_update": 19,
+     "days_since_release": 4319
+    },
+    {
+     "title": "Bendy and the Ink Machine",
+     "summary": "A Puzzle-Action-Horror Set in a Mysteriously Sketchy Studio",
+     "appId": "com.jds.batim",
+     "installs": 397523,
+     "score": 4.5,
+     "days_since_update": 166,
+     "days_since_release": 2911
+    },
+    {
+     "title": "Tomb Busters",
+     "summary": "Hilarious Co-op Horror Extraction",
+     "appId": "com.game.tombbusters",
+     "installs": 477129,
+     "score": 4.2,
+     "days_since_update": 13,
+     "days_since_release": 198
+    },
+    {
+     "title": "Little Nightmares",
+     "summary": "Escape your childhood fears.",
+     "appId": "com.playdigious.littlenightmare",
+     "installs": 1243461,
+     "score": 4.4,
+     "days_since_update": 286,
+     "days_since_release": 1093
+    },
+    {
+     "title": "Endless Nightmare 2: Hospital",
+     "summary": "Epic horror game! Survive in the hospital, beware of the dangers in the dark.",
+     "appId": "endless.nightmare.weird.hospital.horror.scary.free.android",
+     "installs": 19606238,
+     "score": 4.5,
+     "days_since_update": 197,
+     "days_since_release": 1822
+    },
+    {
+     "title": "True Fear: Forsaken Souls 2",
+     "summary": "The sequel to one of the most captivating horror escape games.",
+     "appId": "com.Goblinz.TrueFear2",
+     "installs": 2070856,
+     "score": 4.7,
+     "days_since_update": 4,
+     "days_since_release": 2959
+    },
+    {
+     "title": "Scary Horror Escape: Dark Gift",
+     "summary": "A scary room escape adventure where you search for clues and solve it.",
+     "appId": "com.hfg.darkgift",
+     "installs": 55325,
+     "score": 4.4,
+     "days_since_update": 18,
+     "days_since_release": 546
+    },
+    {
+     "title": "Psicosis",
+     "summary": "Psicosis is a 2D psychological horror game.",
+     "appId": "com.SebastianOscarGomezBriceo.Psicosis",
+     "installs": 2463339,
+     "score": 4.8,
+     "days_since_update": 134,
+     "days_since_release": 1918
+    },
+    {
+     "title": "Reporter 2 - Scary Horror Game",
+     "summary": "Reporter 2, a survival horror.",
+     "appId": "com.agaming.reporterii",
+     "installs": 581653,
+     "score": 3.9,
+     "days_since_update": 64,
+     "days_since_release": 3231
+    }
+   ]
+  },
+  {
+   "keyword": "word survivors",
+   "opportunity": 12,
+   "demand": 33,
+   "competition": 78,
+   "qualified": false,
+   "suggest": {
+    "score": 0,
+    "typed_letters": null,
+    "position": null
+   },
+   "market": 82,
+   "relevance": 50,
+   "hard_rivals": 6,
+   "flags": {
+    "stale": false,
+    "low_rated": false,
+    "off_intent": false,
     "newcomers": 0
    },
    "my_ranks": {
@@ -3009,2318 +748,263 @@
    },
    "top": [
     {
-     "title": "Todoery: To Do List & Planner",
-     "summary": "To-Do List: daily schedule planner, task organizer, to do reminder app, calendar",
-     "appId": "todolist.scheduleplanner.dailyplanner.todo.reminders",
-     "installs": 46146882,
-     "score": 4.8,
-     "days_since_update": 0,
-     "days_since_release": 2186
-    },
-    {
-     "title": "TimeTune - Schedule Planner",
-     "summary": "Schedule planner & time blocking: daily planner for routines, agenda & ADHD",
-     "appId": "com.gmail.jmartindev.timetune",
-     "installs": 7561017,
-     "score": 4.6,
-     "days_since_update": 96,
-     "days_since_release": 4453
-    },
-    {
-     "title": "Lil Planner: Visual Schedule",
-     "summary": "Daily Routine & Timer for kids, ADHD, & Autism",
-     "appId": "app.littleplanner",
-     "installs": 36423,
-     "score": 4.7,
-     "days_since_update": 80,
-     "days_since_release": 449
-    },
-    {
-     "title": "HotSchedules",
-     "summary": "Better Together",
-     "appId": "com.tdr3.hs.android",
-     "installs": 1501767,
-     "score": 3.6,
-     "days_since_update": 0,
-     "days_since_release": 5958
-    },
-    {
-     "title": "Plan Calendar -Make a Schedule",
-     "summary": "Create events on the monthly calendar and check your schedule anytime",
-     "appId": "app.web.thetabcal",
-     "installs": 24334,
+     "title": "Wordscapes: Word puzzle game",
+     "summary": "Relax your brain with this fun word puzzle game and beautiful landscapes!",
+     "appId": "com.peoplefun.wordcross",
+     "installs": 132981037,
      "score": 4.7,
      "days_since_update": 1,
-     "days_since_release": 1135
+     "days_since_release": 3465
     },
     {
-     "title": "Time Planner: Schedule & Tasks",
-     "summary": "Increase productivity with this organizer, task list, habit tracker and calendar",
-     "appId": "com.albul.timeplanner",
-     "installs": 7765862,
-     "score": 4.0,
-     "days_since_update": 13,
-     "days_since_release": 3677
-    },
-    {
-     "title": "Structured - Daily Planner",
-     "summary": "Daily planner & to-do list to organize your day and build structure",
-     "appId": "io.unorderly.structured",
-     "installs": 2639602,
-     "score": 4.6,
-     "days_since_update": 7,
-     "days_since_release": 1124
-    },
-    {
-     "title": "Smart Timetable",
-     "summary": "Class schedule and homework planner for students, teachers, tutors and parents.",
-     "appId": "app.smart.timetables",
-     "installs": 697993,
-     "score": 4.7,
-     "days_since_update": 32,
-     "days_since_release": 764
-    },
-    {
-     "title": "TimeTree - Shared Calendar",
-     "summary": "Create a shared calendar in 60 seconds",
-     "appId": "works.jubilee.timetree",
-     "installs": 22147608,
-     "score": 4.7,
-     "days_since_update": 6,
-     "days_since_release": 4283
-    },
-    {
-     "title": "School Schedule: Timetable",
-     "summary": "Class timetable and homework planner. Build it from a photo of your schedule.",
-     "appId": "com.threedors.schedule_app",
-     "installs": 2608,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1299
-    }
-   ]
-  },
-  {
-   "keyword": "- seeds.txt",
-   "opportunity": 12,
-   "demand": 4,
-   "competition": 13,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 9,
-   "relevance": 50,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": true,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "TXT.ME - Minimalist Network",
-     "summary": "TXT.ME: Minimalist social media for messaging, chat, discussions, and friends.",
-     "appId": "com.txt.me",
-     "installs": 680,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 684
-    },
-    {
-     "title": "txtpad \u2014 Notepad & TXT Editor",
-     "summary": "Minimalist plain text notepad & reader to create, read, and edit .txt files",
-     "appId": "vladyslavpohrebniakov.txtpad",
-     "installs": 1703039,
-     "score": 3.2,
-     "days_since_update": 52,
-     "days_since_release": 3466
-    },
-    {
-     "title": "TxT Editor: Create & Edit Text",
-     "summary": "Create and edit text files on your mobile device - no permissions required!",
-     "appId": "com.kappdev.txteditor",
-     "installs": 4454,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1147
-    },
-    {
-     "title": "TXT Tab Editor: Large TXT File",
-     "summary": "Multi-tab text editor for large TXT files. Line numbers, search & replace, notes",
-     "appId": "com.manyulab.txttabeditor",
-     "installs": 27669,
-     "score": 3.4,
-     "days_since_update": 16,
-     "days_since_release": 564
-    },
-    {
-     "title": "TXT Editor",
-     "summary": "A minimalistic .txt file Editor",
-     "appId": "info.camposha.txteditor",
-     "installs": 67613,
-     "score": 0,
-     "days_since_update": 416,
-     "days_since_release": 682
-    },
-    {
-     "title": "txtpad+ \u2014 Notepad & TXT Editor",
-     "summary": "Fast, premium notepad & text editor to seamlessly view, create & edit .txt files",
-     "appId": "vladyslavpohrebniakov.txtpadplus",
-     "installs": 9394,
-     "score": 4.1,
-     "days_since_update": 52,
-     "days_since_release": 3073
-    },
-    {
-     "title": "MiniTXT: Notepad for TXT Notes",
-     "summary": "Offline TXT notes in your own folders, with search and automatic saving",
-     "appId": "info.javaway.micronotepad",
-     "installs": 2636,
-     "score": 0,
-     "days_since_update": 9,
-     "days_since_release": 132
-    },
-    {
-     "title": "txt-maker: Create .txt files",
-     "summary": "Lightweight notepad to create, edit, copy & email multiple .txt files at once.",
-     "appId": "com.sakai.txtmaker",
-     "installs": 12492,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 247
-    },
-    {
-     "title": "Seeds of Thyme",
-     "summary": "Seeds of Thyme: Essential oil education hub.",
-     "appId": "com.seedsofthyme.seedsofthyme",
-     "installs": 3818,
+     "title": "Wordlution: Word Game",
+     "summary": "Solve daily word puzzles and train your brain with this fun crossword game",
+     "appId": "com.schlank.wordlution",
+     "installs": 705861,
      "score": 4.8,
-     "days_since_update": 53,
-     "days_since_release": 925
+     "days_since_update": 31,
+     "days_since_release": 1293
     },
     {
-     "title": "TXT QuickNote: Simple Notepad",
-     "summary": "Fast, lightweight notepad & TXT manager. Clean note list, offline, easy export",
-     "appId": "com.manyulab.txtquicknote",
-     "installs": 2749,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 553
-    }
-   ]
-  },
-  {
-   "keyword": "- my_apps.txt",
-   "opportunity": 10,
-   "demand": 3,
-   "competition": 12,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 8,
-   "relevance": 50,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": true,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "txtpad \u2014 Notepad & TXT Editor",
-     "summary": "Minimalist plain text notepad & reader to create, read, and edit .txt files",
-     "appId": "vladyslavpohrebniakov.txtpad",
-     "installs": 1703039,
-     "score": 3.2,
-     "days_since_update": 52,
-     "days_since_release": 3466
-    },
-    {
-     "title": "txtpad+ \u2014 Notepad & TXT Editor",
-     "summary": "Fast, premium notepad & text editor to seamlessly view, create & edit .txt files",
-     "appId": "vladyslavpohrebniakov.txtpadplus",
-     "installs": 9394,
-     "score": 4.1,
-     "days_since_update": 52,
-     "days_since_release": 3073
-    },
-    {
-     "title": "TXT Tab Editor: Large TXT File",
-     "summary": "Multi-tab text editor for large TXT files. Line numbers, search & replace, notes",
-     "appId": "com.manyulab.txttabeditor",
-     "installs": 27669,
-     "score": 3.4,
-     "days_since_update": 16,
-     "days_since_release": 564
-    },
-    {
-     "title": "txt-maker: Create .txt files",
-     "summary": "Lightweight notepad to create, edit, copy & email multiple .txt files at once.",
-     "appId": "com.sakai.txtmaker",
-     "installs": 12492,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 247
-    },
-    {
-     "title": "TXT.ME - Minimalist Network",
-     "summary": "TXT.ME: Minimalist social media for messaging, chat, discussions, and friends.",
-     "appId": "com.txt.me",
-     "installs": 680,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 684
-    },
-    {
-     "title": "Text Viewer & Editor: TXT JSON",
-     "summary": "Open, read and edit TXT, LOG, JSON, XML, CSV and code files offline, in tabs.",
-     "appId": "com.mobme.textviewer",
-     "installs": 23135,
-     "score": 0,
-     "days_since_update": 9,
-     "days_since_release": 2951
-    },
-    {
-     "title": "Text Editor - Notepad & TXT",
-     "summary": "Notepad text editor to create, edit, and save TXT notes, edit tools and smart AI",
-     "appId": "com.obn.texteditor",
-     "installs": 1198,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 314
-    },
-    {
-     "title": "Text Editor: Create & Edit TXT",
-     "summary": "Text Editor & TXT File Creator for writing, editing & saving text into PDF",
-     "appId": "text.editor.create.edit.text.file",
-     "installs": 3324,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1322
-    },
-    {
-     "title": "TXT QuickNote: Simple Notepad",
-     "summary": "Fast, lightweight notepad & TXT manager. Clean note list, offline, easy export",
-     "appId": "com.manyulab.txtquicknote",
-     "installs": 2749,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 553
-    },
-    {
-     "title": "TxT Editor: Create & Edit Text",
-     "summary": "Create and edit text files on your mobile device - no permissions required!",
-     "appId": "com.kappdev.txteditor",
-     "installs": 4454,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1147
-    }
-   ]
-  },
-  {
-   "keyword": "- name: commit results",
-   "opportunity": 7,
-   "demand": 1,
-   "competition": 16,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 3,
-   "relevance": 30,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": true,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "All Results Check (Any Year)",
-     "summary": "All latest and previous year result available. UP,MP,MH, Board and other country",
-     "appId": "com.allresult5441.app",
-     "installs": 191523,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1991
-    },
-    {
-     "title": "NameIt: Categories Word Game",
-     "summary": "Play the classic categories game online with friends or solo against AI.",
-     "appId": "com.simihillary.nameit",
-     "installs": 1640,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 422
-    },
-    {
-     "title": "Namerator: Fake Name Generator",
-     "summary": "Smart name generator app for usernames, games, characters, and creative ideas.",
-     "appId": "com.nameratorapps.namerator",
-     "installs": 25764,
-     "score": 4.1,
-     "days_since_update": 33,
-     "days_since_release": 486
-    },
-    {
-     "title": "Student Exam Results",
-     "summary": "This application enables students to inquire and view their exam results.",
-     "appId": "com.ega.examresult",
-     "installs": 830742,
-     "score": 4.3,
-     "days_since_update": 1359,
-     "days_since_release": 4994
-    },
-    {
-     "title": "NameNotes - Take Note of Names",
-     "summary": "Powerful name management app with professional features and offline security",
-     "appId": "app.web.thenamelists",
-     "installs": 13807,
-     "score": 3.6,
-     "days_since_update": 0,
-     "days_since_release": 867
-    },
-    {
-     "title": "North Carolina Lottery Results",
-     "summary": "Lottery results for Powerball, Mega Millions and North Carolina lottery games",
-     "appId": "net.lottery.northcarolina2",
-     "installs": 3846,
-     "score": 4.5,
-     "days_since_update": 22,
-     "days_since_release": 638
-    },
-    {
-     "title": "Incoterms 2020",
-     "summary": "Trade globally with ease",
-     "appId": "org.iccwbo.incoterms",
-     "installs": 103230,
-     "score": 4.2,
-     "days_since_update": null,
-     "days_since_release": 2645
-    },
-    {
-     "title": "NameScore",
-     "summary": "Official NameScore app. Live scores for football, basketball & more",
-     "appId": "com.namescore",
-     "installs": 49,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 154
-    },
-    {
-     "title": "MM Lottery Results",
-     "summary": "Lottery results for Mega Millions, including state prize and winner breakdowns",
-     "appId": "net.lottery.mega_millions2",
-     "installs": 41800,
-     "score": 4.6,
-     "days_since_update": 43,
-     "days_since_release": 700
-    },
-    {
-     "title": "(NC) North Carolina: Results",
-     "summary": "Independent service providing unofficial results and related games information.",
-     "appId": "app.nationallotto.nc",
-     "installs": 13235,
-     "score": 4.5,
-     "days_since_update": null,
-     "days_since_release": 1230
-    }
-   ]
-  },
-  {
-   "keyword": "workflow_dispatch:",
-   "opportunity": 6,
-   "demand": 0,
-   "competition": 1,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 0,
-   "relevance": 55,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": true,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Dispatch Mobile Workflow",
-     "summary": "The driver application / subcontractor of Dispatch transportation solution.",
-     "appId": "eurekatechnology.dispatch.mobile.android.workflow",
-     "installs": 33067,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 4047
-    },
-    {
-     "title": "WorkFlow",
-     "summary": "Automate your communication, optimize processes and focus on growth!",
-     "appId": "workflow.atendimentoalt",
-     "installs": 518,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 800
-    },
-    {
-     "title": "Workflow",
-     "summary": "Simplify work with smart task flows\u2014assign, track, and complete tasks easily.",
-     "appId": "com.user.workflow",
-     "installs": 1275,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 547
-    },
-    {
-     "title": "WORKFLOW Pro",
-     "summary": "Time clock, work orders, scheduling, inspections and bill review for your crew.",
-     "appId": "com.myworkplacepro.app",
-     "installs": 8,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 29
-    },
-    {
-     "title": "Workflow Management",
-     "summary": "Efficient Workflow for Engineering, Sourcing, & Contracts",
-     "appId": "com.gpsolutions.workflow",
-     "installs": 685,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1003
-    },
-    {
-     "title": "Workflow Premium",
-     "summary": "Calculate your daily salary easily \"Workflow Premium\"",
-     "appId": "mds.workflow",
-     "installs": 1,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1498
-    },
-    {
-     "title": "PS Workflow+",
-     "summary": "PS Workflow+ keeps drivers informed & connected with their fleets.",
-     "appId": "com.pltsci.driverapp.android",
-     "installs": 8646,
-     "score": 3.2,
-     "days_since_update": 61,
-     "days_since_release": 1142
-    },
-    {
-     "title": "Workflow CRM",
-     "summary": "Manage Your Business and Customers",
-     "appId": "com.workflowcrm.app",
-     "installs": 308,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 629
-    },
-    {
-     "title": "WorkFlow",
-     "summary": "Always access to the latest news and information about your job",
-     "appId": "com.incrowdpro.naviva.android",
-     "installs": 2441,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 3122
-    },
-    {
-     "title": "Workflow+",
-     "summary": "Manage jobs, schedules, teams and locations with a powerful workflow app",
-     "appId": "com.alma.workflowplus",
-     "installs": 43,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 237
-    }
-   ]
-  },
-  {
-   "keyword": "group: aso-main",
-   "opportunity": 6,
-   "demand": 0,
-   "competition": 0,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 0,
-   "relevance": 33,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": true,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Aso: 14 Offline Puzzle Games",
-     "summary": "Brain & logic classics, no Wi-Fi: Sudoku, 2048, Minesweeper, Pairs & more.",
-     "appId": "dev.domber.aso.app",
-     "installs": 192,
-     "score": 0,
-     "days_since_update": 15,
-     "days_since_release": 267
-    },
-    {
-     "title": "ASO Rehab",
-     "summary": "Foot Health Education Program: Diary, Exercises, Progress",
-     "appId": "com.zere.leghealth",
-     "installs": 36,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 150
-    },
-    {
-     "title": "ASOALMACEMA",
-     "summary": "It is focused on projecting an innovative profile of our association.",
-     "appId": "com.quarzo.asoalmacema",
-     "installs": 619,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 835
-    },
-    {
-     "title": "Asoose",
-     "summary": "Order food & groceries, book rides, send parcels \u2014 all in one app",
-     "appId": "com.afrifusion.asoose",
-     "installs": 1387,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 136
-    },
-    {
-     "title": "ASOAMSA",
-     "summary": "It is focused on projecting an innovative profile of our association.",
-     "appId": "com.quarzo.asoamsa",
-     "installs": 12537,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 3295
-    },
-    {
-     "title": "AsoGAMA",
-     "summary": "It is focused on projecting an innovative profile of our association.",
-     "appId": "com.quarzo.asogama",
-     "installs": 583,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1168
-    },
-    {
-     "title": "AsoTigo Asociados",
-     "summary": "Management App for Tigo Paraguay Associates",
-     "appId": "py.sysasotigo.asociados",
-     "installs": 1543,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1015
-    },
-    {
-     "title": "ASOHP",
-     "summary": "It is focused on projecting an innovative profile of our association.",
-     "appId": "com.quarzo.asohp",
-     "installs": 792,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 3366
-    },
-    {
-     "title": "ASOFOM",
-     "summary": "Network, get event information and manage your event schedule in a single app.",
-     "appId": "com.brella.asofom",
-     "installs": 709,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 623
-    },
-    {
-     "title": "ASO3M",
-     "summary": "It is focused on projecting an innovative profile of our association.",
-     "appId": "com.quarzo.aso3m",
-     "installs": 2300,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 3278
-    }
-   ]
-  },
-  {
-   "keyword": "fi",
-   "opportunity": 6,
-   "demand": 40,
-   "competition": 91,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 100,
-   "relevance": 60,
-   "hard_rivals": 8,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Google Fi Wireless",
-     "summary": "Use the app to easily add members, manage your plan, and do more.",
-     "appId": "com.google.android.apps.tycho",
-     "installs": 19730770,
-     "score": 4.1,
-     "days_since_update": 22,
-     "days_since_release": 4242
-    },
-    {
-     "title": "Fi - GPS Dog Tracker",
-     "summary": "Fi Series 3+ is the world's smartest GPS dog collar\u2014now powered by AI.",
-     "appId": "com.barkinglabs.fi",
-     "installs": 366054,
-     "score": 4.3,
-     "days_since_update": null,
-     "days_since_release": 2819
-    },
-    {
-     "title": "Firefox Fast & Private Browser",
-     "summary": "Private by default. Less tracking. Peace of mind built in.",
-     "appId": "org.mozilla.firefox",
-     "installs": 533655265,
+     "title": "Wordfinder by WordTips",
+     "summary": "Word finder, crossword solver & daily hints for Wordle, Connections & Scrabble",
+     "appId": "word.tips.wordfinderx",
+     "installs": 475881,
      "score": 4.6,
      "days_since_update": 4,
-     "days_since_release": 5832
+     "days_since_release": 2182
     },
     {
-     "title": "File Manager",
-     "summary": "Fast, easy-to-use and full-featured file manager app with cloud integration.",
-     "appId": "com.alphainventor.filemanager",
-     "installs": 176564600,
-     "score": 4.7,
-     "days_since_update": 42,
-     "days_since_release": 4069
+     "title": "Word Game Classic",
+     "summary": "Rediscover the most famous word game!",
+     "appId": "com.iscoolentertainment.word.classic",
+     "installs": 601766,
+     "score": 4.8,
+     "days_since_update": 57,
+     "days_since_release": 919
     },
     {
-     "title": "Free Fire: Storm Arena",
-     "summary": "10-minute Survival Shooter!",
-     "appId": "com.dts.freefireth",
-     "installs": 2194442268,
-     "score": 4.4,
-     "days_since_update": 90,
-     "days_since_release": 3289
-    },
-    {
-     "title": "Files by Google",
-     "summary": "Clean up your phone, find files, play media, and share files offline",
-     "appId": "com.google.android.apps.nbu.files",
-     "installs": 8157170901,
+     "title": "Wordzee! - Puzzle Word Game",
+     "summary": "Craft words, challenge friends, and master the word puzzle board! Word game fun.",
+     "appId": "se.maginteractive.wordzee",
+     "installs": 6034151,
      "score": 4.5,
-     "days_since_update": 2,
-     "days_since_release": 3295
-    },
-    {
-     "title": "EA SPORTS FC Soccer Mobile 27",
-     "summary": "Play The World's Game & go for the cup with Premier League & UCL stars.",
-     "appId": "com.ea.gp.fifamobile",
-     "installs": 818365631,
-     "score": 4.6,
-     "days_since_update": 14,
-     "days_since_release": 3712
-    },
-    {
-     "title": "Facebook",
-     "summary": "A little connection can go a long way",
-     "appId": "com.facebook.katana",
-     "installs": 12290277146,
-     "score": 4.6,
-     "days_since_update": 6,
-     "days_since_release": null
-    },
-    {
-     "title": "Facebook Lite",
-     "summary": "Explore, connect and share your interests with real people",
-     "appId": "com.facebook.lite",
-     "installs": 4311081516,
-     "score": 4.5,
-     "days_since_update": 0,
-     "days_since_release": 3191
-    },
-    {
-     "title": "WhatsApp",
-     "summary": "Simple. Reliable. Private.",
-     "appId": "com.whatsapp",
-     "installs": 12591578920,
-     "score": 4.6,
-     "days_since_update": 0,
-     "days_since_release": 5896
-    }
-   ]
-  },
-  {
-   "keyword": "- cron: \"0 3 * * 1\"",
-   "opportunity": 0,
-   "demand": 0,
-   "competition": 0,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 0,
-   "relevance": 0,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": []
-  },
-  {
-   "keyword": "push:",
-   "opportunity": 0,
-   "demand": 0,
-   "competition": 22,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 0,
-   "relevance": 100,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Push Employee",
-     "summary": "View schedules, streamline communication, request time off or shift swaps!",
-     "appId": "com.pushscheduler",
-     "installs": 148212,
-     "score": 4.0,
-     "days_since_update": 121,
-     "days_since_release": 3556
-    },
-    {
-     "title": "PUSH",
-     "summary": "Can you push all the buttons ?",
-     "appId": "com.rainbowtrain.push",
-     "installs": 238483,
-     "score": 4.1,
-     "days_since_update": 429,
-     "days_since_release": 3340
-    },
-    {
-     "title": "PUSH Workout & Gym Tracker",
-     "summary": "Build muscle & strength at the gym | Progressive workout programs | Joe Delaney",
-     "appId": "com.ADPTVLTD.push",
-     "installs": 26366,
-     "score": 4.5,
-     "days_since_update": null,
-     "days_since_release": 1540
-    },
-    {
-     "title": "PUSH MODELS MOBILE",
-     "summary": "PUSH MODELS",
-     "appId": "com.jonathan.pushmodels",
-     "installs": 41872,
-     "score": 3.2,
-     "days_since_update": 34,
-     "days_since_release": 4576
-    },
-    {
-     "title": "PushPush: AI Push-Up Coach",
-     "summary": "100 Push-Ups in Just 8 Weeks",
-     "appId": "co.estee.pushpush",
-     "installs": 2216,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 376
-    },
-    {
-     "title": "Push Manager",
-     "summary": "Push Manager App makes work life easy for Managers.",
-     "appId": "com.pushmanager",
-     "installs": 9834,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 2808
-    },
-    {
-     "title": "PUSH",
-     "summary": "Transform your training with PUSH PUCKS!",
-     "appId": "com.ebface.push",
-     "installs": 4075,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 397
-    },
-    {
-     "title": "PushArena: Push-Up Game",
-     "summary": "Turn push-ups into a game! Level up, unlock characters, and climb leaderboards",
-     "appId": "com.kamildoman.mobilepushup",
-     "installs": 47315,
-     "score": 4.4,
-     "days_since_update": 29,
-     "days_since_release": 300
-    },
-    {
-     "title": "Push Time",
-     "summary": "Employee time tracking made easy!",
-     "appId": "com.pushtimesign",
-     "installs": 8323,
-     "score": 0,
-     "days_since_update": 54,
-     "days_since_release": 3691
-    },
-    {
-     "title": "Push Up Counter and Tracker",
-     "summary": "100 pushups in 6 weeks automatically tracked by the app!",
-     "appId": "app.foxyfitness.pushups",
-     "installs": 144730,
-     "score": 4.3,
-     "days_since_update": 25,
-     "days_since_release": 1074
-    }
-   ]
-  },
-  {
-   "keyword": "paths:",
-   "opportunity": 0,
-   "demand": 0,
-   "competition": 12,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 0,
-   "relevance": 100,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Paths-AI Travel Planner",
-     "summary": "Paths: AI Travel Planner",
-     "appId": "ai.gopaths.pitravel",
-     "installs": 52638,
-     "score": 4,
-     "days_since_update": 33,
-     "days_since_release": 148
-    },
-    {
-     "title": "Paths",
-     "summary": "Solve puzzles, clear the board, and test your strategy skills in Paths!",
-     "appId": "com.potapov.paths",
-     "installs": 77,
-     "score": 0,
-     "days_since_update": 671,
-     "days_since_release": 694
-    },
-    {
-     "title": "Paths: Friends Memories Life",
-     "summary": "Collaborate on Life Memories",
-     "appId": "com.getpaths.paths",
-     "installs": 1333,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 2349
-    },
-    {
-     "title": "Paths: Journal your life",
-     "summary": "Keep what matters in seconds with photos, people, places, activity and travel.",
-     "appId": "app.paths.movements",
-     "installs": 1301,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 154
-    },
-    {
-     "title": "Paths",
-     "summary": "Try to match the lines or curves to form a path.",
-     "appId": "com.sozer.paths",
-     "installs": 27,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1482
-    },
-    {
-     "title": "PATH by Global Media Outreach",
-     "summary": "Your Evangelism and Discipleship Companion",
-     "appId": "com.globalmediaoutreach.path",
-     "installs": 633,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 558
-    },
-    {
-     "title": "Paths of Ash",
-     "summary": "One family. Many paths. A choice-driven story of survival through war.",
-     "appId": "com.pathsofash.game",
-     "installs": 26,
-     "score": 0,
      "days_since_update": 5,
-     "days_since_release": 20
+     "days_since_release": 2569
     },
     {
-     "title": "Path Behavioral Client Portal",
-     "summary": "Book, message, fill forms, and manage accounts for telehealth.",
-     "appId": "com.pathihc.connect",
-     "installs": 3432,
-     "score": 4.2,
-     "days_since_update": 34,
-     "days_since_release": 1016
-    },
-    {
-     "title": "Path of Giants",
-     "summary": "A puzzling quest for treasure",
-     "appId": "com.JourneyBoundGames.PathofGaints",
-     "installs": 215141,
-     "score": 4.7,
-     "days_since_update": 428,
-     "days_since_release": 2660
-    },
-    {
-     "title": "Path Prefoundation (PPF)",
-     "summary": "Student portal for pre-foundation classes, attendance & results.",
-     "appId": "com.path.prefoundation",
-     "installs": 494,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 188
-    }
-   ]
-  },
-  {
-   "keyword": "python-version: \"3.12\"",
-   "opportunity": 0,
-   "demand": 0,
-   "competition": 6,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 0,
-   "relevance": 42,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": [
-    {
-     "title": "Python 3.12 Offline HTML docs",
-     "summary": "Python 3.12 docs",
-     "appId": "com.mohee.jarada.java.pythoncompletehtml312offlinedocs",
-     "installs": 7049,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 1083
-    },
-    {
-     "title": "Python IDE - Python 3.12 & pip",
-     "summary": "Python v3.12 IDE with Linux terminal, Jupyter & LSP \u2014 code, run anywhere",
-     "appId": "org.quarkspython.python_ide",
-     "installs": 6599,
-     "score": 0,
-     "days_since_update": 7,
-     "days_since_release": 1720
-    },
-    {
-     "title": "Python 3.15 Offline docs",
-     "summary": "Python 3.15 Offline HTML docs",
-     "appId": "com.mohee.jarada.app.utils.python3152docsofflineapp",
-     "installs": 13,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 15
-    },
-    {
-     "title": "PyLearn - Python Tutor Offline",
-     "summary": "Learn Python offline: build 24 projects and run real Python 3.12 on your phone",
-     "appId": "com.psnv.pylearn",
-     "installs": 1507,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 326
-    },
-    {
-     "title": "PyCoding: Learn Python & AI",
-     "summary": "Learn Python with a private AI tutor. Write, run & practice code on your phone.",
-     "appId": "innovationlabs.python.com",
-     "installs": 291221,
-     "score": 3.4,
-     "days_since_update": 1,
-     "days_since_release": 4266
-    },
-    {
-     "title": "Toroid Studio: Python Code IDE",
-     "summary": "Python IDE & code editor with debugger, Git and AI. Code on your phone.",
-     "appId": "com.toroid.studio",
-     "installs": 81,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 56
-    },
-    {
-     "title": "PyPrep: Python Interview Prep",
-     "summary": "Python coding interview prep: offline IDE, readiness score, mocks & flashcards.",
-     "appId": "com.pyprep.app",
-     "installs": 28,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 54
-    },
-    {
-     "title": "PyPoppy: Learn Python Coding",
-     "summary": "Learn Python coding step by step and run real Python code on your phone offline",
-     "appId": "com.snailpixel.pypoppy",
-     "installs": 4,
-     "score": 0,
-     "days_since_update": null,
-     "days_since_release": 20
-    },
-    {
-     "title": "Bugbound: Learn to Code",
-     "summary": "A coding game: learn Python, JavaScript, TypeScript, C and SQL with real code.",
-     "appId": "ws.rosso.cpathways",
-     "installs": 27,
-     "score": 0,
-     "days_since_update": 0,
-     "days_since_release": 6
-    },
-    {
-     "title": "Code Editor: SuperCode IDE",
-     "summary": "Offline IDE & Compiler: Python, C/C++, Java, JS, HTML, SQL, PHP, Lua, Git, SFTP",
-     "appId": "com.phoenixglobal.supercodeeditor",
-     "installs": 4177,
+     "title": "Word Trip - Word Puzzle Game",
+     "summary": "Word Trip \u2013 where players relax, solve word puzzles, and boost your brainpower!",
+     "appId": "in.playsimple.wordtrip",
+     "installs": 23978120,
      "score": 4.9,
      "days_since_update": 0,
-     "days_since_release": 255
+     "days_since_release": 3459
+    },
+    {
+     "title": "Word Connect",
+     "summary": "It is time to train your brain and vocab! Enjoy the fun of building words TODAY!",
+     "appId": "com.wordgame.words.connect",
+     "installs": 78194841,
+     "score": 4.8,
+     "days_since_update": 6,
+     "days_since_release": 3474
+    },
+    {
+     "title": "Word Master",
+     "summary": "Solve word puzzles & uncover famous paintings!",
+     "appId": "com.fugo.wowsolitaire",
+     "installs": 2527503,
+     "score": 4.8,
+     "days_since_update": 4,
+     "days_since_release": 668
+    },
+    {
+     "title": "Word Collect Word Games Puzzle",
+     "summary": "Relax with word games for adults \u2013 connect letters, find words, solve puzzles.",
+     "appId": "com.platinumplayer.word.addict",
+     "installs": 42303378,
+     "score": 4.7,
+     "days_since_update": 2,
+     "days_since_release": 3310
+    },
+    {
+     "title": "Wordscapes Word Blast",
+     "summary": "Unleash Your Inner Wordsmith in a Word Game from the Makers of Wordscapes",
+     "appId": "games.echidna.wordblast",
+     "installs": 202213,
+     "score": 4.9,
+     "days_since_update": 71,
+     "days_since_release": 433
     }
    ]
-  },
-  {
-   "keyword": "git config user.name \"github-actions[bot]\"",
-   "opportunity": 0,
-   "demand": 0,
-   "competition": 0,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 0,
-   "relevance": 0,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": []
-  },
-  {
-   "keyword": "git config user.email \"41898282+github-actions[bot]@users.noreply.github.com\"",
-   "opportunity": 0,
-   "demand": 0,
-   "competition": 0,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 0,
-   "relevance": 0,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": []
-  },
-  {
-   "keyword": "echo \"no changes to commit\"",
-   "opportunity": 0,
-   "demand": 0,
-   "competition": 0,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 0,
-   "relevance": 0,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": []
-  },
-  {
-   "keyword": "git commit -m \"update aso results\"",
-   "opportunity": 0,
-   "demand": 0,
-   "competition": 0,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 0,
-   "relevance": 0,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": []
-  },
-  {
-   "keyword": "git pull --rebase -x theirs origin main && git push && exit 0",
-   "opportunity": 0,
-   "demand": 0,
-   "competition": 0,
-   "qualified": false,
-   "suggest": {
-    "score": 0,
-    "typed_letters": null,
-    "position": null
-   },
-   "market": 0,
-   "relevance": 0,
-   "hard_rivals": 0,
-   "flags": {
-    "stale": false,
-    "low_rated": false,
-    "off_intent": false,
-    "newcomers": 0
-   },
-   "my_ranks": {
-    "com.mushagames.astrallines": null,
-    "com.hk.BallFallen": null,
-    "com.inkbymuntaha.roadsaw": null,
-    "com.mushagames.dimlighthalls": null
-   },
-   "top": []
   }
  ],
  "my_ranks": [
   {
-   "keyword": "concurrency:",
+   "keyword": "maze games horror",
    "app": "com.mushagames.astrallines",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "concurrency:",
+   "keyword": "maze games horror",
    "app": "com.hk.BallFallen",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "concurrency:",
+   "keyword": "maze games horror",
    "app": "com.inkbymuntaha.roadsaw",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "concurrency:",
+   "keyword": "maze games horror",
    "app": "com.mushagames.dimlighthalls",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "runs-on: ubuntu-latest",
+   "keyword": "word horror game",
    "app": "com.mushagames.astrallines",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "runs-on: ubuntu-latest",
+   "keyword": "word horror game",
    "app": "com.hk.BallFallen",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "runs-on: ubuntu-latest",
+   "keyword": "word horror game",
    "app": "com.inkbymuntaha.roadsaw",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "runs-on: ubuntu-latest",
+   "keyword": "word horror game",
    "app": "com.mushagames.dimlighthalls",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "name: aso run",
+   "keyword": "survival horror games",
    "app": "com.mushagames.astrallines",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "name: aso run",
+   "keyword": "survival horror games",
    "app": "com.hk.BallFallen",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "name: aso run",
+   "keyword": "survival horror games",
    "app": "com.inkbymuntaha.roadsaw",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "name: aso run",
+   "keyword": "survival horror games",
    "app": "com.mushagames.dimlighthalls",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "exit 0",
+   "keyword": "maze escape",
    "app": "com.mushagames.astrallines",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "exit 0",
+   "keyword": "maze escape",
    "app": "com.hk.BallFallen",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "exit 0",
+   "keyword": "maze escape",
    "app": "com.inkbymuntaha.roadsaw",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "exit 0",
+   "keyword": "maze escape",
    "app": "com.mushagames.dimlighthalls",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "- run: pip install google-play-scraper requests",
+   "keyword": "racing 2d",
    "app": "com.mushagames.astrallines",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "- run: pip install google-play-scraper requests",
+   "keyword": "racing 2d",
    "app": "com.hk.BallFallen",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "- run: pip install google-play-scraper requests",
+   "keyword": "racing 2d",
    "app": "com.inkbymuntaha.roadsaw",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "- run: pip install google-play-scraper requests",
+   "keyword": "racing 2d",
    "app": "com.mushagames.dimlighthalls",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "git add docs/results.json docs/history.json",
+   "keyword": "horror 2d game",
    "app": "com.mushagames.astrallines",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "git add docs/results.json docs/history.json",
+   "keyword": "horror 2d game",
    "app": "com.hk.BallFallen",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "git add docs/results.json docs/history.json",
+   "keyword": "horror 2d game",
    "app": "com.inkbymuntaha.roadsaw",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "git add docs/results.json docs/history.json",
+   "keyword": "horror 2d game",
    "app": "com.mushagames.dimlighthalls",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "if git diff --staged --quiet; then",
+   "keyword": "word survivors",
    "app": "com.mushagames.astrallines",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "if git diff --staged --quiet; then",
+   "keyword": "word survivors",
    "app": "com.hk.BallFallen",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "if git diff --staged --quiet; then",
+   "keyword": "word survivors",
    "app": "com.inkbymuntaha.roadsaw",
    "rank": null,
    "prev": null
   },
   {
-   "keyword": "if git diff --staged --quiet; then",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "exit 1",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "exit 1",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "exit 1",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "exit 1",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "cancel-in-progress: false",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "cancel-in-progress: false",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "cancel-in-progress: false",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "cancel-in-progress: false",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "done",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "done",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "done",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "done",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "on:",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "on:",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "on:",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "on:",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- uses: actions/checkout@v4",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- uses: actions/checkout@v4",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- uses: actions/checkout@v4",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- uses: actions/checkout@v4",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "for i in 1 2 3; do",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "for i in 1 2 3; do",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "for i in 1 2 3; do",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "for i in 1 2 3; do",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "permissions:",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "permissions:",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "permissions:",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "permissions:",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- uses: actions/setup-python@v5",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- uses: actions/setup-python@v5",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- uses: actions/setup-python@v5",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- uses: actions/setup-python@v5",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- run: python scraper.py",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- run: python scraper.py",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- run: python scraper.py",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- run: python scraper.py",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- keywords.txt",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- keywords.txt",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- keywords.txt",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- keywords.txt",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "run:",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "run:",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "run:",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "run:",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "run: |",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "run: |",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "run: |",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "run: |",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "contents: write",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "contents: write",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "contents: write",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "contents: write",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "jobs:",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "jobs:",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "jobs:",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "jobs:",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "steps:",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "steps:",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "steps:",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "steps:",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "with:",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "with:",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "with:",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "with:",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "timeout-minutes: 60",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "timeout-minutes: 60",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "timeout-minutes: 60",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "timeout-minutes: 60",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "sleep 5",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "sleep 5",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "sleep 5",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "sleep 5",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "schedule:",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "schedule:",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "schedule:",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "schedule:",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- seeds.txt",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- seeds.txt",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- seeds.txt",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- seeds.txt",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- my_apps.txt",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- my_apps.txt",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- my_apps.txt",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- my_apps.txt",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- name: commit results",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- name: commit results",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- name: commit results",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- name: commit results",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "workflow_dispatch:",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "workflow_dispatch:",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "workflow_dispatch:",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "workflow_dispatch:",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "group: aso-main",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "group: aso-main",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "group: aso-main",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "group: aso-main",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "fi",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "fi",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "fi",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "fi",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- cron: \"0 3 * * 1\"",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- cron: \"0 3 * * 1\"",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- cron: \"0 3 * * 1\"",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "- cron: \"0 3 * * 1\"",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "push:",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "push:",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "push:",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "push:",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "paths:",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "paths:",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "paths:",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "paths:",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "python-version: \"3.12\"",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "python-version: \"3.12\"",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "python-version: \"3.12\"",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "python-version: \"3.12\"",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "git config user.name \"github-actions[bot]\"",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "git config user.name \"github-actions[bot]\"",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "git config user.name \"github-actions[bot]\"",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "git config user.name \"github-actions[bot]\"",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "git config user.email \"41898282+github-actions[bot]@users.noreply.github.com\"",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "git config user.email \"41898282+github-actions[bot]@users.noreply.github.com\"",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "git config user.email \"41898282+github-actions[bot]@users.noreply.github.com\"",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "git config user.email \"41898282+github-actions[bot]@users.noreply.github.com\"",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "echo \"no changes to commit\"",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "echo \"no changes to commit\"",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "echo \"no changes to commit\"",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "echo \"no changes to commit\"",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "git commit -m \"update aso results\"",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "git commit -m \"update aso results\"",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "git commit -m \"update aso results\"",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "git commit -m \"update aso results\"",
-   "app": "com.mushagames.dimlighthalls",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "git pull --rebase -x theirs origin main && git push && exit 0",
-   "app": "com.mushagames.astrallines",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "git pull --rebase -x theirs origin main && git push && exit 0",
-   "app": "com.hk.BallFallen",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "git pull --rebase -x theirs origin main && git push && exit 0",
-   "app": "com.inkbymuntaha.roadsaw",
-   "rank": null,
-   "prev": null
-  },
-  {
-   "keyword": "git pull --rebase -x theirs origin main && git push && exit 0",
+   "keyword": "word survivors",
    "app": "com.mushagames.dimlighthalls",
    "rank": null,
    "prev": null
