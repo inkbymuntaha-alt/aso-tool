@@ -7,6 +7,8 @@ on:
   push:
     paths:
       - keywords.txt
+      - seeds.txt
+      - my_apps.txt
 
 permissions:
   contents: write
@@ -18,6 +20,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -33,7 +36,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/results.json
+          git add docs/results.json docs/history.json
           if git diff --staged --quiet; then
             echo "No changes to commit"
             exit 0
