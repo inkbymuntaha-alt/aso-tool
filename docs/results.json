@@ -1,0 +1,1006 @@
+{
+ "updated": "2026-12-09T04:59:32.651502+00:00",
+ "country": "us",
+ "rows": [
+  {
+   "keyword": "word racing game",
+   "opportunity": 47,
+   "demand": 43,
+   "competition": 37,
+   "suggest": {
+    "score": 0,
+    "typed_letters": null,
+    "position": null
+   },
+   "market": 86,
+   "flags": {
+    "stale": false,
+    "low_rated": false,
+    "off_intent": true,
+    "newcomers": 0
+   },
+   "top": [
+    {
+     "title": "Typing Race: Car Typing Game",
+     "appId": "com.digitalconfident.typingrace",
+     "installs": 4885,
+     "score": 0,
+     "days_since_update": 10,
+     "days_since_release": 51
+    },
+    {
+     "title": "Typing Test: Fast Typing Game",
+     "appId": "dev.giamma.type_racer",
+     "installs": 348144,
+     "score": 3.9,
+     "days_since_update": 28,
+     "days_since_release": 3014
+    },
+    {
+     "title": "Typing Rivals: Type Race",
+     "appId": "com.acetateapps.typingrivals",
+     "installs": 8845,
+     "score": 0,
+     "days_since_update": 3,
+     "days_since_release": 350
+    },
+    {
+     "title": "Typing game - Type Race",
+     "appId": "typing.game.typing.race.typing.practice",
+     "installs": 65421,
+     "score": 3.2,
+     "days_since_update": 374,
+     "days_since_release": 1173
+    },
+    {
+     "title": "Type racer - Multiplayer",
+     "appId": "com.funky.typing.frostmissile",
+     "installs": 6046,
+     "score": 0,
+     "days_since_update": 244,
+     "days_since_release": 991
+    },
+    {
+     "title": "Static Shift Racing",
+     "appId": "com.timbojimbo.ssr",
+     "installs": 14688410,
+     "score": 4.5,
+     "days_since_update": 7,
+     "days_since_release": 1422
+    },
+    {
+     "title": "MR RACER : Premium Racing Game",
+     "appId": "com.chennaigames.mrracer.premium",
+     "installs": 2644489,
+     "score": 4.4,
+     "days_since_update": 5,
+     "days_since_release": 2291
+    },
+    {
+     "title": "Traffic Racer Open World",
+     "appId": "com.sadcity.traffic.racer.russian.village",
+     "installs": 21922781,
+     "score": 4.6,
+     "days_since_update": 36,
+     "days_since_release": 1616
+    },
+    {
+     "title": "TRACKWORLD \u2013 Stunt Racing",
+     "appId": "com.nobodyshot.TRACKWORLD",
+     "installs": 62686,
+     "score": 4.6,
+     "days_since_update": 369,
+     "days_since_release": 509
+    },
+    {
+     "title": "Need for Speed\u2122 No Limits",
+     "appId": "com.ea.game.nfs14_row",
+     "installs": 351016165,
+     "score": 4.4,
+     "days_since_update": 8,
+     "days_since_release": 4102
+    }
+   ]
+  },
+  {
+   "keyword": "racing 2d",
+   "opportunity": 44,
+   "demand": 46,
+   "competition": 51,
+   "suggest": {
+    "score": 0,
+    "typed_letters": null,
+    "position": null
+   },
+   "market": 91,
+   "flags": {
+    "stale": false,
+    "low_rated": false,
+    "off_intent": false,
+    "newcomers": 1
+   },
+   "top": [
+    {
+     "title": "Ultimate Racing 2D 2!",
+     "appId": "com.Applimazing.UltimateRacing2",
+     "installs": 289911,
+     "score": 4.4,
+     "days_since_update": 377,
+     "days_since_release": 966
+    },
+    {
+     "title": "Drag Rivals: 2D Drag Racing",
+     "appId": "com.retrobot.dragrivals.drag.race.car.tuning.game",
+     "installs": 123922,
+     "score": 4.6,
+     "days_since_update": 19,
+     "days_since_release": 202
+    },
+    {
+     "title": "Ultimate Racing 2D",
+     "appId": "com.Applimazing.Ultimate_Racing_2D",
+     "installs": 315977,
+     "score": 4.0,
+     "days_since_update": 2391,
+     "days_since_release": 2460
+    },
+    {
+     "title": "Hill Climb Racing 2",
+     "appId": "com.fingersoft.hcr2",
+     "installs": 450426950,
+     "score": 4.5,
+     "days_since_update": 1,
+     "days_since_release": 3664
+    },
+    {
+     "title": "APEX Racer - Pixel Cars",
+     "appId": "com.pixeldev.APEXRacers",
+     "installs": 3259697,
+     "score": 4.7,
+     "days_since_update": 11,
+     "days_since_release": 1344
+    },
+    {
+     "title": "Retro Racing 2 Pro",
+     "appId": "com.mrqwak.retroracing2.pro",
+     "installs": 358,
+     "score": 4.6,
+     "days_since_update": null,
+     "days_since_release": 624
+    },
+    {
+     "title": "MMX Hill Dash 2 \u2013 Race Offroad",
+     "appId": "com.hutchgames.hilldash2",
+     "installs": 36103931,
+     "score": 4.2,
+     "days_since_update": 432,
+     "days_since_release": 3152
+    },
+    {
+     "title": "Pixel Car Racer",
+     "appId": "com.StudioFurukawa.PixelCarRacer",
+     "installs": 46888492,
+     "score": 4.4,
+     "days_since_update": 1033,
+     "days_since_release": 3792
+    },
+    {
+     "title": "Disney Speedstorm",
+     "appId": "com.gameloft.anmp.disney.speedstorm",
+     "installs": 5649744,
+     "score": 4.4,
+     "days_since_update": 22,
+     "days_since_release": 881
+    },
+    {
+     "title": "Mini Legend - Mini 4WD Racing",
+     "appId": "com.twitchyfinger.google.minilegend",
+     "installs": 7165792,
+     "score": 4.0,
+     "days_since_update": 21,
+     "days_since_release": 3961
+    }
+   ]
+  },
+  {
+   "keyword": "maze games horror",
+   "opportunity": 38,
+   "demand": 27,
+   "competition": 22,
+   "suggest": {
+    "score": 0,
+    "typed_letters": null,
+    "position": null
+   },
+   "market": 54,
+   "flags": {
+    "stale": false,
+    "low_rated": false,
+    "off_intent": true,
+    "newcomers": 0
+   },
+   "top": [
+    {
+     "title": "Maze: Sinister Play (Mystery)",
+     "appId": "com.ffsvideogames.mz5",
+     "installs": 44782,
+     "score": 4.5,
+     "days_since_update": 293,
+     "days_since_release": 538
+    },
+    {
+     "title": "Maze: Puzzle and Relaxing Game",
+     "appId": "com.rikudogames.maze",
+     "installs": 32559209,
+     "score": 4.4,
+     "days_since_update": 368,
+     "days_since_release": 2345
+    },
+    {
+     "title": "Horror Maze - Scary Games",
+     "appId": "escapehorrorgames.scary.games.rpg.horror.escape.ghost.terror",
+     "installs": 611153,
+     "score": 3.5,
+     "days_since_update": 268,
+     "days_since_release": 1351
+    },
+    {
+     "title": "Super Maze World",
+     "appId": "sk.alligator.games.mazer",
+     "installs": 35548,
+     "score": 4.7,
+     "days_since_update": 414,
+     "days_since_release": 2716
+    },
+    {
+     "title": "Silent Maze - SCP Horror Game",
+     "appId": "com.synthify.SilentMaze",
+     "installs": 4795699,
+     "score": 2.9,
+     "days_since_update": 346,
+     "days_since_release": 1119
+    },
+    {
+     "title": "Scary Maze - Ghost Chase",
+     "appId": "hu.ifsoft.pacmazeghosthunt",
+     "installs": 12073,
+     "score": 3.8,
+     "days_since_update": 26,
+     "days_since_release": 1903
+    },
+    {
+     "title": "Horror Escape: Scary Sneak",
+     "appId": "air.com.hfg.scarysneak",
+     "installs": 357428,
+     "score": 4.4,
+     "days_since_update": 21,
+     "days_since_release": 824
+    },
+    {
+     "title": "Shadow Maze: Escape Game",
+     "appId": "air.com.HFG.doorsmystery5",
+     "installs": 6933,
+     "score": 4.2,
+     "days_since_update": 195,
+     "days_since_release": 383
+    },
+    {
+     "title": "Horror Maze: Navigate",
+     "appId": "com.digitalng.limited.horror.maze",
+     "installs": 13447,
+     "score": 0,
+     "days_since_update": null,
+     "days_since_release": 231
+    },
+    {
+     "title": "Scary Maze Game 2.0 (prank)",
+     "appId": "com.mobile.bizo.scarymaze2",
+     "installs": 2307134,
+     "score": 3.8,
+     "days_since_update": 23,
+     "days_since_release": 3502
+    }
+   ]
+  },
+  {
+   "keyword": "survival horror games",
+   "opportunity": 38,
+   "demand": 41,
+   "competition": 61,
+   "suggest": {
+    "score": 0,
+    "typed_letters": null,
+    "position": null
+   },
+   "market": 82,
+   "flags": {
+    "stale": false,
+    "low_rated": false,
+    "off_intent": true,
+    "newcomers": 1
+   },
+   "top": [
+    {
+     "title": "Carrion",
+     "appId": "com.devolverdigital.carrion",
+     "installs": 4735339,
+     "score": 4.3,
+     "days_since_update": 120,
+     "days_since_release": 770
+    },
+    {
+     "title": "LIMBO",
+     "appId": "com.playdead.limbo.full",
+     "installs": 3920121,
+     "score": 4.4,
+     "days_since_update": 19,
+     "days_since_release": 4319
+    },
+    {
+     "title": "Little Nightmares",
+     "appId": "com.playdigious.littlenightmare",
+     "installs": 1243461,
+     "score": 4.4,
+     "days_since_update": 286,
+     "days_since_release": 1093
+    },
+    {
+     "title": "True Fear: Forsaken Souls 1",
+     "appId": "com.Goblinz.TrueFear",
+     "installs": 9776705,
+     "score": 4.6,
+     "days_since_update": 7,
+     "days_since_release": 3641
+    },
+    {
+     "title": "Doomsday: LS x Dune: Part 3",
+     "appId": "com.igg.android.doomsdaylastsurvivors",
+     "installs": 106782932,
+     "score": 4.5,
+     "days_since_update": 25,
+     "days_since_release": 1911
+    },
+    {
+     "title": "Endless Nightmare 2: Hospital",
+     "appId": "endless.nightmare.weird.hospital.horror.scary.free.android",
+     "installs": 19606238,
+     "score": 4.5,
+     "days_since_update": 197,
+     "days_since_release": 1822
+    },
+    {
+     "title": "True Fear: Forsaken Souls 3",
+     "appId": "com.Goblinz.TrueFear3",
+     "installs": 251662,
+     "score": 4.7,
+     "days_since_update": 1,
+     "days_since_release": 524
+    },
+    {
+     "title": "Five Nights at Freddy's",
+     "appId": "com.scottgames.fivenightsatfreddys",
+     "installs": 3858342,
+     "score": 4.7,
+     "days_since_update": 456,
+     "days_since_release": 4490
+    },
+    {
+     "title": "Last Day on Earth: Survival",
+     "appId": "zombie.survival.craft.z",
+     "installs": 140915495,
+     "score": 4.4,
+     "days_since_update": 14,
+     "days_since_release": 3486
+    },
+    {
+     "title": "Tomb Busters",
+     "appId": "com.game.tombbusters",
+     "installs": 477129,
+     "score": 4.2,
+     "days_since_update": 13,
+     "days_since_release": 198
+    }
+   ]
+  },
+  {
+   "keyword": "horror 2d game",
+   "opportunity": 33,
+   "demand": 27,
+   "competition": 52,
+   "suggest": {
+    "score": 0,
+    "typed_letters": null,
+    "position": null
+   },
+   "market": 54,
+   "flags": {
+    "stale": false,
+    "low_rated": false,
+    "off_intent": true,
+    "newcomers": 1
+   },
+   "top": [
+    {
+     "title": "Moth Lake: A Horror Story",
+     "appId": "com.suiarts.MothLake",
+     "installs": 5006074,
+     "score": 4.5,
+     "days_since_update": 137,
+     "days_since_release": 1471
+    },
+    {
+     "title": "LIMBO",
+     "appId": "com.playdead.limbo.full",
+     "installs": 3920121,
+     "score": 4.4,
+     "days_since_update": 19,
+     "days_since_release": 4319
+    },
+    {
+     "title": "Bendy and the Ink Machine",
+     "appId": "com.jds.batim",
+     "installs": 397523,
+     "score": 4.5,
+     "days_since_update": 166,
+     "days_since_release": 2911
+    },
+    {
+     "title": "Tomb Busters",
+     "appId": "com.game.tombbusters",
+     "installs": 477129,
+     "score": 4.2,
+     "days_since_update": 13,
+     "days_since_release": 198
+    },
+    {
+     "title": "Little Nightmares",
+     "appId": "com.playdigious.littlenightmare",
+     "installs": 1243461,
+     "score": 4.4,
+     "days_since_update": 286,
+     "days_since_release": 1093
+    },
+    {
+     "title": "Endless Nightmare 2: Hospital",
+     "appId": "endless.nightmare.weird.hospital.horror.scary.free.android",
+     "installs": 19606238,
+     "score": 4.5,
+     "days_since_update": 197,
+     "days_since_release": 1822
+    },
+    {
+     "title": "True Fear: Forsaken Souls 2",
+     "appId": "com.Goblinz.TrueFear2",
+     "installs": 2070856,
+     "score": 4.7,
+     "days_since_update": 4,
+     "days_since_release": 2959
+    },
+    {
+     "title": "True Fear: Forsaken Souls 1",
+     "appId": "com.Goblinz.TrueFear",
+     "installs": 9776705,
+     "score": 4.6,
+     "days_since_update": 7,
+     "days_since_release": 3641
+    },
+    {
+     "title": "Reporter 2 - Scary Horror Game",
+     "appId": "com.agaming.reporterii",
+     "installs": 581653,
+     "score": 3.9,
+     "days_since_update": 64,
+     "days_since_release": 3231
+    },
+    {
+     "title": "Scary Horror Escape: Dark Gift",
+     "appId": "com.hfg.darkgift",
+     "installs": 55325,
+     "score": 4.4,
+     "days_since_update": 18,
+     "days_since_release": 546
+    }
+   ]
+  },
+  {
+   "keyword": "word horror game",
+   "opportunity": 30,
+   "demand": 22,
+   "competition": 48,
+   "suggest": {
+    "score": 0,
+    "typed_letters": null,
+    "position": null
+   },
+   "market": 43,
+   "flags": {
+    "stale": false,
+    "low_rated": false,
+    "off_intent": true,
+    "newcomers": 1
+   },
+   "top": [
+    {
+     "title": "Scary Teacher : Word Games",
+     "appId": "com.zatg.scaryteacher.wordgame",
+     "installs": 4435526,
+     "score": 4.1,
+     "days_since_update": 372,
+     "days_since_release": 2665
+    },
+    {
+     "title": "The Letter - Horror Novel Game",
+     "appId": "com.yym.theletter",
+     "installs": 1979598,
+     "score": 4.5,
+     "days_since_update": 157,
+     "days_since_release": 3327
+    },
+    {
+     "title": "WonderEnd 0",
+     "appId": "air.com.lunime.wonderend0",
+     "installs": 1988385,
+     "score": 4.6,
+     "days_since_update": 393,
+     "days_since_release": 844
+    },
+    {
+     "title": "Maze: Sinister Play (Mystery)",
+     "appId": "com.ffsvideogames.mz5",
+     "installs": 44782,
+     "score": 4.5,
+     "days_since_update": 293,
+     "days_since_release": 538
+    },
+    {
+     "title": "The Sign - Interactive Horror",
+     "appId": "air.de.sponsorads.thesign",
+     "installs": 1695064,
+     "score": 4.4,
+     "days_since_update": 100,
+     "days_since_release": 2031
+    },
+    {
+     "title": "Haunted Story: Horror Puzzle",
+     "appId": "com.MegaJoy.HorrorPuzzle68",
+     "installs": 1384206,
+     "score": 4.8,
+     "days_since_update": 11,
+     "days_since_release": 287
+    },
+    {
+     "title": "The Healing - Horror Story",
+     "appId": "air.de.sponsorads.thehealing",
+     "installs": 447652,
+     "score": 4.4,
+     "days_since_update": 100,
+     "days_since_release": 1762
+    },
+    {
+     "title": "Haunted Merge: Horror Story",
+     "appId": "com.whalejoy.horrorstory.gp",
+     "installs": 3586368,
+     "score": 4.7,
+     "days_since_update": 1,
+     "days_since_release": 395
+    },
+    {
+     "title": "Horror Escape: Scary Sneak",
+     "appId": "air.com.hfg.scarysneak",
+     "installs": 357428,
+     "score": 4.4,
+     "days_since_update": 21,
+     "days_since_release": 824
+    },
+    {
+     "title": "Five Nights at Freddy's",
+     "appId": "com.scottgames.fivenightsatfreddys",
+     "installs": 3858342,
+     "score": 4.7,
+     "days_since_update": 456,
+     "days_since_release": 4490
+    }
+   ]
+  },
+  {
+   "keyword": "word maze",
+   "opportunity": 28,
+   "demand": 40,
+   "competition": 62,
+   "suggest": {
+    "score": 0,
+    "typed_letters": null,
+    "position": null
+   },
+   "market": 81,
+   "flags": {
+    "stale": false,
+    "low_rated": false,
+    "off_intent": true,
+    "newcomers": 0
+   },
+   "top": [
+    {
+     "title": "Word Maze: Word Search Puzzle",
+     "appId": "com.sgg.maze",
+     "installs": 36976,
+     "score": 4.7,
+     "days_since_update": 48,
+     "days_since_release": 2082
+    },
+    {
+     "title": "Word Maze: Find Words",
+     "appId": "com.lunappstudio.wordomaze",
+     "installs": 397205,
+     "score": 4.4,
+     "days_since_update": 106,
+     "days_since_release": 1728
+    },
+    {
+     "title": "Wordscapes: Word puzzle game",
+     "appId": "com.peoplefun.wordcross",
+     "installs": 132981037,
+     "score": 4.7,
+     "days_since_update": 1,
+     "days_since_release": 3465
+    },
+    {
+     "title": "Wordscapes Search: Word Games",
+     "appId": "com.peoplefun.wordsearch",
+     "installs": 34347611,
+     "score": 4.7,
+     "days_since_update": 7,
+     "days_since_release": 2574
+    },
+    {
+     "title": "Word Search 2 - Hidden Words",
+     "appId": "com.iscoolentertainment.word.search",
+     "installs": 1940459,
+     "score": 4.9,
+     "days_since_update": 1,
+     "days_since_release": 1517
+    },
+    {
+     "title": "Wordzee! - Puzzle Word Game",
+     "appId": "se.maginteractive.wordzee",
+     "installs": 6034151,
+     "score": 4.5,
+     "days_since_update": 5,
+     "days_since_release": 2569
+    },
+    {
+     "title": "Zen Word\u00ae - Relax Puzzle Game",
+     "appId": "kidultlovin.word.zen",
+     "installs": 66675864,
+     "score": 4.9,
+     "days_since_update": 5,
+     "days_since_release": 1349
+    },
+    {
+     "title": "Game of Words: Word Puzzles",
+     "appId": "com.TinyBit.GameOfWords",
+     "installs": 5329144,
+     "score": 4.8,
+     "days_since_update": 219,
+     "days_since_release": 3172
+    },
+    {
+     "title": "Wordscapes Word Blast",
+     "appId": "games.echidna.wordblast",
+     "installs": 202213,
+     "score": 4.9,
+     "days_since_update": 71,
+     "days_since_release": 433
+    },
+    {
+     "title": "Word Search Block Puzzle Game",
+     "appId": "com.word.block.puzzle.free.relax",
+     "installs": 30184922,
+     "score": 4.8,
+     "days_since_update": 404,
+     "days_since_release": 1839
+    }
+   ]
+  },
+  {
+   "keyword": "word survivors",
+   "opportunity": 26,
+   "demand": 41,
+   "competition": 67,
+   "suggest": {
+    "score": 0,
+    "typed_letters": null,
+    "position": null
+   },
+   "market": 82,
+   "flags": {
+    "stale": false,
+    "low_rated": false,
+    "off_intent": true,
+    "newcomers": 0
+   },
+   "top": [
+    {
+     "title": "Wordscapes: Word puzzle game",
+     "appId": "com.peoplefun.wordcross",
+     "installs": 132981037,
+     "score": 4.7,
+     "days_since_update": 1,
+     "days_since_release": 3465
+    },
+    {
+     "title": "Wordlution: Word Game",
+     "appId": "com.schlank.wordlution",
+     "installs": 705861,
+     "score": 4.8,
+     "days_since_update": 31,
+     "days_since_release": 1293
+    },
+    {
+     "title": "Wordfinder by WordTips",
+     "appId": "word.tips.wordfinderx",
+     "installs": 475881,
+     "score": 4.6,
+     "days_since_update": 4,
+     "days_since_release": 2182
+    },
+    {
+     "title": "Word Game Classic",
+     "appId": "com.iscoolentertainment.word.classic",
+     "installs": 601766,
+     "score": 4.8,
+     "days_since_update": 57,
+     "days_since_release": 919
+    },
+    {
+     "title": "Wordzee! - Puzzle Word Game",
+     "appId": "se.maginteractive.wordzee",
+     "installs": 6034151,
+     "score": 4.5,
+     "days_since_update": 5,
+     "days_since_release": 2569
+    },
+    {
+     "title": "Word Trip - Word Puzzle Game",
+     "appId": "in.playsimple.wordtrip",
+     "installs": 23978120,
+     "score": 4.9,
+     "days_since_update": 0,
+     "days_since_release": 3459
+    },
+    {
+     "title": "Word Connect",
+     "appId": "com.wordgame.words.connect",
+     "installs": 78194841,
+     "score": 4.8,
+     "days_since_update": 6,
+     "days_since_release": 3474
+    },
+    {
+     "title": "Word Master",
+     "appId": "com.fugo.wowsolitaire",
+     "installs": 2527503,
+     "score": 4.8,
+     "days_since_update": 4,
+     "days_since_release": 668
+    },
+    {
+     "title": "Word Collect Word Games Puzzle",
+     "appId": "com.platinumplayer.word.addict",
+     "installs": 42303378,
+     "score": 4.7,
+     "days_since_update": 2,
+     "days_since_release": 3310
+    },
+    {
+     "title": "Wordscapes Word Blast",
+     "appId": "games.echidna.wordblast",
+     "installs": 202213,
+     "score": 4.9,
+     "days_since_update": 71,
+     "days_since_release": 433
+    }
+   ]
+  },
+  {
+   "keyword": "maze escape",
+   "opportunity": 19,
+   "demand": 10,
+   "competition": 34,
+   "suggest": {
+    "score": 0,
+    "typed_letters": null,
+    "position": null
+   },
+   "market": 19,
+   "flags": {
+    "stale": false,
+    "low_rated": false,
+    "off_intent": false,
+    "newcomers": 1
+   },
+   "top": [
+    {
+     "title": "Maze Escape: Block Puzzle",
+     "appId": "com.fiogonia.maze",
+     "installs": 1993637,
+     "score": 4.4,
+     "days_since_update": 5,
+     "days_since_release": 460
+    },
+    {
+     "title": "Maze Escape",
+     "appId": "com.guraydemirezen.mazeescape",
+     "installs": 4,
+     "score": 0,
+     "days_since_update": 4,
+     "days_since_release": 5
+    },
+    {
+     "title": "Maze Escape",
+     "appId": "com.arrow.escape.puzzle.casual.gp",
+     "installs": 1268,
+     "score": 0,
+     "days_since_update": null,
+     "days_since_release": 152
+    },
+    {
+     "title": "Maze Escape",
+     "appId": "com.projectx.mazeescape",
+     "installs": 106,
+     "score": 0,
+     "days_since_update": null,
+     "days_since_release": 91
+    },
+    {
+     "title": "Maze Escape",
+     "appId": "com.mazeescape.app2",
+     "installs": 9,
+     "score": 0,
+     "days_since_update": 10,
+     "days_since_release": 11
+    },
+    {
+     "title": "Maze Escape: Tap Away Puzzle",
+     "appId": "com.maze.escape.puzzle",
+     "installs": 383499,
+     "score": 5.0,
+     "days_since_update": 15,
+     "days_since_release": 159
+    },
+    {
+     "title": "Maze Escape",
+     "appId": "com.maze.escape",
+     "installs": 91338,
+     "score": 3.3,
+     "days_since_update": 179,
+     "days_since_release": 2539
+    },
+    {
+     "title": "Maze Escape-Arrow Puzzle",
+     "appId": "com.neverold.arrowpuzzle",
+     "installs": 4351,
+     "score": 4.9,
+     "days_since_update": 1,
+     "days_since_release": 35
+    },
+    {
+     "title": "Maze Escape",
+     "appId": "in.vigogames.mazeescape",
+     "installs": 12082,
+     "score": 0,
+     "days_since_update": 119,
+     "days_since_release": 1117
+    },
+    {
+     "title": "Maze Escape Classic",
+     "appId": "com.rikudogames.mazeclassic",
+     "installs": 1187051,
+     "score": 4.5,
+     "days_since_update": 50,
+     "days_since_release": 1501
+    }
+   ]
+  },
+  {
+   "keyword": "word roguelike",
+   "opportunity": 10,
+   "demand": 2,
+   "competition": 22,
+   "suggest": {
+    "score": 0,
+    "typed_letters": null,
+    "position": null
+   },
+   "market": 4,
+   "flags": {
+    "stale": false,
+    "low_rated": false,
+    "off_intent": false,
+    "newcomers": 1
+   },
+   "top": [
+    {
+     "title": "Wordlike - Word Roguelike",
+     "appId": "dev.roadtrip.Wordlike",
+     "installs": 621,
+     "score": 4.6,
+     "days_since_update": 64,
+     "days_since_release": 700
+    },
+    {
+     "title": "LexForge: Word Game Roguelike",
+     "appId": "com.avoutx.lexforge",
+     "installs": 13902,
+     "score": 5,
+     "days_since_update": 75,
+     "days_since_release": 150
+    },
+    {
+     "title": "Wordlike: Word Roguelike",
+     "appId": "com.wordlike.game",
+     "installs": 18,
+     "score": 0,
+     "days_since_update": 8,
+     "days_since_release": 13
+    },
+    {
+     "title": "Ashword: Word Roguelike",
+     "appId": "com.popiron.ashword",
+     "installs": 210,
+     "score": 0,
+     "days_since_update": 9,
+     "days_since_release": 56
+    },
+    {
+     "title": "Last Words: Word Roguelike",
+     "appId": "com.Lovecraft.PackRat",
+     "installs": 102,
+     "score": 0,
+     "days_since_update": 0,
+     "days_since_release": 196
+    },
+    {
+     "title": "God Rivals: RPG Roguelike",
+     "appId": "com.gamee.godslayer.rpg.rougelike",
+     "installs": 110163,
+     "score": 4.2,
+     "days_since_update": 4,
+     "days_since_release": 232
+    },
+    {
+     "title": "Hexicon: Word Roguelike",
+     "appId": "org.pocketpowered.hexicongame",
+     "installs": 1,
+     "score": 0,
+     "days_since_update": null,
+     "days_since_release": 64
+    },
+    {
+     "title": "Dice of Kalma: Dice Roguelike",
+     "appId": "fi.Pepperbox.DiceOfKalma",
+     "installs": 853612,
+     "score": 4.9,
+     "days_since_update": 4,
+     "days_since_release": 390
+    },
+    {
+     "title": "WordDelve: Roguelike Word Game",
+     "appId": "com.worddelve",
+     "installs": 44,
+     "score": 0,
+     "days_since_update": 42,
+     "days_since_release": 85
+    },
+    {
+     "title": "Aftermagic - Roguelike RPG",
+     "appId": "com.goldendragon.aftermagic",
+     "installs": 333559,
+     "score": 4.1,
+     "days_since_update": 38,
+     "days_since_release": 966
+    }
+   ]
+  }
+ ]
+}
