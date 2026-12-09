@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play keyword opportunities</title>
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1d2421;--mute:#5d6862;--line:#dde2de;--good:#0f6e56;--mid:#b26b0a;--low:#6b7570;--bar:#0f6e56;--bar2:#b4452f}
+@media (prefers-color-scheme:dark){:root{--bg:#121614;--card:#1b211e;--ink:#e8ede9;--mute:#9aa6a0;--line:#2c3430;--good:#4fc4a1;--mid:#e0a04a;--low:#8a958f;--bar:#4fc4a1;--bar2:#e07a63}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:16px;max-width:720px;margin-inline:auto}
+h1{font-size:20px;margin:0 0 4px}
+.sub{color:var(--mute);font-size:13px;margin:0 0 16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:10px}
+.head{display:flex;align-items:center;gap:12px;padding:12px;cursor:pointer;width:100%;background:none;border:0;color:inherit;font:inherit;text-align:left}
+.head:focus-visible{outline:2px solid var(--good);outline-offset:2px;border-radius:10px}
+.score{min-width:52px;text-align:center;font-size:20px;font-weight:600}
+.score small{display:block;font-size:11px;font-weight:400;color:var(--mute)}
+.main{flex:1;min-width:0}
+.kw{font-weight:600;overflow-wrap:anywhere}
+.bars{display:grid;grid-template-columns:auto 1fr;gap:2px 8px;font-size:12px;color:var(--mute);margin-top:4px;align-items:center}
+.track{height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.fill{height:100%}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{font-size:12px;border:1px solid var(--line);border-radius:12px;padding:1px 8px;color:var(--mute)}
+.chip.on{color:var(--good);border-color:var(--good)}
+.detail{display:none;padding:0 12px 12px;font-size:13px}
+.card.open .detail{display:block}
+.app{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-top:1px solid var(--line)}
+.app span:first-child{overflow-wrap:anywhere}
+.app span:last-child{color:var(--mute);white-space:nowrap}
+.note{color:var(--mute);font-size:12px;margin-top:16px}
+</style>
+</head>
+<body>
+<h1>Play keyword opportunities</h1>
+<p class="sub" id="meta">Loading…</p>
+<div id="list"></div>
+<p class="note">Scores are estimates. Google does not publish Play search volume. Opportunity is high when demand signals are strong and the top 10 apps are weak, stale or off-topic. Check your top picks by hand on Play.</p>
+<script>
+const $=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e};
+const fmt=n=>n>=1e6?(n/1e6).toFixed(n>=1e7?0:1)+"M":n>=1e3?Math.round(n/1e3)+"K":String(n);
+const tone=s=>s>=60?"var(--good)":s>=35?"var(--mid)":"var(--low)";
+function bar(label,val,color){const l=$("span",null,label),t=$("div","track"),f=$("div","fill");f.style.width=val+"%";f.style.background=color;t.append(f);return[l,t]}
+fetch("results.json?"+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+ document.getElementById("meta").textContent="Updated "+new Date(d.updated).toLocaleDateString()+" · country "+d.country.toUpperCase();
+ const list=document.getElementById("list");
+ d.rows.forEach(r=>{
+  const card=$("div","card"),head=$("button","head");head.setAttribute("aria-expanded","false");
+  const sc=$("div","score",r.opportunity);sc.style.color=tone(r.opportunity);sc.append($("small",null,"opportunity"));
+  const main=$("div","main");main.append($("div","kw",r.keyword));
+  const bars=$("div","bars");
+  [...bar("Demand",r.demand,"var(--bar)"),...bar("Competition",r.competition,"var(--bar2)")].forEach(x=>bars.append(x));
+  main.append(bars);
+  const chips=$("div","chips"),f=r.flags;
+  [["Stale leaders",f.stale],["Low ratings",f.low_rated],["Off-topic results",f.off_intent],[f.newcomers+" new hits",f.newcomers>0]].forEach(([t,on])=>chips.append($("span","chip"+(on?" on":""),t)));
+  main.append(chips);head.append(sc,main);
+  const det=$("div","detail");
+  r.top.forEach(a=>det.append((()=>{const row=$("div","app");row.append($("span",null,a.title),$("span",null,fmt(a.installs)+" · "+a.score+"★"+(a.days_since_update!=null?" · upd "+a.days_since_update+"d":"")));return row})()));
+  head.onclick=()=>{const o=card.classList.toggle("open");head.setAttribute("aria-expanded",o)};
+  card.append(head,det);list.append(card);
+ });
+}).catch(()=>{document.getElementById("meta").textContent="No results yet. In your repo open Actions, choose ASO run, then Run workflow."});
+</script>
+</body>
+</html>
