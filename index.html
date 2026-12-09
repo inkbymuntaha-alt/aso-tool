@@ -42,7 +42,7 @@ const $=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!==un
 const fmt=n=>n>=1e6?(n/1e6).toFixed(n>=1e7?0:1)+"M":n>=1e3?Math.round(n/1e3)+"K":String(n);
 const tone=s=>s>=60?"var(--good)":s>=35?"var(--mid)":"var(--low)";
 function bar(label,val,color){const l=$("span",null,label),t=$("div","track"),f=$("div","fill");f.style.width=val+"%";f.style.background=color;t.append(f);return[l,t]}
-fetch("results.json?"+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+fetch("docs/results.json?"+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
  document.getElementById("meta").textContent="Updated "+new Date(d.updated).toLocaleDateString()+" · country "+d.country.toUpperCase();
  const list=document.getElementById("list");
  d.rows.forEach(r=>{
